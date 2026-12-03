@@ -9534,6 +9534,172 @@ RCC is the best all-round choice for most Indian homes: published 2026 guides pr
 
 The cheapest septic tank is the one designed with the house, not dug as an afterthought — sized to the real headcount, placed 15 metres from the borewell, paired with a soak pit the soil can actually absorb, and drawn on the sanctioned plan before the first slab is cast. [Book a site consultation](/contact) and Design Plus will size the tank and the soak pit to your plot and your soil, check the setbacks against your borewell, and give you an itemised estimate for the house — separately, in writing — before you commit to anything. Bring your floor plan and your borewell details if you have them, and judge the studio on whether its numbers add up.`,
   },
+  {
+    slug: 'main-door-design-house-india-vastu',
+    seoTitle: 'Main Door Design India: Vastu, Sizes & Costs 2026',
+    title: 'Main Door Design for a House in India (2026): Vastu Rules, Sizes, Materials and Real Costs',
+    description: 'Main door design for a house in India: Vastu direction and the 32 entrance positions, standard sizes, 2026 styles and materials, and real installed costs.',
+    date: '2026-12-03',
+    category: 'Guides',
+    image: '/images/blog/vaastu-compliant-home-plans-ajmer.jpg',
+    faqs: [
+      { question: 'What is the best direction for the main door as per Vastu?', answer: 'North, east and north-east are traditionally considered the best directions for a main door in India, because they catch gentle morning light and avoid harsh afternoon sun. The exact position on the wall matters more than the broad direction: Vastu divides each side into eight positions, and the third and fourth positions are the ones most often called favourable.' },
+      { question: 'What is the standard size of a main door in India?', answer: 'A standard main door in India is 1,000–1,200 mm wide and 2,100 mm tall, roughly 3.5–4 feet by 7 feet, against 900 mm for bedrooms and 700–750 mm for bathrooms. Go taller — 2,400 mm or 8 feet — if the porch ceiling allows, with a fixed panel above. Never make the main door smaller than the bedroom doors.' },
+      { question: 'How much does a main door cost in India in 2026?', answer: 'Published 2026 Indian guides put a panelled main door at roughly ₹8,000–40,000 installed, a modern minimalist door at ₹25,000–1,20,000, a traditional carved teak door at ₹35,000–1,50,000 or more, and a pivot statement door at ₹60,000–2,50,000 or more. Hardware, locks and fitting are often extra, so get an itemised quote.' },
+      { question: 'Which material is best for the main door of a house in India?', answer: 'Solid teak is the best choice for an Indian main door: it resists termites and monsoon swelling, takes carving and lasts decades if oiled every two to three years. Engineered wood with a teak veneer is the value alternative — flatter and more stable. WPC suits wet entrances, and a steel safety door works best behind a wooden main door.' },
+      { question: 'Is a south-facing main door bad as per Vastu?', answer: 'No. A south or south-west main door is traditionally considered less ideal, not unlucky, and many homes with south-facing doors do well. Vastu guides suggest remedies rather than rebuilding: a raised threshold, auspicious symbols such as Ganesha or a swastika, a brass toran, strong warm lighting, and keeping the entry spotless, bright and well proportioned.' },
+      { question: 'Should the main door open inwards or outwards?', answer: 'Vastu tradition says the main door should open inwards and clockwise, drawing guests and energy into the house. Most Indian architects agree for practical reasons too: an inward door does not swing onto the porch or street, stays sheltered from rain, and keeps the security grille usable. Outward opening works only with a deep, covered porch.' }
+    ],
+    content: `The main door is the one part of a house that every guest, every neighbour and — if the family follows tradition — every blessing has to pass through. It is the first thing seen and the last thing touched, and in an Indian home it carries a weight no internal door does: the mukhya dwar, the mouth of the house. Main door design for a house in India is therefore two jobs at once — a design job and a Vastu job — and the expensive mistakes happen when a family treats it as only one or the other. A door that is Vastu-perfect but too small reads as mean; a door that is grand but faces a dark, cluttered approach feels wrong the moment you step in. This guide works through both halves the way an architect would: the size, the style, the material and the hardware first, then the Vastu direction, the 32 entrance positions, the threshold and the colours — with the 2026 costs for each choice, so you can check your carpenter's quote instead of trusting it blindly.
+
+**Short answer:** A good main door for an Indian house is 1,000–1,200 mm wide and 2,100 mm tall at minimum (about 3.5–4 ft × 7 ft), the largest door in the house, opening inwards and clockwise, in solid wood — teak if the budget allows. Vastu tradition favours a north, east or north-east facing door, placed in the third or fourth position of its wall, with a low stone threshold and a clean, well-lit approach. Installed costs in published 2026 Indian guides run roughly ₹8,000–40,000 for a panelled door, ₹25,000–1,20,000 for a modern or teak door, and ₹35,000–1,50,000 or more for a carved teak double door. Costs below are indicative national ranges; confirm them with itemised local quotes before budgeting.
+
+## Main door design for a house in India: start with proportion, not pattern
+
+The single biggest design lever is also the cheapest: size. Vastu and good design agree on one point — the main door should be the largest, most prominent door in the house, and it should look it. A common mistake in Indian homes is buying a standard 3 ft × 7 ft leaf for the entrance, the same size as the bedrooms, so the front door has no hierarchy at all. Grandeur is mostly the ratio of door to wall: a tall, slim, plain door in a generous plain wall looks far more expensive than a heavily carved door crammed under a low lintel. Before you choose a single carving, fix the opening size, the height, and how much blank wall frames it.
+
+That proportion also has a practical job. The main door is the only opening sized for furniture: a sofa, a fridge, a double bed all enter through it on moving day. A 900 mm bedroom door will not take a 1,000 mm fridge; a 1,200 mm main door will. And in Ajmer's hot climate, a taller door with a fixed glazed panel above it — a fanlight or transom — pulls a column of light and air into the foyer without opening the leaf at all, which is exactly the kind of passive benefit our [vaastu-compliant home plans for Ajmer](/blog/vaastu-compliant-home-plans-ajmer) are designed around. If your plot is still at the planning stage, read that guide alongside this one: the door's direction is decided on the plan, and moving it later means breaking a wall.
+
+## Main door sizes in India: the numbers that matter
+
+Indian practice is consistent across the guides, and the Aroha Spaces video on main door Vastu and the standard-size guides agree on the same bands. The table below is the set of numbers to hold your carpenter to.
+
+| Door | Standard size (India) | Where it fits |
+|---|---|---|
+| Main door, single leaf | 1,000–1,200 mm × 2,100 mm (3.5–4 ft × 7 ft) | Minimum for an independent house |
+| Main door, tall leaf | 1,000–1,200 mm × 2,400 mm (3.5–4 ft × 8 ft) | Porches with ceiling height to suit; add a fanlight above |
+| Main door, double leaf | 1,500–1,800 mm total × 2,100–2,400 mm | Bungalows, villas, wide facades |
+| Bedroom door | 900 mm × 2,100 mm (3 ft × 7 ft) | Internal rooms |
+| Bathroom door | 700–750 mm × 2,100 mm (2.5 ft × 7 ft) | Bathrooms, WCs |
+
+Three things to note. First, Vastu favours a door taller than it is wide, in a clean upright proportion often described as roughly twice as tall as wide — a 7 ft door at 3.5 ft wide hits that ratio exactly. Second, the frame size and the clear opening are different things: a 1,200 mm frame gives you roughly 1,100 mm of clear passage once the frame and the leaf thickness are accounted for, so measure the clear opening, not the frame, when you are checking whether furniture will pass. Third, never make the main door smaller than the bedroom doors. It is the one sizing rule every source agrees on, and it is also the one most often broken by builders working to a standard door schedule.
+
+## Main door design styles for Indian homes in 2026
+
+There is no single "best" main door — the right style follows your facade. If the facade is busy (stone cladding, jaali, colour), keep the door calm and modern; if the facade is plain, the door can carry the drama. Our [3D home elevation guide for Ajmer](/blog/3d-home-elevation-design-ajmer) covers how to test that balance on a render before you commit to timber.
+
+| Style | Looks like | Best facade | Typical material | Indicative cost, installed |
+|---|---|---|---|---|
+| Traditional carved | Deep relief carving, jharokha or temple motifs, often double-leaf | Heritage, courtyard, classic bungalow | Solid teak, sal or sheesham | ₹35,000–1,50,000+ |
+| Modern minimalist | Single flush plane, slim full-height handle, no beading | Contemporary villa, flat-fronted home | Veneered flush, pivot, metal-clad | ₹25,000–1,20,000 |
+| Contemporary mixed | Wood with metal grooves, fluted timber, asymmetric handle line | Modern Indian, "warm modern" | Engineered wood + veneer, teak strips | ₹30,000–90,000 |
+| Panelled / semi-classic | Raised or recessed rectangular panels, restrained moulding | Mid-size independent homes, duplexes | Solid wood or engineered panel | ₹8,000–40,000 |
+| Pivot / statement | Oversized single leaf swinging on a pivot | Double-height lobby, premium villa | Teak, veneer or metal-clad | ₹60,000–2,50,000+ |
+| Glass-accent | Solid leaf with frosted or textured glass strips, sidelights | Modern, light-starved foyers | Wood or uPVC frame + toughened glass | ₹20,000–80,000 |
+
+The traditional carved door is the classic Indian main door: solid teak or sheesham with kalash, lotus, peacock or temple-gopuram motifs, often paired with a brass kadi (ring handle) and a stepped threshold. It belongs under a covered porch, both for drama and because rain and harsh sun ruin carved timber fast. It is the most maintenance-hungry style, but nothing else carries the same cultural weight, and a well-made carved teak door is genuinely heirloom furniture. The modern minimalist door is the opposite bet: a single clean plane with concealed hinges and a slim full-height handle, where the luxury is in restraint — perfect reveals, a single unbroken grain, no visible hardware. It reads as the most expensive even when it is not, but it is unforgiving: every ding shows. The panelled door is the pragmatic middle for most Ajmer homes — cheaper than carving, still adding depth and shadow, and far easier to maintain. One warning that applies to every style: on a pivot door, the floor spring and the weather-sealing are critical, and on a glass-accent door, use toughened or laminated glass with a security grille behind it.
+
+## Main door materials: what survives the Indian climate
+
+The main door faces the most punishment of any door in the house — direct sun, wind-driven rain, dust, and the constant slam of a busy household. Material choice is design and durability at the same time, and in Ajmer's dry heat the failure mode is different from the coast: timber dries and shrinks here rather than swelling, so panel joints and unsealed edges are what give way first.
+
+| Material | Look and feel | Climate behaviour | Maintenance | Indicative material cost |
+|---|---|---|---|---|
+| Burma / CP teak | Warm honey grain, premium, takes carving | Excellent — oils resist termite, water, warping | Re-oil or polish every 2–3 years | ₹800–1,500+ per sq ft |
+| Sal / sheesham (other hardwood) | Strong, traditional | Good with seasoning; can warp if green | Periodic polish | ₹400–900 per sq ft |
+| Engineered wood + veneer | Looks like solid wood, perfectly flat | Stable — resists warping; vulnerable if edges unsealed | Low; reseal edges | ₹4,000–9,000 per leaf |
+| WPC (wood-plastic composite) | Modern matte, paintable | Waterproof, termite-proof | Very low | ₹75–150 per sq ft |
+| Metal-clad (steel, brass, CorTen) | Industrial-luxury, slim | Durable but conducts heat; can dent | Wipe; watch corrosion | Premium, varies |
+| Steel safety door (secondary) | Strong, patterned grilles | Very durable | Low | ₹8,000–30,000 per set |
+
+For most Indian homes, a solid teak main door remains the aspiration — it carves, it ages beautifully, and it shrugs off termites and monsoon if oiled. Where budget rules that out, an engineered-wood leaf with a teak veneer gives the look with far better dimensional stability, and WPC is the quietly sensible choice for an unsheltered entrance. Whatever the leaf, insist the carpenter seals all four edges and both faces: an unsealed bottom edge wicking monsoon water is the number-one cause of a swollen, sticking main door. Vastu, for its part, favours a solid wooden main door — ideally teak (sagwan) — for its weight and warmth, and generally avoids a steel or metal leaf as the front door itself; a steel safety door is fine as a second door behind the wooden one, which is how most Indian homes already use it. The other Vastu material rule is simpler: never a flimsy, hollow-core or visibly low-grade main door. A substantial door befits the mouth of the home.
+
+## Main door Vastu: direction first
+
+In Vastu Shastra the main door is the mukha, the mouth of the home — the single point through which prana (life energy), guests, prosperity and the day's mood all enter. That is why elders fuss over it more than any other element of the house. The short version: the north-east quadrant (north, east, north-east) is the most prized, because in the northern hemisphere these orientations catch the gentle morning sun and avoid the harsh afternoon west sun — good practical sense, dressed in tradition. The Aroha Spaces video on main door Vastu makes the same point from the other side: a north-facing house is not automatically auspicious and a south-facing house is not automatically unlucky, because the exact position of the door on its wall matters more than the broad direction.
+
+| Door direction | Vastu rank | Presiding idea | Practical reason | If you have it |
+|---|---|---|---|---|
+| North | Excellent | Kubera (wealth) | Soft, even daylight; no heat gain | Keep it bright, clutter-free |
+| East | Excellent | Surya (sun) | Morning sun, healthy start | Let in the morning light |
+| North-East | Best | Ishanya (divine) | Coolest, most balanced corner | Treat as the sacred entry |
+| North-West | Good | Vayu (air) | Good airflow | Fine; keep tidy |
+| West | Acceptable | Varuna | Evening light; afternoon heat | Use a shade or canopy |
+| South-East | Acceptable with care | Agni (fire) | Hot exposure | Lighten with colour, plants |
+| South | Use remedies | Yama | Harsh sun, heat | Threshold, symbols, screening |
+| South-West | Avoid as default | Nairutya | Heaviest, hottest corner | Strong remedies; keep heavy and closed |
+
+One nuance many homeowners miss: Vastu reads direction by where you stand inside facing out. Stand just inside your main door looking outward — the way you face is your door's direction. Confirm it with a compass rather than guessing, because being one octant off changes every recommendation below. And keep the approach in mind: Vastu warns against a road that ends straight at the door (veethi shoola), a pole or tree directly in line with it, and a dark or cluttered entrance. All three are also plain building sense — less traffic glare and noise at the door, a clear safe path, and an entrance you can actually see at night. If the plot forces a compromise on direction, the tradition's answer is remedies, not rebuilding — a raised threshold, auspicious symbols, strong warm lighting — which the remedies section below covers. For the whole-house picture, our [home Vastu consultant guide for Ajmer](/blog/home-vastu-consultant-ajmer-online) explains how a consultant checks direction against the full plan, and our [30×50 house plan with Vastu](/blog/30x50-house-plan-with-vastu) shows where the door sits in a complete Vastu-compliant layout.
+
+## The 32 entrance positions: why exact placement beats broad direction
+
+This is the part of main door Vastu that most families never hear, and it is the core of the Aroha Spaces video: Vastu divides the boundary of a home into 32 entrance positions (padas), eight on each side, each covering 11.25 degrees measured from the centre of the home. The positions most commonly considered favourable are the third and fourth on each side — N3 (Mukhya, wealth and new opportunities), N4 (Bhallat, abundance and growth), E3 (Jayant, success and achievement), E4 (Indra, recognition and good connections), S3 (Vitatha, prosperity) and their counterparts on the west side. A door in the first or second position of a side, or tight against a corner, is traditionally considered far less favourable than one sitting a little in from the corner — and the practical reason is the same one an architect would give: a door hard against a corner weakens the corner, wastes wall space, and makes furniture layout in the foyer miserable.
+
+To check your own door, stand at the centre of the home with a compass (away from metal and electrical panels), mark north on the plan, and divide each side into eight equal parts counted clockwise from its starting corner — north from the north-west corner, east from the north-east, south from the south-east, west from the south-west. Where the door's centre falls is its pada. Two cautions: first, this is a traditional system, and different Vastu schools rank individual padas differently — treat the third and fourth positions as the widely agreed favourable band, not as a guarantee. Second, if you are building new, this check costs nothing at the drawing stage and a wall rebuild after construction; if you are buying a flat, the door is already fixed, and the remedies in the next sections are the realistic route.
+
+## Main door Vastu colours by direction
+
+Vastu links each direction to an element and a colour family. These are guidance, not rigid law, and a tasteful natural wood finish is universally safe — but if the family wants the colour to match the direction, the table below is the one the guides converge on.
+
+| Direction | Element | Favoured colours | Avoid |
+|---|---|---|---|
+| North | Water | Blue, green, white, wood tones | Heavy red or black |
+| East | Air / Sun | White, light blue, wood, pastel | Dark heavy shades |
+| North-East | Water / divine | White, cream, light yellow, wood | Black, dark red |
+| West | Water / Varuna | White, grey, blue, metallic | — |
+| South-East | Fire | Silver, white, light green | Intense dark shades |
+| South | Fire | Red, orange, pink (warm) | Blue (clashes with fire) |
+| South-West | Earth | Yellow, brown, beige, wood | Blue, black |
+| North-West | Air | White, cream, grey, light tones | Dark, heavy shades |
+
+Across all directions, Vastu generally discourages an all-black main door — seen as absorbing and heavy — and favours warm wood, white and earthy tones. Saffron or maroon accents, an Om or swastika motif and a brass toran above the door are classic auspicious touches. Two practical notes from the design side: a saturated front-door colour — deep indigo, forest green, oxblood, mustard, teal — is the cheapest way to make a plain door memorable, but use exterior-grade PU or enamel that handles UV; and south- and west-facing doors take brutal afternoon sun, so favour UV-stable finishes and re-coat them sooner than a shaded north door.
+
+## Threshold, opening and hardware: the details that decide daily life
+
+The threshold — the dehleez, the raised sill — is the most culturally loaded small detail of the main door. Vastu strongly recommends one: symbolically it marks the boundary between the outer world and the protected inner home, "holds" prosperity inside and stops negative energy at the edge. Practically, a small raised sill keeps rain splash, dust and insects out (very real in the Indian monsoon) and is where families place the kumkum, rangoli and toran that signal a cared-for home. A stone threshold in kota, granite or marble is the common Indian choice — durable, easy to keep clean and ritually appropriate. Keep it low: accessibility guidance (the RPwD Harmonised Guidelines 2021) caps thresholds at about 12 mm where barrier-free movement is needed, so a raised stone sill should be a deliberate step, not a trip hazard, and a near-flush threshold under 12 mm is the right call where elders or wheelchairs use the entrance. Never let the threshold be cracked or broken — a damaged dehleez is considered inauspicious and simply looks neglected.
+
+The opening direction matters as much as the threshold. Tradition prefers a main door that opens inwards and clockwise, symbolically drawing energy and guests in — and it is also safer and tidier in a tight Indian lobby, since an outward door swings onto the porch or the street and fights the security grille. Tradition also prefers an even number of door leaves and panels: the classic auspicious main door is the two-leaf (double-shutter) door opening from the centre, with an even number of decorative panels (2, 4 or 6) in each leaf. The folk reasoning is balance and symmetry; the practical reasoning is that a wide main door split into two leaves is easier to operate and frames the entry beautifully. If your opening only fits a single leaf, do not panic — a single well-proportioned main door is fine. The even-number rule is a preference, not a hard requirement.
+
+Hardware is the jewellery. On a main door, one statement handle — a full-height brass, matte-black or stainless pull — turns a plain leaf into a design object; match its finish to the wall lights and the nameplate for a coordinated entrance. A traditional kadi or knocker on a carved door keeps the cultural language honest, and brass that develops a patina ages better than shiny chrome. Set the lock at a comfortable height of about 1,000 mm, and on the main door spend on a proper multi-point mortise or a smart lock — digital locks typically add ₹8,000–35,000. A heavy main leaf needs three or four good hinges (or a pivot and floor spring on oversized leaves); undersized hinges sag and the door starts scraping within a year. Flanking wall lights at roughly door-handle to head height, one each side, make the entrance read as warm and welcoming after dark and double as security lighting — warm white (2,700–3,000 K) flatters wood, and open porches need IP-rated fittings. A nameplate in a finish that matches the hardware, a grille or jaali behind a glass-accent door so the family can keep the main door open for air while staying secure, and the threshold designed in from the start rather than added later: these are the details that separate a designed entrance from a door that was simply bought. The [jaali screen facade guide](/blog/jaali-screen-facade-design-india) covers the jaali option in detail, and our [house elevation cost guide](/blog/house-elevation-design-cost-india) shows how the entrance treatment sits inside the full facade budget.
+
+## 6 main door mistakes Indian homeowners keep making
+
+**1. Buying the same size as the bedroom doors.** A 3 ft × 7 ft leaf at the entrance, identical to every internal door, gives the house no hierarchy. The main door should be the largest in the house — at least 3.5 ft wide, taller if the porch allows.
+
+**2. Choosing the style before fixing the direction.** Families pick a carved double door, then discover the plot's road forces a south-west entrance and the door sits against a corner. Direction and position are decided on the plan; the style follows. The Shiv Vastu Analysis video on the seven biggest main door mistakes opens with exactly this error — the wrong direction, and a door that opens the wrong way.
+
+**3. Skipping the threshold, or letting it crack.** No dehleez means rain splash, dust and insects walk straight in, and a cracked stone sill looks neglected on day one. Budget the threshold into the door package, not as an afterthought.
+
+**4. Leaving the entrance dark and cluttered.** A shoe rack, dustbin or broken items piled at the door is the most-cited Vastu fault in the videos and the guides — and the easiest to fix. Keep the entry clean, lit and inviting: two wall lights, a nameplate, nothing stored against the leaf.
+
+**5. Putting a pole, tree or staircase dead in front of the door.** Vastu calls this vedh, and the practical cost is real: a pole in line with the door blocks the approach and the view, and a staircase facing the main door sends every arrival straight into a climb. Check the approach from the gate, not just from inside.
+
+**6. Ignoring a creaking, sticking or damaged door.** A noisy, hard-to-open door is considered to repel good energy — and it signals swollen, poorly hung or unmaintained joinery. Plane it, oil the hinges, fix it. A tired main door with peeling paint is the single most-cited inauspicious sign in the guides, and it is also the cheapest thing on this list to repair.
+
+## What a main door costs in Ajmer
+
+No published Ajmer-only main-door rate card was found while researching this guide, so the ranges in this post are national 2026 figures from published Indian guides — use them as the comparison point and get itemised local quotes before budgeting. The two cost tables above already carry the ranges, but here is how to read them as an Ajmer homeowner. First, separate the leaf from the package: a leaf price that excludes the frame, the hardware and the fitting is not comparable with an installed price. Published guides add roughly 18% GST plus frame, hardware and installation (fitting commonly ₹800–3,000 per door), and a smart lock adds ₹8,000–35,000 on top. Second, timber grade drives the spread: a teak door at ₹800 per sq ft and one at ₹1,500 per sq ft are different doors — ask which grade of teak, whether it is seasoned, and whether the price includes both faces sealed. Third, the cheapest sensible main door for an Ajmer independent house is a panelled engineered-wood door at roughly ₹8,000–40,000 installed, and the most common upgrade path is a solid teak single leaf at ₹25,000–1,20,000; the carved double leaf at ₹35,000–1,50,000 or more is a deliberate statement, not a default. Get three itemised quotes — leaf, frame, hardware, fitting, GST, each on its own line — and judge the studio and the carpenter on whether their numbers add up. The [pooja room Vastu guide](/blog/pooja-room-design-vastu-small-house-india) and the [toilet Vastu direction guide](/blog/toilet-vastu-direction-india) use the same approach for their rooms: tradition first, then the numbers, then the local quote.
+
+## Frequently asked questions
+
+**What is the best direction for the main door as per Vastu?**
+
+North, east and north-east are traditionally considered the best directions for a main door in India, because they catch gentle morning light and avoid harsh afternoon sun. The exact position on the wall matters more than the broad direction: Vastu divides each side into eight positions, and the third and fourth positions are the ones most often called favourable.
+
+**What is the standard size of a main door in India?**
+
+A standard main door in India is 1,000–1,200 mm wide and 2,100 mm tall, roughly 3.5–4 feet by 7 feet, against 900 mm for bedrooms and 700–750 mm for bathrooms. Go taller — 2,400 mm or 8 feet — if the porch ceiling allows, with a fixed panel above. Never make the main door smaller than the bedroom doors.
+
+**How much does a main door cost in India in 2026?**
+
+Published 2026 Indian guides put a panelled main door at roughly ₹8,000–40,000 installed, a modern minimalist door at ₹25,000–1,20,000, a traditional carved teak door at ₹35,000–1,50,000 or more, and a pivot statement door at ₹60,000–2,50,000 or more. Hardware, locks and fitting are often extra, so get an itemised quote.
+
+**Which material is best for the main door of a house in India?**
+
+Solid teak is the best choice for an Indian main door: it resists termites and monsoon swelling, takes carving and lasts decades if oiled every two to three years. Engineered wood with a teak veneer is the value alternative — flatter and more stable. WPC suits wet entrances, and a steel safety door works best behind a wooden main door.
+
+**Is a south-facing main door bad as per Vastu?**
+
+No. A south or south-west main door is traditionally considered less ideal, not unlucky, and many homes with south-facing doors do well. Vastu guides suggest remedies rather than rebuilding: a raised threshold, auspicious symbols such as Ganesha or a swastika, a brass toran, strong warm lighting, and keeping the entry spotless, bright and well proportioned.
+
+**Should the main door open inwards or outwards?**
+
+Vastu tradition says the main door should open inwards and clockwise, drawing guests and energy into the house. Most Indian architects agree for practical reasons too: an inward door does not swing onto the porch or street, stays sheltered from rain, and keeps the security grille usable. Outward opening works only with a deep, covered porch.
+
+## Book Site Consultation
+
+The cheapest main door is the one designed with the house, not chosen after the walls are up — the opening sized on the plan, the direction and the pada checked before the lintel is cast, the threshold and the hardware drawn in rather than added later. [Book a site consultation](/contact) and Design Plus will check your plot's orientation and approach, size the main door to your facade and your furniture, and give you an itemised estimate for the door, the frame and the hardware — separately, in writing — before you commit to anything. Bring your floor plan and your carpenter's quote if you have them, and judge the studio on whether its numbers add up.`,
+  },
 ];
 
 export function getBlogHubPost(slug: string): BlogHubPost | undefined {
