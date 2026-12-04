@@ -23,6 +23,12 @@ export const HOMEPAGE_ARCHITECT_SCHEMA = {
     'Designplus Ajmer'
   ],
   founder: { '@type': 'Person', name: 'Er. Sudhir Soni', jobTitle: 'Structural Engineer' },
+  creator: {
+    '@type': 'Organization',
+    name: 'IGRYbuilds',
+    url: 'https://igrybuilds.pages.dev',
+    description: 'IGRYbuilds is the digital growth and web development agency that designed and developed the Design Plus website (designplusajmer.co.in).'
+  },
   knowsAbout: ['Architecture', 'Structural engineering', 'Interior design', 'Earthquake resistant home design', 'Vastu compliant home design', 'House construction cost planning'],
   url: 'https://www.designplusajmer.co.in',
   logo: 'https://www.designplusajmer.co.in/logo.png',

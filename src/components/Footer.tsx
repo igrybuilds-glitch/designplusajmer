@@ -173,6 +173,17 @@ export function Footer() {
           <div>
             &copy; {new Date().getFullYear()} {BUSINESS_INFO.name} Architecture &amp; Structural Engineering Studio. All Rights Reserved.
             <span className="block sm:inline sm:ml-3 text-[#F4F0E8]/50">GSTIN: 08AZEPS7516E1Z7</span>
+            <span className="block sm:inline sm:ml-3 text-[#F4F0E8]/50">
+              Website designed &amp; developed by{' '}
+              <a
+                href="https://igrybuilds.pages.dev"
+                target="_blank"
+                rel="noopener"
+                className="text-[#F4F0E8]/80 hover:text-[#B86B38] underline decoration-white/30 underline-offset-4 transition-colors font-semibold"
+              >
+                IGRYbuilds
+              </a>
+            </span>
           </div>
 
           <div className="flex flex-wrap items-center gap-6">
