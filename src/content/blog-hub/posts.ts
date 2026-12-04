@@ -9700,6 +9700,200 @@ Vastu tradition says the main door should open inwards and clockwise, drawing gu
 
 The cheapest main door is the one designed with the house, not chosen after the walls are up — the opening sized on the plan, the direction and the pada checked before the lintel is cast, the threshold and the hardware drawn in rather than added later. [Book a site consultation](/contact) and Design Plus will check your plot's orientation and approach, size the main door to your facade and your furniture, and give you an itemised estimate for the door, the frame and the hardware — separately, in writing — before you commit to anything. Bring your floor plan and your carpenter's quote if you have them, and judge the studio on whether its numbers add up.`,
   },
+  {
+    slug: 'window-design-house-india-types-sizes',
+    seoTitle: 'Window Design India: Types, Sizes & Costs 2026',
+    title: 'Window Design for a House in India (2026): Types, Sizes, Materials and Real Costs',
+    description: 'Window design for a house in India: 13 window types compared, standard sizes by room, sill heights, frame materials and real 2026 installed costs.',
+    date: '2026-12-04',
+    category: 'Guides',
+    image: '/images/blog/sustainable-eco-friendly-architecture-ajmer.jpg',
+    faqs: [
+      { question: 'What is the standard window size for a house in India?', answer: 'Bedroom windows are commonly 4 ft × 4 ft, living room windows 5–6 ft × 4 ft, kitchen windows 4 ft × 3 ft and bathroom ventilators 2 ft × 1.5 ft. Check each room against the National Building Code rule that openable window area must be at least 10 per cent of the carpet area.' },
+      { question: 'Which type of window is best for a house in India?', answer: 'Casement windows are the best all-round choice for Indian houses: they open fully, seal tightly against dust and monsoon rain, and suit bedrooms and kitchens. Sliding windows suit balconies and tight rooms where a swinging shutter would hit furniture. Fixed picture windows are best where you want a view and light but no ventilation, such as a stair hall.' },
+      { question: 'How much does a window cost per sq ft in India in 2026?', answer: 'Published 2026 Indian guides put uPVC sliding windows at roughly ₹300–800 per sq ft installed, aluminium sliding windows at ₹450–750 in the common 38 mm series, aluminium casements at ₹550–950, and branded system windows at ₹900–1,800. Mesh adds about ₹100–250 per sq ft and GST is usually extra, so always compare itemised quotes, not headline rates.' },
+      { question: 'What is the standard sill height for windows in India?', answer: 'The traditional default in Indian homes is a sill at 900 mm with the window head at the 2,100 mm lintel line. Design-led guides now recommend 600–750 mm for living rooms and bedrooms, so a seated person gets a view, 1,050–1,200 mm in kitchens above the counter, and about 1,500 mm in bathrooms for privacy while admitting light and air.' },
+      { question: 'Which is better, uPVC or aluminium windows in India?', answer: 'uPVC is the better value pick for most Indian homes: it insulates against heat and noise, never rusts, resists termites and needs almost no maintenance. Aluminium wins where you want slim frames and very large spans, but bare aluminium conducts heat, so insist on a thermal break and a powder-coated finish, and expect to pay more per sq ft.' },
+      { question: 'How many windows should a room have in India?', answer: 'Count area, not windows: the National Building Code asks for openable window area of at least 10 per cent of the room’s carpet area, and bright rooms usually want 12–20 per cent. Two smaller windows on opposite walls beat one large window, because cross-ventilation moves air through the room instead of letting it sit still.' }
+    ],
+    content: `Every Indian home is judged twice a day by its windows — once in the morning, when the first light decides whether the rooms feel bright or gloomy, and once in the afternoon, when the west sun decides whether they feel like an oven. In Ajmer, where summer afternoons cross 40°C and dry winds carry dust into every gap, window design for a house in India is not about a hole in the wall with glass in it. It is the room's lungs, its sunscreen and its view, all in one frame — and it is the part of the house most often chosen from a catalogue photograph, on price alone, and regretted for twenty years. A window that is too small leaves a room dark and stuffy; one that is too large bakes it; one with the wrong opening mechanism rattles, leaks or refuses to slide within two monsoons. This guide works through window design for a house in India the way an architect would: the type first, then the size, then the sill height, then the frame and the glass — with the 2026 costs for each choice, so you can check your fabricator's quote instead of trusting it blindly.
+
+**Short answer:** A good window for an Indian house is a casement window in the bedroom (it opens fully and seals tight), a sliding window where space is tight, sized so the openable area is at least 10 per cent of the room's carpet area — a 4 ft × 4 ft window for a 12 ft × 12 ft bedroom, 5–6 ft × 4 ft for the living room — with the sill at 600–750 mm in living areas, uPVC for value or aluminium with a thermal break for large spans, and toughened glass on every large or low pane. Installed 2026 costs in published Indian guides run roughly ₹300–800 per sq ft for uPVC and ₹450–1,800 for aluminium, before GST. Costs below are indicative national ranges; confirm them with itemised local quotes before budgeting.
+
+## The 13 window types used in Indian homes
+
+Windows are named by how the shutter opens, and the opening mechanism decides almost everything that matters: how much air actually moves, how well the window seals against dust and rain, how much space it needs, and what it costs. The Ansari Architects video on aluminium window configurations walks through thirteen of them — fixed, sliding, casement, top-hung, bottom-hung, tilt and turn, bi-fold, vertical sliding, louvre, corner, bay, bow and combination windows — and its central point is the one this guide is built on: pick the configuration by room layout, ventilation need and practical use, not by how it looks in a photograph. The table below compares them on the three questions that decide the choice.
+
+| Window type | How it opens | Ventilation | Best for |
+|---|---|---|---|
+| Casement (side-hung) | Hinged at the side, swings out or in like a door | Excellent — full opening | Bedrooms, living rooms, kitchens |
+| Sliding | Sashes glide sideways on tracks | Good — about 50% of the area | Balconies, apartments, tight rooms |
+| Fixed / picture | Does not open | None | Framing a view, stair halls, daylight |
+| Awning (top-hung) | Hinged at the top, opens out from the bottom | Good, rain-tolerant | Bathrooms, kitchens, above fixed glass |
+| Hopper (bottom-hung) | Hinged at the bottom, opens in from the top | Good, secure | Toilets, basements, utility rooms |
+| Tilt and turn | Tilts in at the top or swings fully open | Excellent | Premium bedrooms, high-rise flats |
+| Pivot | Sash rotates on a central pivot | Good | Statement panes, easy cleaning |
+| Bi-fold | Panels fold back against each other | Excellent — nearly full opening | Living room to balcony, wide walls |
+| Vertical sliding | Sash slides up and down | Good | Heritage-style homes, narrow openings |
+| Louvre (jalousie) | Horizontal slats tilt open together | Good, constant airflow | Bathrooms, stairwells, humid rooms |
+| Bay | Three units project out at angles | Excellent light | Villas, living rooms |
+| Bow | Four or more panels in a gentle curve | Excellent light | Premium living rooms, facades |
+| Corner | Two windows meet at a corner with no post | Excellent light and view | Corner living rooms, premium homes |
+| Combination | Fixed glass + an opening sash in one frame | Depends on the sash | Large walls that need light and air |
+
+Casement is the default pick for most Indian rooms, and for a simple reason: it is the only common type that opens its whole area. A 4 ft × 4 ft casement gives you 16 sq ft of ventilation; the same size in a sliding window gives you about 8 sq ft, because one sash always sits behind the other. Casements also seal the best — the sash presses against a gasket when it closes, which is why they are the right choice where dust and monsoon rain are the enemy. Their weakness is the swing: a casement that opens inwards needs clear wall space inside, and one that opens outwards needs a clear facade, so they are a poor fit where a bed, a sofa or a walkway sits against the window wall.
+
+Sliding windows are the Indian apartment standard for the opposite reason: they need no swing space at all. That makes them ideal for balconies, for rooms where furniture crowds the window wall, and for very wide openings where two or three tracks can carry multiple panels. The price is ventilation — only half the opening ever moves air — and sealing, because a sliding sash can never press as tightly as a hinged one. In a dusty city, that gap is where the fine dust comes in. If you choose sliding, budget for the better rollers and the mesh track: the commonest complaint about Indian sliding windows is not the glass, it is a shutter that jumps its track or grinds on dust two years in.
+
+Fixed picture windows do one job and do it brilliantly: they frame a view and pour in light. Use them where you want daylight but no air — a stair hall, beside the main door as a side-light, or the centre panel of a large living-room wall with opening sashes on either side. Never use a fixed window alone in a habitable room; a room with no opening window is a room that cannot breathe. Awning windows — top-hung, opening out from the bottom — are the small-workhorse type: they can stay open in light rain, which is why they are the standard bathroom and kitchen choice, and they sit well above a fixed pane as the opening half of a combination window. Hopper windows, hinged at the bottom and opening inwards from the top, do similar duty in toilets and utility rooms, where security matters more than a view.
+
+The premium types earn their price only where the room asks for them. A bay window projects out of the wall and turns a flat living room into a room with a seat, a view in three directions and far more light — but it needs structure, weatherproofing at the projection and a bigger budget. A pivot window rotates on a central pin, so a very large pane can be opened and cleaned from inside; it suits statement panes and double-height spaces. Tilt and turn windows do two jobs in one frame — tilt in at the top for secure night ventilation, swing fully open for cleaning and full air — and are the right answer for high-rise flats where an outward casement is a wind risk. Louvre windows, with their tilting glass slats, give constant airflow with privacy, which is why they still appear in bathrooms and stairwells, though they seal poorly against dust and are a weak choice for air-conditioned rooms. Bi-fold windows fold a whole wall away and are the dramatic option for a living room opening onto a balcony — wonderful in the right house, and a waste of money on a wall that faces a neighbour's blank wall.
+
+## Window sizes in India: the standard sizes by room
+
+Indian fabricators stock and quote against a small set of standard sizes, and the table below is the set to hold your fabricator to. They are starting points, not rules: scale up for a larger room, a better view or brighter light — and always size against the 10 per cent rule first, which is explained below the table.
+
+| Room | Standard size (W × H) | Notes |
+|---|---|---|
+| Bedroom | 4 ft × 4 ft (1,200 × 1,200 mm) | Balances light, privacy and wall space for furniture |
+| Living room | 5 ft × 4 ft to 6 ft × 4 ft (1,500–1,800 × 1,200 mm) | Larger for view and daylight; shade the west and south |
+| Kitchen | 4 ft × 3 ft (1,200 × 900 mm) | Sits above the counter; pair with an exhaust |
+| Bathroom | 2 ft × 1.5 ft (600 × 450 mm) | Small for privacy; an awning or louvre sheds monsoon rain |
+| Guest / compact bedroom | 3 ft × 4 ft (900 × 1,200 mm) | Smaller rooms, still clears the 10 per cent rule |
+| Stair hall / passage | 2 ft × 4 ft or a fixed pane | Light and ventilation for a space with no other opening |
+
+The single most useful number in Indian window sizing comes from the National Building Code (NBC 2016): for a habitable room, the openable window area should be at least 10 per cent of the room's carpet area for light and ventilation. Some local bye-laws phrase it as one-seventh to one-eighth of the floor area for light plus ventilation combined, and the old thumb rules in civil engineering practice put glazed area at 8–10 per cent of floor area and total window opening at 10–20 per cent depending on climate. Treat 10 per cent as a minimum, not a target — a bright, well-aired room usually wants 12 to 20 per cent.
+
+A worked example makes the rule concrete. A 12 ft × 12 ft bedroom has about 13.4 sq m of carpet area, so it needs at least 1.34 sq m — roughly 14.4 sq ft — of openable area. A single 4 ft × 4 ft casement is 16 sq ft of opening, which comfortably clears the floor because the whole sash opens. The same 4 ft × 4 ft window as a slider gives only about 8 sq ft of ventilation, because only half the area ever opens — so a sliding-window bedroom of that size needs a second window, or a bigger one, to meet the same rule. That distinction between glazed area and openable area is exactly why the operation type matters as much as the size, and why a room's window count should be decided by area, not by habit.
+
+Indian Standard IS 3362 gives the same sizes in a modular language that fabricators and site engineers still use: each module is 100 mm, and a window is designated by its opening in modules — a 6 WS 12 window is a 600 × 1,200 mm opening, a 12 WT 12 is 1,200 × 1,200 mm. The frame is made 10 mm smaller than the opening (a 5 mm margin all round) so it can be fixed easily, with a tolerance of ±3 mm on overall dimensions. You do not need to memorise the designations, but if your drawing carries them, check that the opening, the frame and the shutter sizes on the schedule agree — a frame ordered to the opening size instead of 10 mm under it is a frame that will not fit.
+
+## Sill heights: where the bottom of the window sits
+
+The sill — the height of the window's bottom edge above the finished floor — is the quietest decision in a window schedule and the one residents feel every day, because it sets what you see from a chair, what furniture fits below the window, and how private the room is.
+
+| Room | Sill height | Why |
+|---|---|---|
+| Living / bedroom | 600–750 mm (2–2.5 ft) | Low enough for a seated view, high enough for a bed or sofa below |
+| Kitchen | 1,050–1,200 mm (above counter) | Clears the worktop and backsplash; the window starts where the counter ends |
+| Bathroom | About 1,500 mm (5 ft) | High for privacy while still admitting light and air |
+| Traditional default (all rooms) | 900 mm | The old PWD pattern: sill at 900, head at the 2,100 mm lintel line |
+
+The traditional Indian default — a sill at 900 mm with the head at the 2,100 mm lintel line shared with the doors — is still what most builders will give you if you say nothing. It is not wrong, but it is a compromise from an era of small steel windows, and design-led guides now recommend lower sills in living areas for a reason: a sill at 600–750 mm gives a seated person a view out, lets in more low daylight, and suits older residents and wheelchair users, who should have handles within 800–1,000 mm and a sill around 450–600 mm with safe glazing. Higher sills free the wall below for furniture, storage or a counter, and add privacy — which is why the kitchen sill sits above the worktop and the bathroom sill sits at 1,500 mm. Whatever sill you choose, keep the head height high: the top of the window governs how deep daylight reaches, and a side window lights a room to roughly 2 to 2.5 times its head height. A window with its head at 2.1 m lights usefully to about 4.5–5 m into the room; a deeper room needs help — a clerestory high on the wall, a skylight, or windows on a second wall. Tall windows light deeper than wide ones of the same area, because daylight depth follows head height, not width.
+
+## Frame materials: uPVC vs aluminium vs wood vs steel
+
+The window type is the shape; the frame material is its body. This is the first cost-and-performance fork, and it is where most Indian buyers go wrong — because a frame that looks identical from the outside can hide a completely different section thickness, and that hidden difference decides whether the window lasts five years or twenty.
+
+| Frame | Strengths | Watch-outs | Cost (₹/sq ft, indicative 2026) |
+|---|---|---|---|
+| uPVC | Best all-round value; good thermal and acoustic insulation; termite and rust proof; low maintenance | Steel reinforcement needed for large spans | 250–1,500+ |
+| Aluminium | Slimmest sightlines, largest spans, modern look, very strong | Bare metal conducts heat; insist on a thermal break | 350–3,000 |
+| Wood | Warm, premium, classic, heritage fit | 2.5–4× uPVC over 10 years once repainting and monsoon sealing are counted | 500–1,500+ |
+| Steel (MS) | Slimmest of all, Crittall heritage look | Rusts without coating; niche | Varies |
+
+For most new Indian homes, uPVC is the default value pick and aluminium with a thermal break is the choice when you want big, slim spans. Wood and steel are tradition and luxury. The cost bands overlap because they depend heavily on profile, glazing and size — a basic uPVC slider and a premium aluminium system window are different products that happen to share a unit.
+
+Aluminium deserves a closer look because it is what most Indian fabricators actually sell, and because its pricing is the easiest to be misled by. Aluminium sections are sold by series, and the number is the depth of the section in millimetres: the 25 mm series is the lightest and cheapest, suited to small windows and internal partitions; the 38 mm series is the common standard for residential sliding windows; the 45 mm series is heavier, suited to large windows, sliding doors and exposed sites. The wall thickness matters as much as the series: 1.2 mm is the minimum for a small window, 1.5–2.0 mm is the standard for a good residential window, and 2.0–2.5 mm is used for large sliding doors and coastal or high-wind sites. A fabricator who quotes a series without stating the wall thickness has quoted only half the specification, and the missing half is where the saving — and the future rattle — hides. Aluminium windows are governed by IS 1948:2024, and IS 1081 covers the fixing and glazing of metal frames.
+
+The finish is the second aluminium decision. Powder coating is the standard finish for Indian homes: an electrostatically applied powder baked onto the aluminium, available in white, brown, grey, black and wood finishes, durable for ten years or more if done properly — ask for the powder-coating brand and a thickness of 40–60 microns, and see a sample of the exact colour before ordering. Anodising is harder and more durable in coastal air but comes in fewer colours and costs more. A plain mill finish — bare aluminium — should never be used for a window, because it oxidises and stains within a year.
+
+## Glass: the half of the window you look through
+
+Glass is the second half of the specification, and the wrong glass in the wrong place is a safety problem, not only a quality problem. Float glass — ordinary clear glass — is the cheapest and most common; in 4–5 mm thickness it suits small windows, and in 6 mm it suits standard windows. But float glass breaks into large, sharp shards, so it should never be used where a person can fall against it: shower partitions, large sliding doors, low windows and balustrade panels. Toughened glass is heat-treated so it is four to five times stronger than float glass and, when it does break, shatters into small, blunt granules; it is the correct glass for sliding doors and any large pane. Laminated glass is two sheets bonded with a plastic interlayer; it stays in place when broken, which makes it the safest choice for skylights, balustrades and overhead glass, and it also reduces noise.
+
+| Glass type | Thickness | Breaks as | Use in the home |
+|---|---|---|---|
+| Float (clear) | 4–6 mm | Large sharp shards | Small windows, fixed panels |
+| Toughened | 8–12 mm | Small blunt granules | Sliding doors, large windows, low panes |
+| Laminated | 6–12 mm (two sheets) | Stays in the frame | Skylights, balustrades, overhead glass |
+| Double-glazed unit | 18–24 mm overall | Per pane | West windows, homes near a busy road |
+| Frosted / fluted | 5–8 mm | Sharp shards (float base) | Bathroom windows, privacy without curtains |
+| Tinted / reflective | 5–8 mm | Sharp shards (float base) | West and south windows, glare control |
+
+Two practical checks. First, ask for the glass thickness and type in writing, and check toughened glass for its etched mark — a small logo and the standard number printed in a corner — because a fabricator who claims toughened glass without the mark is usually selling float glass at a toughened price. Second, double-glazed units — two panes with an air gap — reduce heat and noise and are worth the cost on west-facing windows and in homes near a busy road. Frosted, fluted or tinted glass gives privacy without curtains and is standard for bathroom windows; tinted and reflective glass also cuts glare on west and south openings, which is where Ajmer homes need it most.
+
+## What windows cost in India in 2026
+
+No published Ajmer-only window rate card was found while researching this guide, so the ranges in this post are national 2026 figures from published Indian guides — use them as the comparison point and get itemised local quotes before budgeting. The two cost tables above already carry the ranges; here is how to read them as an Ajmer homeowner.
+
+| Window system | Indicative cost (₹/sq ft, installed, 2026) | Notes |
+|---|---|---|
+| Aluminium sliding, 25 mm series | ₹280–450 | Small windows, internal partitions |
+| Aluminium sliding, 38 mm series | ₹450–750 | The residential standard; 5 mm float glass |
+| Aluminium sliding, 38 mm upgraded | ₹600–900 | 6 mm glass, branded rollers |
+| Aluminium sliding, 45 mm series | ₹650–1,100 | Large windows, sliding doors |
+| Aluminium casement | ₹550–950 | Best sealing against dust and rain |
+| Branded system windows | ₹900–1,800 | Premium homes, high-rise, coastal |
+| uPVC sliding | ₹300–800 | 2-track; 3-track with mesh ₹450–900 |
+| uPVC casement | ₹700–1,200 | Good insulation, low maintenance |
+| Wooden sliding | ₹700–1,500+ | Premium look, needs upkeep |
+| Mesh (add-on) | +₹100–250 | Per sq ft, on top of the window rate |
+
+Three things to note. First, a per-square-foot rate is only comparable when the series, the track count and the glass specification match — a ₹450 quote for a 25 mm series with 1.2 mm walls and float glass is a different window from a ₹750 quote for a 38 mm series with 1.5 mm walls and 6 mm glass. Second, GST is usually extra — published guides quote supply and installation before GST — and hardware is usually included in the rate, though premium locks, handles and patch fittings can add ₹2,000–8,000 per door. Third, the cheapest sensible window for an Ajmer independent house is a 38 mm series aluminium slider or a uPVC casement at roughly ₹450–800 per sq ft installed; the most common upgrade path is a branded system window at ₹900–1,800 for the living room and the west-facing bedrooms, where sealing and heat matter most. Get three itemised quotes — series, wall thickness, glass type and thickness, hardware brand, finish, rate per sq ft, each on its own line — and judge the fabricator on whether the numbers add up. Our [main door design guide](/blog/main-door-design-house-india-vastu) uses the same approach for the entrance: tradition first, then the numbers, then the local quote.
+
+## Windows for Ajmer's hot, dry climate
+
+Ajmer sits in a hot, dry climate, and that changes the window brief in four ways. First, orientation matters more than size. North and east windows can be generous because they bring cool, even, low-heat light; west and south openings should be more restrained or well shaded. This happens to agree with Vastu, which favours larger windows to the north, east and north-east and smaller ones to the west and south, avoiding the south-west — treat that as guidance harmonised with the sun, not as a rule that overrides it. Second, the window-to-wall ratio — the glazed area divided by the external wall area of a room — is the number that decides how much heat the room gains. For most Indian rooms a ratio of about 20–40 per cent, with good low-SHGC glass and external shading, is the sweet spot; past that, the Eco-Niwas Samhita (ENS 2018) energy code starts demanding lower-SHGC, higher-spec glazing, with the wall envelope's RETV held at or below 15 W per sqm. Third, shading beats glass: a chhajja above the window, a deep reveal, or a jaali screen in front of a west opening cuts the heat before it reaches the glass, and glass alone can never do that job as cheaply. Our [jaali screen facade guide](/blog/jaali-screen-facade-design-india) covers the screen option in detail, and the [thermal mass cooling guide](/blog/thermal-mass-cooling-home-design-india) shows how windows, shading and heavy walls work together in a hot climate. Fourth, dust and monsoon decide the hardware: casements seal better than sliders against dust, awning windows can stay open in light rain, every sliding window needs drainage holes in its outer track or it will fill with rainwater and leak inside, and a mesh track on every opening window is not optional in a city where the dry wind carries dust for months. The [courtyard house guide for Rajasthan's hot climate](/blog/courtyard-house-design-rajasthan-hot-climate) and the [45-degree hot climate home guide](/blog/hot-climate-home-design-india-45-degrees) both treat the window as part of a cooling system, not as a decoration — cross-ventilation through opposite windows, high vents that let hot air out, and shade that keeps the sun off the glass.
+
+## 6 window mistakes Indian homeowners keep making
+
+**1. Counting a sliding window as a full opening.** A 4 ft × 4 ft slider ventilates about 8 sq ft, not 16. Bedrooms sized on the slider's glass area end up stuffy, and the fix — a second window — costs more than choosing a casement in the first place.
+
+**2. Choosing the type before fixing the room.** Families pick a bi-fold wall for the living room, then discover the wall faces a neighbour's blank wall and the furniture blocks the fold. Type follows room, orientation and furniture — the Ansari Architects video opens with exactly this error, and it is the commonest one in the guides.
+
+**3. Comparing quotes on the per-square-foot rate alone.** A quote that states only a rate, with no series, wall thickness or glass, is a quote for a different product. A quote 30 per cent below the others usually means thinner sections, float glass sold as toughened, or unbranded hardware. Compare itemised specifications, like with like.
+
+**4. Skipping the mesh and the drainage holes.** No mesh means mosquitoes and dust with every open window; no drainage holes in the outer track means the first heavy monsoon fills the track and leaks inside. Both are cheap at ordering time and expensive to add later.
+
+**5. Accepting a mill finish or an unbranded roller.** Bare aluminium oxidises and stains within a year, and a cheap roller is the part that fails first — the shutter starts grinding, then jumping its track. Ask for the powder-coat brand and microns, and the hardware brand, in writing.
+
+**6. Ordering without measuring in three places.** Indian openings are rarely square. A fabricator who measures each opening at the top, middle and bottom — and builds to the smallest measurement — is the one whose windows fit. A frame ordered to the drawing size, without a site measurement, is a frame that will be planed, packed or forced.
+
+## Writing a window schedule (W1, W2…)
+
+Architects do not scatter sizes across a drawing; they tag every window type with a code and list it in a schedule. This keeps the drawing readable, lets the fabricator quote in bulk, and guarantees the 10 per cent rule is met room by room. A schedule for a typical Ajmer 3BHK looks like this:
+
+| Tag | Size (W × H) | Sill | Type | Where | Qty |
+|---|---|---|---|---|---|
+| W1 | 5 ft × 4 ft | 750 mm | Sliding | Living room | 1 |
+| W2 | 4 ft × 4 ft | 750 mm | Casement | Bedrooms | 3 |
+| W3 | 4 ft × 3 ft | 1,100 mm | Casement | Kitchen | 1 |
+| W4 | 2 ft × 1.5 ft | 1,500 mm | Awning | Bathrooms | 2 |
+| W5 | 6 ft × 4 ft | 750 mm | Fixed + casement | Living room feature wall | 1 |
+
+How to do it: group identical windows under one tag — three identical bedroom windows are all W2, not W2, W3 and W4. List width × height, sill, operation type, glazing and quantity for each tag, with a small elevation if the design is unusual. Check each room against the 10 per cent openable-area rule as you assign tags, remembering that sliding windows open only about half their area. Cross-reference the tags on the floor plan and elevations so site staff and the fabricator read the same thing. Add a remarks column for safety glass (toughened or laminated for low or large panes), mesh, grilles and restrictors. If your plot is still at the planning stage, get the schedule drawn before the lintels are cast — moving a window later means breaking a wall, and our [3D home elevation guide for Ajmer](/blog/3d-home-elevation-design-ajmer) shows how to test the window sizes and positions on a render before you commit to them.
+
+## Frequently asked questions
+
+**What is the standard window size for a house in India?**
+
+Bedroom windows are commonly 4 ft × 4 ft, living room windows 5–6 ft × 4 ft, kitchen windows 4 ft × 3 ft and bathroom ventilators 2 ft × 1.5 ft. Check each room against the National Building Code rule that openable window area must be at least 10 per cent of the carpet area.
+
+**Which type of window is best for a house in India?**
+
+Casement windows are the best all-round choice for Indian houses: they open fully, seal tightly against dust and monsoon rain, and suit bedrooms and kitchens. Sliding windows suit balconies and tight rooms where a swinging shutter would hit furniture. Fixed picture windows are best where you want a view and light but no ventilation, such as a stair hall.
+
+**How much does a window cost per sq ft in India in 2026?**
+
+Published 2026 Indian guides put uPVC sliding windows at roughly ₹300–800 per sq ft installed, aluminium sliding windows at ₹450–750 in the common 38 mm series, aluminium casements at ₹550–950, and branded system windows at ₹900–1,800. Mesh adds about ₹100–250 per sq ft and GST is usually extra, so always compare itemised quotes, not headline rates.
+
+**What is the standard sill height for windows in India?**
+
+The traditional default in Indian homes is a sill at 900 mm with the window head at the 2,100 mm lintel line. Design-led guides now recommend 600–750 mm for living rooms and bedrooms, so a seated person gets a view, 1,050–1,200 mm in kitchens above the counter, and about 1,500 mm in bathrooms for privacy while admitting light and air.
+
+**Which is better, uPVC or aluminium windows in India?**
+
+uPVC is the better value pick for most Indian homes: it insulates against heat and noise, never rusts, resists termites and needs almost no maintenance. Aluminium wins where you want slim frames and very large spans, but bare aluminium conducts heat, so insist on a thermal break and a powder-coated finish, and expect to pay more per sq ft.
+
+**How many windows should a room have in India?**
+
+Count area, not windows: the National Building Code asks for openable window area of at least 10 per cent of the room’s carpet area, and bright rooms usually want 12–20 per cent. Two smaller windows on opposite walls beat one large window, because cross-ventilation moves air through the room instead of letting it sit still.
+
+## Book Site Consultation
+
+The cheapest window is the one designed with the house, not chosen after the walls are up — the type picked by room, the size checked against the 10 per cent rule, the sill set for the people who will sit beside it, and the frame, glass and hardware written into an itemised quote before a single section is cut. [Book a site consultation](/contact) and Design Plus will check your plot's orientation and sun path, size every window to its room, and give you an itemised estimate for the windows — separately, in writing — before you commit to anything. Bring your floor plan and your fabricator's quote if you have them, and judge the studio on whether its numbers add up.`,
+  },
 ];
 
 export function getBlogHubPost(slug: string): BlogHubPost | undefined {
