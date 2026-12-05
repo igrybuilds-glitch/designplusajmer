@@ -9894,6 +9894,162 @@ Count area, not windows: the National Building Code asks for openable window are
 
 The cheapest window is the one designed with the house, not chosen after the walls are up — the type picked by room, the size checked against the 10 per cent rule, the sill set for the people who will sit beside it, and the frame, glass and hardware written into an itemised quote before a single section is cut. [Book a site consultation](/contact) and Design Plus will check your plot's orientation and sun path, size every window to its room, and give you an itemised estimate for the windows — separately, in writing — before you commit to anything. Bring your floor plan and your fabricator's quote if you have them, and judge the studio on whether its numbers add up.`,
   },
+  {
+    slug: 'house-painting-cost-per-sq-ft-india-2026',
+    seoTitle: 'House Painting Cost Per Sq Ft India 2026',
+    title: 'House Painting Cost Per Sq Ft in India (2026): Interior, Exterior and Real Rates',
+    description: 'House painting cost per sq ft in India 2026: interior ₹12–45, exterior ₹17–60, paint coverage per litre, paintable-area maths and worked examples.',
+    date: '2026-12-05',
+    category: 'Guides',
+    image: '/images/blog/interior-design-cost-per-sqft-ajmer.jpg',
+    faqs: [
+      { question: 'How much does house painting cost per sq ft in India in 2026?', answer: 'Published 2026 Indian guides put interior painting at roughly ₹12–45 per sq ft all-in, depending on grade: distemper ₹7–12, economy emulsion ₹12–18 and premium emulsion ₹20–30, with some guides reaching ₹25–45. Exterior painting runs about ₹17–60. Rates are per square foot of paintable wall area, not floor area, and GST is usually extra, so always compare itemised quotes.' },
+      { question: 'How do I calculate the paintable area of my house?', answer: 'Multiply your carpet area by 3 to 3.3 — the rule of thumb for internal walls plus ceilings. A 1,000 sq ft home therefore paints roughly 3,000–3,300 sq ft. For an exact figure, measure each room’s perimeter times its height, add the ceiling area, and deduct doors and windows larger than about half a square metre.' },
+      { question: 'How many litres of paint do I need for a 1000 sq ft house?', answer: 'A 1,000 sq ft home has about 3,000–3,300 sq ft of paintable area, and interior emulsion covers roughly 120–150 sq ft per litre per coat on a puttied wall. Two coats therefore need about 40–55 litres of emulsion, plus 20–30 litres of primer. Keep one spare litre of each colour for touch-ups.' },
+      { question: 'Is wall putty necessary before painting a new house?', answer: 'Yes, on new plaster: two coats of putty, sanded between, fill the pores and trowel marks so the finish looks smooth. On a previously painted wall in good condition, putty is usually unnecessary — touch-up putty and sanding are enough. Never use putty on exterior walls: it holds moisture behind the paint film and pushes the paint off.' },
+      { question: 'What is the difference between distemper and emulsion paint?', answer: 'Distemper is a cheap, chalk-based paint at ₹7–12 per sq ft all-in: flat and matte, but it chalks, washes poorly and repaints sooner. Emulsion is an acrylic paint at ₹12–30-plus: washable, richer in colour and longer lasting, which is why it is the default for living spaces. Distemper suits rental refreshes; emulsion suits homes you live in.' },
+      { question: 'When is the best time to paint a house in India?', answer: 'Paint in dry weather and avoid the monsoon: damp walls and high humidity stop paint curing and trap moisture under the film. New plaster needs 21–28 days to cure before any paint goes on, longer in the monsoon. In Ajmer, the dry months after the rains are the natural window, and exterior work should be scheduled before the heat peaks.' }
+    ],
+    content: `A painting quote is the smallest number in a house budget and the easiest to get wrong. It looks like one simple figure — a few rupees per square foot — but it hides three separate decisions: the paint grade, the preparation system underneath it, and whether the rate is labour-only or all-in with material. Get any one of those wrong and the cheapest quote becomes the most expensive wall in the house. This guide works through the house painting cost per sq ft in India in 2026 the way an architect would: the real published rates by paint type, the area you are actually painting, how much paint the job needs, and worked examples that let you check a painter's quote instead of trusting it blindly.
+
+**Short answer:** Interior painting in India in 2026 costs roughly ₹12–45 per sq ft of paintable wall area all-in — distemper ₹7–12, economy emulsion ₹12–18 and premium emulsion ₹20–30 — and exterior painting ₹17–60 depending on grade, height and scaffolding. The rate is per square foot of wall and ceiling area, which is about 3–3.3 times your carpet area, so a 1,000 sq ft home paints roughly 3,000–3,300 sq ft and costs about ₹60,000–99,000 in premium emulsion. Always compare itemised quotes — putty, primer, two coats, brand names — never a single blended number. No published Ajmer-only rate card was found while researching this guide, so the ranges below are national 2026 figures; confirm them with itemised local quotes before budgeting.
+
+## What house painting costs per sq ft in India in 2026
+
+Published 2026 Indian guides agree on the shape of the market and differ on the exact edges, because rates move by city, wall condition and brand. The table below gives the two most complete published 2026 rate sets side by side, so you can see the range instead of being handed one invented number. Both are all-in rates — material plus labour — per square foot of paintable wall area, and both exclude GST unless stated.
+
+| Paint type / job | Aaditya Interior, 2026 all-in | EasyCivil, mid-2026 material + labour |
+|---|---|---|
+| Distemper, two coats | ₹7–12 | ₹15–25 |
+| Economy emulsion (putty + primer + 2 coats) | ₹12–18 | ₹25–45 (interior system) |
+| Premium emulsion, washable | ₹20–30 | ₹40–70 |
+| Exterior weather-shield / exterior emulsion | ₹17–26 | ₹30–55 |
+| Texture / designer finish | ₹40–150+ | ₹80–250 |
+| Enamel on wood or metal | Not listed | ₹35–60 |
+| Whitewash / lime | Not listed | ₹8–14 |
+
+Read the table as a band, not a price list. Distemper is the cheapest honest job in the country: ₹7–12 per sq ft all-in in one published 2026 guide, ₹15–25 in another — the difference is how much preparation each guide's rate includes, which is exactly why the next section matters more than this table. Economy emulsion, the value middle for large areas and budget homes, runs ₹12–18 in one guide and ₹25–45 for the full putty-primer-two-coat system in the other. Premium emulsion — the default for living spaces, washable and richer in colour — is ₹20–30 in one guide, ₹25–45 for the standard interior system and ₹40–70 for the premium washable grade in the other. Exterior painting runs ₹17–26 for a weather-shield system in one guide and ₹30–55 in the other, with scaffolding above the first floor normally extra. Texture and designer finishes are ₹40–150-plus in one guide and ₹80–250 in the other — and they are per-wall luxuries, not per-home rates, a point the worked examples make concrete. Other published 2026 guides sit inside the same band: Asian Paints' guide puts interior painting at ₹12–45 and exterior at ₹18–60, NoBroker at ₹12–50 interior and ₹15–60 exterior, and HouseYog at ₹12–20 for basic interior, ₹22–35 for premium interior, ₹15–25 for basic exterior and ₹25–40 for premium exterior. When five independent guides land in the same band, the band is the truth — and any quote far below it is a different job, not a bargain.
+
+## What the per-square-foot rate actually buys
+
+The rate is not a price for colour. It is a price for a system, and the system is four layers, each with a job. The Shylus Updates video on painting work cost walks through the same build-up — wall putty cost, one coat of primer, two coats of emulsion, and a coat of whitewash — because that is how painters actually price a wall. For new internal plaster, the system is: surface preparation first, then two coats of wall putty sanded between, then one coat of primer, then two coats of emulsion. Each layer exists to solve a specific problem, and removing one does not save its cost; it transfers the cost to the layer above.
+
+Putty is the leveller. Two coats, sanded between, on walls that were never truly flat — it fills the pores and trowel marks so the finish looks smooth. Skipping putty on an uneven wall telegraphs every undulation through premium paint. Primer is the sealer. It stops the thirsty plaster from drinking the finish unevenly and gives the topcoats something uniform to grip — and skipping it means the first two emulsion coats do the primer's job at four times the price. The two finish coats are the colour and the washability: one coat hides poorly and wears fast, which is why single-coat "cheap" quotes repaint sooner and erase the saving. When a quotation itemises putty, primer and two coats separately, it is showing its work; when it offers one blended number, ask which layers are inside it.
+
+Three rules follow from the system. First, new plaster must cure before any paint touches it — at least 21 to 28 days, and longer in the monsoon. Fresh plaster is alkaline and damp; paint applied over it saponifies, discolours and peels, sometimes in sheets within a year. Second, never use putty on exterior walls. Exterior putty holds moisture behind the paint film and pushes it off; the exterior system is primer plus two coats of exterior emulsion, with a third coat worth considering on south and west faces. Third, a damp patch painted over always comes back, because the paint was never the problem. Find the leak first — waterproofing is a different trade from painting and a different budget, and our [terrace waterproofing cost guide](/blog/terrace-waterproofing-cost-per-sq-ft-india) covers what that job actually costs.
+
+## The area you are actually painting
+
+The single biggest error in a painting estimate is using the floor area. The rate is per square foot of paintable surface — walls plus ceilings — and that area is roughly three times the floor area, not equal to it. Published 2026 guides put the multiplier at carpet area × 3–3.3 (Aaditya Interior) and × 3–3.5 (EasyCivil). A 1,000 sq ft home therefore paints roughly 3,000–3,300 sq ft, and at ₹35 per sq ft that is ₹1.05–1.2 lakh — not the ₹35,000 that a floor-area calculation suggests. That single multiplication is the estimate most homeowners never do, which is why painting quotes feel arbitrary: the rate is small, but it multiplies by three thousand.
+
+To measure it properly rather than by ratio: walls are the perimeter of each room times its height, minus doors and windows; the ceiling is the floor area of each room; then add wardrobes, staircase soffits, balcony walls, the parapet and the external face. Deduct openings over about 0.5 sq m, and do not deduct the small ones — the reveals you would have to add back roughly cancel them. One worked room makes the ratio concrete: a 3.6 × 4.8 m room at 3 m height paints about 620 sq ft after door and window deductions, and five such zones make roughly 3,100 sq ft — carpet × 3.1, inside the band. If your painter quotes on floor area, ask him to re-measure on paintable area; if he quotes a lump sum with no area at all, you have no way to compare him with anyone.
+
+| Home size (carpet area) | Paintable area (× 3–3.3) | Premium emulsion ₹20–30 | Economy emulsion ₹12–18 |
+|---|---|---|---|
+| 600 sq ft (1BHK) | 1,800–1,980 sq ft | ₹36,000–59,400 | ₹21,600–35,640 |
+| 750 sq ft (2BHK) | 2,250–2,475 sq ft | ₹45,000–74,250 | ₹27,000–44,550 |
+| 1,000 sq ft (3BHK) | 3,000–3,300 sq ft | ₹60,000–99,000 | ₹36,000–59,400 |
+| 1,500 sq ft (independent house) | 4,500–4,950 sq ft | ₹90,000–1,48,500 | ₹54,000–89,100 |
+
+The figures above are own arithmetic from the published rates and the × 3–3.3 rule, before GST and before scaffolding. The 1,000 sq ft premium row matches Aaditya Interior's own published worked example exactly — ₹60,000–99,000 — which is a useful cross-check that the arithmetic and the rates agree. The same home in distemper at ₹7–12 comes to roughly ₹21,000–40,000: a ₹46,500 gap against premium emulsion at the mid rate, which is the entire decision most families face — washable, rich colour that lasts, versus a flat matte refresh at a third of the price. Neither is wrong, but the distemper choice should be made knowing it repaints sooner and washes poorly, not made by accident because the quote looked smaller.
+
+## How much paint you need: coverage per litre
+
+Painting is quoted per square foot and bought per litre, and most disputes on a painting job come from the gap between the two. The table below is the coverage each product actually gives per litre per coat, from EasyCivil's 2026 guide — the numbers that connect the quote to the tin.
+
+| Product | Coverage per litre per coat |
+|---|---|
+| Wall primer | 100–140 sq ft |
+| Interior emulsion, on putty | 120–150 sq ft |
+| Interior emulsion, on bare plaster | 70–100 sq ft |
+| Exterior emulsion | 90–120 sq ft |
+| Acrylic distemper | 80–100 sq ft |
+| Enamel, on primed wood or metal | 140–160 sq ft |
+| Wall putty | 15–20 sq ft per kg, two coats |
+
+Coverage on bare plaster is the number people forget. New plaster is porous and the first coat disappears into it — which is what the primer is for. Interior emulsion covers 120–150 sq ft per litre per coat on a puttied surface but only 70–100 on bare plaster, so skipping the primer to save money means the first two emulsion coats do the primer's job at four times the price. For the 1,000 sq ft home above — about 3,000–3,300 sq ft of paintable area — two coats of interior emulsion need about 40–55 litres, and primer at 100–140 sq ft per litre needs about 20–30 litres. That is own arithmetic from the coverage table, and it is the check to run when a painter orders paint: if his coverage on site is dramatically better than the table, that is not efficiency — it is over-thinning, and every tin states the thinning ratio for a reason. Water added past it stretches the litre and thins the film, and a thin film fails early.
+
+## Interior vs exterior: two different jobs
+
+Inside and outside paint are different products doing different work, and the price gap reflects it. Interior walls need a smooth, washable finish in a controlled climate; exterior walls need weather resistance against sun, rain and dust, heavier preparation, and scaffolding once you are above the first floor. That is why every published guide prices exterior higher, and why the cheapest exterior quote is usually the one that skipped the primer.
+
+| | Interior | Exterior |
+|---|---|---|
+| Published 2026 all-in range | ₹12–45 per sq ft (grade-dependent) | ₹17–60 per sq ft (grade- and height-dependent) |
+| System | Putty (2 coats) + primer + 2 coats emulsion | Exterior primer + 2 coats (3 on south/west faces) |
+| Putty | Yes, on new plaster | Never — holds moisture behind the film |
+| Paint | Emulsion; distemper for budget refresh | Weather-shield / exterior emulsion |
+| Extras | Usually none | Scaffolding above first floor, normally extra |
+
+For an Ajmer independent house, the exterior deserves the premium grade, not the standard one. Ajmer's west and south faces take the hardest sun and the driving monsoon rain, which is why the third coat on those faces is worth the money, and why a weather-shield system at ₹17–26 per sq ft in one guide — or ₹30–55 in the other — is the right comparison, not the cheapest distemper rate. A 40 × 30 ft two-storey house has a perimeter of 140 ft; at 10 ft floors that is 2,800 sq ft of exterior wall, less about 400 sq ft of windows and doors, leaving about 2,400 sq ft to paint. At the standard exterior rate that is roughly ₹52,800–96,000, and at the premium weatherproof rate roughly ₹84,000–1.63 lakh (Design IRL's published worked example). That is the scale of the exterior decision — and it is also why the elevation matters: our [house elevation design cost guide](/blog/house-elevation-design-cost-india) covers what the facade itself costs to build, before a litre of paint goes on it.
+
+## Fresh paint vs repaint: the price of preparation
+
+A new house and a five-year-old house are not the same painting job, even at the same paint grade, because the preparation is different. Fresh painting on new plaster includes full putty, primer and two coats, and published guides put it at roughly ₹20–38 per sq ft all-in. Repainting a sound wall needs only light sanding, touch-up putty and one or two coats, and runs roughly ₹12–28. New walls add about ₹10 per sq ft for putty and primer over a repaint rate, which is the cleanest way to see what the preparation is worth. Labour-only quotes follow the same split: basic repainting labour runs about ₹8–12 per sq ft, fresh interior work about ₹12–18, and premium finish work about ₹18–25, with texture and designer work at ₹25 and above — Asian Paints' published labour bands. Labour alone is roughly 35–45 per cent of the all-in rate, and material is roughly a third to a half, varying by city, paint grade and surface condition; premium emulsions tilt the split toward material, distemper tilts it toward labour.
+
+| Job | What is done | Indicative labour-only rate |
+|---|---|---|
+| Repaint, sound walls | Light sanding, touch-up putty, 1–2 coats | ₹8–12 per sq ft |
+| Fresh interior, new plaster | Full putty, primer, 2 coats | ₹12–18 per sq ft |
+| Premium finish | Full system, washable emulsion | ₹18–25 per sq ft |
+| Texture / designer wall | Base + texture medium + protective coats | ₹25+ per sq ft |
+
+Labour-only quotes make sense when the owner supplies the paint — common in large projects — but they transfer the wastage risk to the owner: paint bought short means a second trip, paint bought long means tins sitting in the store. All-in quotes put the quantity risk on the contractor, which is why reputable contractors measure carefully before committing to one. Surface condition is the hidden labour multiplier: a new plastered wall needs full putty, a previously painted wall in good condition needs only touch-up putty and sanding, and a damp or peeling wall needs scraping, treatment and sometimes replastering before paint is even discussed. Two flats with identical carpet areas can differ by about thirty per cent in painting cost on surface condition alone — which is why site inspection precedes honest quoting, and why phone-quote painting rates deserve scepticism.
+
+## Painting in Ajmer: what changes here
+
+No published Ajmer-only rate card was found while researching this guide, so the ranges above are national 2026 figures and Ajmer homeowners should confirm them with itemised local quotes. Two things about Ajmer do change the job, and both are worth planning around. First, labour: published city-wise guides consistently show metro labour above smaller-city labour, so an Ajmer quote should sit below a Mumbai or Bengaluru quote for the same system — but only if the system is the same, so compare the itemised scope, not the headline rate. Second, climate: Ajmer is hot and dry, with dust for months and a short, hard monsoon. Paint in dry weather and avoid the monsoon — damp walls and high humidity stop paint curing and trap moisture under the film — so the dry months after the rains are the natural window, and exterior work should be scheduled before the heat peaks. West and south faces earn the third coat and the weather-shield grade, and every exterior job needs its primer: this is where a five-year finish becomes a two-year one if the primer is skipped. Inside, the same heat argues for the washable premium emulsion in living spaces — dust settles on every wall in a dry city, and a finish you can wipe is a finish that stays clean. If the house is part of a larger renovation, our [home renovation contractor guide for Ajmer](/blog/home-renovation-contractor-ajmer) covers how painting fits into the sequence — painting comes last, after carpentry and the false ceiling — and our [false ceiling cost guide](/blog/false-ceiling-design-ajmer-cost-per-sq-ft) prices the ceiling work that should be finished before the painter arrives.
+
+## 7 painting mistakes Indian homeowners keep making
+
+**1. Painting too early.** The most common and the most expensive. Fresh plaster needs 21–28 days to cure, longer in the monsoon. Paint applied over damp, alkaline plaster saponifies, discolours and peels.
+
+**2. Accepting a one-coat job.** One coat never covers evenly, whatever the tin says. The only reliable check is to insist on a different tint for the first coat, so the second is visibly covering something.
+
+**3. Comparing a labour-only quote with an all-in quote.** They are different jobs. Normalise to the same scope first — putty, primer, coats, brand names, who supplies the material — or the comparison is meaningless.
+
+**4. Skipping the primer.** On new plaster the primer stops the plaster drinking the finish; on exterior walls it is what the paint bonds to. Skipping it turns a five-year finish into a two-year one.
+
+**5. Painting over a damp patch.** The stain comes back, because the paint was never the problem. Find the leak first; waterproofing is a different trade and a different budget.
+
+**6. Over-thinning the paint.** Every tin states the thinning ratio. Water added past it stretches the litre and thins the film, and a thin film fails early. If coverage on site is dramatically better than the coverage table, that is not efficiency.
+
+**7. Paying texture rates for a whole home.** Texture and designer finishes at ₹40–150-plus are per-wall luxuries. One 150 sq ft feature wall at ₹80 is ₹12,000 — a sane accent inside a painting budget. Four walls of it is ₹48,000 and a room that fights every piece of furniture in it. Use one wall per home, usually the living-room television wall or the bedroom headboard wall, with premium emulsion everywhere else.
+
+## How to compare painter quotes
+
+Ask every painter to quote on the same basis, and the cheapest quote will usually stop looking cheap. The checklist is: the area measured how, and by whom; the brand and product name for putty, primer and topcoat — not "good quality emulsion"; the number of coats of each; whether scaffolding, masking, surface preparation and crack filling are included; and who supplies the material, and who owns the leftover. Two quotations of ₹32 and ₹41 per sq ft are usually different jobs, not different prices. Get three itemised quotes on that basis, and judge the painter on whether the numbers add up — the area against the × 3–3.3 rule, the litres against the coverage table, and the rate against the published band for the grade quoted. If a quote is 30 per cent below the others, it usually means thinner preparation, a single coat sold as two, or unbranded material. And if the house is still at the planning stage, remember that painting is the last trade in the sequence: our [cost of building a house in Ajmer guide](/blog/cost-of-building-a-house-in-ajmer-2026) puts the whole budget in order, and the [modular kitchen cost angle](/blog/modular-kitchen-designer-ajmer) is worth reading alongside it, because enamel on wood and metal — doors, grilles, kitchen shutters — is priced separately at ₹35–60 per sq ft and is easy to forget in the painting budget.
+
+## Frequently asked questions
+
+**How much does house painting cost per sq ft in India in 2026?**
+
+Published 2026 Indian guides put interior painting at roughly ₹12–45 per sq ft all-in, depending on grade: distemper ₹7–12, economy emulsion ₹12–18 and premium emulsion ₹20–30, with some guides reaching ₹25–45. Exterior painting runs about ₹17–60. Rates are per square foot of paintable wall area, not floor area, and GST is usually extra, so always compare itemised quotes.
+
+**How do I calculate the paintable area of my house?**
+
+Multiply your carpet area by 3 to 3.3 — the rule of thumb for internal walls plus ceilings. A 1,000 sq ft home therefore paints roughly 3,000–3,300 sq ft. For an exact figure, measure each room’s perimeter times its height, add the ceiling area, and deduct doors and windows larger than about half a square metre.
+
+**How many litres of paint do I need for a 1000 sq ft house?**
+
+A 1,000 sq ft home has about 3,000–3,300 sq ft of paintable area, and interior emulsion covers roughly 120–150 sq ft per litre per coat on a puttied wall. Two coats therefore need about 40–55 litres of emulsion, plus 20–30 litres of primer. Keep one spare litre of each colour for touch-ups.
+
+**Is wall putty necessary before painting a new house?**
+
+Yes, on new plaster: two coats of putty, sanded between, fill the pores and trowel marks so the finish looks smooth. On a previously painted wall in good condition, putty is usually unnecessary — touch-up putty and sanding are enough. Never use putty on exterior walls: it holds moisture behind the paint film and pushes the paint off.
+
+**What is the difference between distemper and emulsion paint?**
+
+Distemper is a cheap, chalk-based paint at ₹7–12 per sq ft all-in: flat and matte, but it chalks, washes poorly and repaints sooner. Emulsion is an acrylic paint at ₹12–30-plus: washable, richer in colour and longer lasting, which is why it is the default for living spaces. Distemper suits rental refreshes; emulsion suits homes you live in.
+
+**When is the best time to paint a house in India?**
+
+Paint in dry weather and avoid the monsoon: damp walls and high humidity stop paint curing and trap moisture under the film. New plaster needs 21–28 days to cure before any paint goes on, longer in the monsoon. In Ajmer, the dry months after the rains are the natural window, and exterior work should be scheduled before the heat peaks.
+
+## Book Site Consultation
+
+The cheapest paint job is the one specified properly before it starts — the grade chosen by room, the putty-primer-two-coat system written into the quote, the area measured on paintable surface rather than floor area, and the litres checked against the coverage table before a single tin is opened. [Book a site consultation](/contact) and Design Plus will check your plot and your plaster, size the painting scope to the house, and give you an itemised estimate for the painting — separately, in writing — before you commit to anything. Bring your floor plan and your painter's quote if you have them, and judge the studio on whether its numbers add up.`,
+  },
 ];
 
 export function getBlogHubPost(slug: string): BlogHubPost | undefined {
