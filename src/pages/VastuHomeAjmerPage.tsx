@@ -112,6 +112,10 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
     {
       question: 'Do you consult a Vastu expert or do it in-house?',
       answer: 'Our architects apply Vastu principles in-house as part of the design process, coordinated with structure and byelaws. If your family follows a specific Vastu consultant or pandit, we work with them directly — their directional requirements become inputs to the plan, and we reconcile any conflicts with buildability in writing.'
+    },
+    {
+      question: 'Can a small plot in Ajmer (for example 20x45 ft) be Vastu-compliant?',
+      answer: 'Yes. High-density urban plots such as 20x45 ft or 25x50 ft in Ajmer localities like Panchsheel Nagar and Adarsh Nagar can achieve full Vastu compliance — what matters is the plan, not the plot size: entrance placement within the face and room zoning around it. We analyse your specific plot rather than applying a generic rule, and reconcile the zoning with ADA setbacks inside the byelaw envelope.'
     }
   ];
 
@@ -226,6 +230,16 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
               <span>{BUSINESS_INFO.phones[0].display}</span>
             </a>
           </div>
+        </div>
+      </section>
+
+      {/* AEO: SHORT-ANSWER STRIP — direct answer to "vastu compliant modern home design" (changeset 2026-11-11, applied 2026-12-06 evening push) */}
+      <section aria-label="Short answer: vastu compliant modern home design" className="bg-[#FBFBF9] border-b border-stone-200">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 text-center">
+          <p className="text-xs font-mono uppercase tracking-[0.3em] text-[#A65D37] mb-4">Short answer</p>
+          <p className="font-editorial text-2xl sm:text-3xl leading-snug text-stone-900">
+            Yes — a modern home can be fully Vastu-compliant without looking traditional. At Design Plus Architects, Ajmer, Vastu governs orientation and zoning, not style: entrance placement, room zoning by direction (kitchen south-east, master bedroom south-west, pooja north-east) and the open central Brahmasthan are settled at the concept stage, then engineered into a buildable structure by Er. Sudhir Soni and reconciled with ADA byelaws — so the plan is both Shastra-aligned and sanctionable.
+          </p>
         </div>
       </section>
 
