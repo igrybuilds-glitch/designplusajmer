@@ -10050,6 +10050,170 @@ Paint in dry weather and avoid the monsoon: damp walls and high humidity stop pa
 
 The cheapest paint job is the one specified properly before it starts — the grade chosen by room, the putty-primer-two-coat system written into the quote, the area measured on paintable surface rather than floor area, and the litres checked against the coverage table before a single tin is opened. [Book a site consultation](/contact) and Design Plus will check your plot and your plaster, size the painting scope to the house, and give you an itemised estimate for the painting — separately, in writing — before you commit to anything. Bring your floor plan and your painter's quote if you have them, and judge the studio on whether its numbers add up.`,
   },
+  {
+    slug: 'flooring-options-house-india-cost-comparison',
+    seoTitle: 'Flooring Options for Your House in India: Cost Comparison',
+    title: 'Flooring Options for Your House in India: Cost Comparison (2026)',
+    description: 'Flooring options for a house in India compared: vitrified ₹138, marble ₹348, granite ₹372, wood ₹474 per sq ft laid, plus lifespans and hidden costs.',
+    date: '2026-12-06',
+    category: 'Guides',
+    image: '/images/blog/interior-design-cost-per-sqft-ajmer.jpg',
+    faqs: [
+      { question: 'How much does flooring cost per sq ft in India in 2026?', answer: 'Published 2026 guides put supplied-and-laid rates at ₹102 for ceramic tile, ₹138 for 600×600 vitrified, ₹180 for SPC vinyl, ₹222 for laminate, ₹234 for large-format GVT, ₹348 for Indian marble, ₹372 for granite, ₹474 for engineered wood and ₹624 for Italian marble. Taxes, removal, levelling and skirting are extra.' },
+      { question: 'Which flooring is best for a house in India?', answer: 'Vitrified tile is the best all-rounder: water-resistant, hard-wearing, about ₹138 per sq ft laid, and the cheapest per year of service at ₹6.90. Use large-format vitrified in living areas, vitrified or ceramic in kitchens and bathrooms, and engineered wood or laminate only in dry bedrooms.' },
+      { question: 'Which flooring lasts the longest in an Indian home?', answer: 'Granite lasts longest at 40-plus years, followed by Indian and Italian marble at 30-plus and vitrified tile at 20-plus. Laminate lasts only 8–12 years and SPC vinyl 10–15, which is why both cost three to four times more than vitrified per year of service despite lower upfront prices.' },
+      { question: 'Is marble flooring better than vitrified tiles?', answer: 'Marble is cooler underfoot and more prestigious, but it costs ₹348 per sq ft laid against ₹138 for vitrified, stains with turmeric and lime, and needs re-polishing every few years. Vitrified is cheaper, harder-wearing and nearly maintenance-free. Choose marble for living and feature areas, vitrified everywhere else.' },
+      { question: 'Can I lay new flooring over old tiles?', answer: 'Often. It saves about ₹54 per sq ft of removal plus a week of dust, but raises the floor by around 22 mm, so doors must be trimmed. The old floor must be sound when tapped, and you must never overlay a wet area — the waterproofing membrane has to sit below the floor. SPC vinyl at 4–6 mm is the best overlay material.' },
+      { question: 'What is the cheapest flooring option for a house in India?', answer: 'Ceramic tile is cheapest upfront at about ₹102 per sq ft laid, but it lasts only 10–15 years and chips at the edges. Vitrified tile at ₹138 is the cheapest over its life — ₹6.90 per sq ft per year — and Kota stone at ₹70–130 installed is the cheapest durable option for utility areas, balconies and stairs.' }
+    ],
+    content: `Flooring is the surface you touch every day and the line item most Indian homeowners price last — which is why it is also the one that blows the budget. A floor is not one decision but four: the material, the room it goes in, the substrate underneath it, and the extras — removal, levelling, skirting and grout — that never appear in the first quote. This guide compares the flooring options for a house in India on cost, honestly: published 2026 supply-and-lay rates, what each floor costs per year of service, and the room-by-room logic that decides where each material belongs.
+
+**Short answer:** Vitrified tile is the cheapest honest floor in India in 2026 at about ₹138 per sq ft supplied and laid, and the best value per year of service at ₹6.90 per sq ft per year over a 20-year life. Indian marble (₹348) and granite (₹372) cost more upfront but last 30–40 years, so they rank nearly as well per year. Engineered wood (₹474) and laminate (₹222) look warm but cost ₹23.70 and ₹24.67 per sq ft per year — three to four times vitrified — because their lives are shorter. Rates below exclude taxes, and removal, levelling and skirting are extra.
+
+## Flooring options for a house in India: the 2026 cost comparison
+
+Two published 2026 Indian guides agree on the shape of the market and differ at the edges, because rates move by city, brand and dealer discount. The table below puts the most complete published 2026 rate set — Greenbox Design Studio's supply-and-lay figures — next to EasyCivil's installed ranges, so you see a band instead of one invented number. Greenbox's figures include material, adhesive or mortar, laying and basic grouting, and exclude taxes; EasyCivil's installed figures include the bed and labour, with material alone roughly 60–70% of the total. Removal, levelling, skirting and specialist polishing are extra in both — they get their own section below.
+
+| Material | Greenbox 2026, supplied + laid ₹/sq ft | EasyCivil 2026, installed ₹/sq ft | Realistic life |
+|---|---|---|---|
+| Ceramic tile | ₹102 | ₹60–110 | 10–15 years |
+| Vitrified tile 600×600 | ₹138 | ₹90–180 | 20+ years |
+| SPC / vinyl plank | ₹180 | ₹80–200 | 10–15 years |
+| Laminate | ₹222 | ₹160–300 | 8–12 years |
+| Large-format GVT 800×1600 | ₹234 | Not listed separately | 20+ years |
+| Indian marble | ₹348 | ₹150–600+ (all marble) | 30+ years |
+| Granite | ₹372 | ₹150–350 | 40+ years |
+| Engineered wood | ₹474 | ₹200–450 | 15–25 years |
+| Italian marble | ₹624 | ₹280–600+ (imported) | 30+ years |
+
+Read the table as a band, not a price list. The cheapest floor on it, ceramic at ₹102 laid, is also the shortest-lived of the hard floors, and the most expensive, Italian marble at ₹624, is not the longest-lived — granite is, at 40-plus years. Book-matched slabs, exotic stone and specialist polishing sit above the table entirely, to ₹1,440 per sq ft and beyond, according to Greenbox. If a quote comes in far below the band for a material, it is a different job — thinner stone, a lower grade, or a rate that excludes the laying — not a bargain.
+
+## Cost per year of service: the number that actually ranks floors
+
+The headline rate is a poor way to choose a floor. Divide the laid cost by the realistic life and the ranking changes completely — this is the calculation Greenbox's guide uses, and it is the one worth copying into your own spreadsheet before you sign anything.
+
+| Material | ₹/sq ft laid | Life | ₹ per sq ft per year |
+|---|---|---|---|
+| Vitrified tile 600×600 | ₹138 | 20 years | **₹6.90** |
+| Ceramic tile | ₹102 | 12 years | ₹8.50 |
+| Granite | ₹372 | 40 years | ₹9.30 |
+| Indian marble | ₹348 | 30 years | ₹11.60 |
+| Large-format GVT | ₹234 | 20 years | ₹11.70 |
+| SPC vinyl | ₹180 | 12 years | ₹15.00 |
+| Italian marble | ₹624 | 30 years | ₹20.80, plus periodic re-polishing |
+| Engineered wood | ₹474 | 20 years | ₹23.70 |
+| Laminate | ₹222 | 9 years | ₹24.67 |
+
+Vitrified wins because it is cheap and it lasts. Granite and Indian marble rank well for the opposite reason: they are expensive, but they outlive everything else in the house. Laminate is the cautionary tale — ₹222 looks reasonable against vitrified's ₹138 until you divide by a 9-year life, and then it costs nearly four times as much per year. Italian marble's ₹20.80 per year is before the re-polish every 4–6 years, which is a real recurring cost on top. The ranking ignores appearance, comfort underfoot and resale value, all of which matter — but it stops the most expensive mistake in flooring: choosing on the quote and paying on the replacement. Greenbox's own example makes the point: a client compared laminate at ₹185 with vitrified at ₹115, chose the laminate because it looked warmer, and replaced it nine years later while the vitrified floor next door is still there.
+
+## The nine flooring options, one by one
+
+**Vitrified tile — the default.** Fired hotter than ceramic, with silica and feldspar added, until the body is glass-like and near-non-porous: water absorption below 0.5%, which is why it suits every room in the house. At ₹138 laid for 600×600, with a 20-plus-year life and almost no maintenance beyond mopping and the occasional grout clean, it is the floor everything else is measured against. Its only real weakness is polished vitrified in wet areas, where it turns slippery — use matt or anti-skid grades there.
+
+**Ceramic tile — the budget floor.** Cheapest upfront at about ₹102 laid, fine in a utility room, a rental refresh or on walls, but the glaze chips at the edges and the body absorbs more water than vitrified. A 10–15-year life makes it the false economy of the table: the lowest quote and the second-cheapest cost per year only because the rate is so low.
+
+**Large-format GVT — the calmer floor.** 800×1600 mm glazed vitrified at ₹234 laid gives fewer joints and a calmer surface, which is why it reads premium in living rooms. It demands a flat substrate and skilled layers, so budget the levelling screed with it — on an uneven slab the large format telegraphs every hollow.
+
+**Indian marble — the cool floor.** At ₹348 laid, 18–20 mm thick, with a 30-plus-year life, Indian marble is cool underfoot — a real advantage in hot Indian summers — and durable in living rooms, foyers and pooja spaces. It stains with turmeric and lime, etches with acids, and needs sealing and re-polishing every few years, so keep it out of kitchens, bathrooms and outdoors. Marble polishing after laying costs ₹42–84 per sq ft for grinding and polishing in situ, and repeat polishing runs about ₹25–40 per sq ft each time.
+
+**Italian marble — the statement floor.** ₹624 laid and beautiful, with the same porous, stain-prone nature as Indian marble and the highest maintenance of any floor here: sealing, gentle cleaners only, and a re-polish every 4–6 years. It belongs in one statement space — a living room, a lobby — not across a whole house, where its upkeep multiplies with every square foot.
+
+**Granite — the toughest floor.** The hardest mainstream floor at ₹372 laid, 40-plus years, dense with low porosity, excellent on stairs, in kitchens and at entrances, and in high-traffic joint-family homes. Its weaknesses are visual rather than structural: it is the least forgiving floor to look at, and polished granite gets slippery when wet, so use flamed or leather finishes where grip matters.
+
+**Kota stone — the workhorse.** ₹70–130 installed, 25-plus years, naturally matt so it grips well, and the cheapest durable floor in the table for the rooms nobody photographs: utility areas, balconies, stairs, verandahs and courtyards. It will never look formal, which is the only reason it is not in the living room.
+
+**Engineered wood — the warm floor, with conditions.** A real-wood veneer over a stable core at ₹474 laid (₹200–450 material per EasyCivil), 15–25 years, genuinely good underfoot and genuinely fragile near water. It belongs in dry bedrooms and air-conditioned living rooms, never in bathrooms or kitchens, and never on a ground floor with damp. Resanding is limited by the thickness of the veneer, unlike solid wood.
+
+**Laminate and SPC vinyl — the wood looks.** Laminate at ₹222 laid is the warmest floor underfoot at its price, but its fibreboard core swells if water stands on it — a leaking balcony door is enough to ruin it. SPC vinyl at ₹180 laid is the only wood-look floor worth putting near water: a waterproof stone-plastic core, click-fit, 4–6 mm thick, and the best material for overlaying an old floor without raising it much. Interior Coach's YouTube comparison of marble, tile, granite and Italian flooring walks through the same trade-offs — which floor lasts longest, which is best for the money, and which scratches first — and lands where the price tables land: there is no single best floor, only the right floor per room.
+
+## The lines that are not the floor
+
+A flooring quote that lists only the material rate is not a quote. These are the ancillary lines from Greenbox's 2026 guide, and on a re-flooring job they frequently add 40–60% to the project — the items most often missing from a first quote.
+
+| Item | ₹ rate | When it applies |
+|---|---|---|
+| Removing existing tile | ₹54 per sq ft | Breaking, bagging and debris removal included |
+| Removing stone on a bonded screed | ₹90 per sq ft | Heavier, slower, more debris |
+| Levelling screed | ₹46 per sq ft | Wherever the substrate is out by more than about 10 mm across a room |
+| Tile skirting, matching | ₹102 per running foot | Cut from the same tile; the standard detail |
+| Stone or wood skirting | ₹192 per running foot | Where a contrast or a taller skirting is wanted |
+| Epoxy grout instead of cement | ₹22 per sq ft | Kitchens, bathrooms and any high-traffic joint |
+| Anti-skid treatment | ₹26 per sq ft | Bathrooms and entrance zones where the tile is not already rated |
+| Marble polishing after laying | ₹42 to ₹84 per sq ft | Grinding and polishing in situ; required on any stone floor |
+
+Epoxy grout is the one upgrade worth paying for without hesitation in wet rooms: about ₹22 per sq ft more than cement grout, it does not stain, does not harbour mould, and does not need re-grouting in year five. In a bedroom or a living room, cement grout is fine. Skirting is the line homeowners forget entirely — on a 700 sq ft flat with about 110 running feet of perimeter, matching tile skirting is ₹11,220 and stone skirting ₹21,120. And if the floor is going over a wet area, waterproofing is a separate specialist item that must precede the floor; our [terrace waterproofing cost guide](/blog/terrace-waterproofing-cost-per-sq-ft-india) covers what that job costs, and it is not inside any flooring rate.
+
+## Two worked totals
+
+**Re-flooring a 700 sq ft flat (Greenbox's published worked example, vitrified throughout):** material and laying, 700 × ₹138 = ₹96,600; removing the existing tile, 700 × ₹54 = ₹37,800; levelling screed over 30% of the area, 210 × ₹46 = ₹9,576; skirting, 110 running feet × ₹102 = ₹11,220. Subtotal ₹1,55,196, or about ₹222 per sq ft of floor, all in — against a headline rate of ₹138. The material alone was 62% of the excluding-taxes figure; the rest was removal, levelling and skirting.
+
+**A new 1,000 sq ft house, vitrified throughout (own arithmetic from the Greenbox rates):** 1,000 × ₹138 = ₹1,38,000 for material and laying, plus skirting of roughly 150 running feet × ₹102 = ₹15,300, giving about ₹1,53,300 before taxes — no removal, no levelling, no old floor to break. The same house in Indian marble: 1,000 × ₹348 = ₹3,48,000, plus polishing at ₹42–84 per sq ft = ₹42,000–84,000, plus stone skirting 150 × ₹192 = ₹28,800, giving roughly ₹4,18,800–4,60,800 before taxes. That ₹2.7–3.1 lakh gap is the whole decision most families face, and it is decided per room, not per house — which is the next section. Both totals exclude taxes; confirm the final figure with an itemised local quote.
+
+## Flooring options by room: what goes where in an Indian home
+
+Very few homes should use one floor material throughout, and the exceptions are usually driven by a desire for visual continuity rather than by performance. Room by room, this is where each material earns its place.
+
+- **Living and dining:** large-format vitrified or GVT, or stone if the budget allows. High traffic, visible, and the room where continuity matters most — run the same floor through into the passage.
+- **Bedrooms:** anything, and the only place engineered wood or laminate genuinely belongs. Low traffic, dry, and the warmth underfoot is noticed daily.
+- **Kitchen:** vitrified or ceramic with epoxy grout and an anti-skid rating. Never wood, never laminate, and never a very light tile, because oil marks show.
+- **Bathrooms:** small-format vitrified so the fall can be formed, R11 slip rating when wet, epoxy grout, and a coved junction with the wall.
+- **Balcony and utility:** granite, anti-skid vitrified or a rough-finish porcelain, laid to a fall with a drain. Anything smooth becomes a hazard in the first rain.
+- **Passage and entrance:** the hardest-wearing material in the home, in a mid tone, with a recessed mat well at the door.
+
+## Overlay or rip out?
+
+Laying over an existing floor saves the ₹54 per sq ft removal plus a week of dust, noise and debris charges — about ₹37,800 on a 700 sq ft flat, and a genuinely unpleasant week. But it costs you floor-to-ceiling height and door clearance: a 10 mm tile plus 12 mm of adhesive raises the floor by about 22 mm, which means every door leaf has to come off and be trimmed. The existing floor must be sound — tap it, and any hollow tile has to come out regardless; if more than about a tenth is hollow, remove the lot. Never overlay a wet area: bathrooms, balconies and utility areas need the waterproofing membrane below the floor, and you cannot lay a membrane over an old floor with a working fall. Thresholds become visible too — the junction with a room you have not re-floored, and with the entrance lobby, needs a designed transition rather than a trim strip. SPC and vinyl are the best overlay materials at 4–6 mm, because they add almost no height.
+
+## Flooring in Ajmer: what changes here
+
+No published Ajmer-only flooring rate card was found while researching this guide, so the ranges above are national 2026 figures and Ajmer homeowners should confirm them with itemised local quotes before budgeting. Two things about Ajmer do change the choice, and both are worth planning around. First, heat: marble is prized for being cool underfoot, a real advantage in hot Indian summers, which is one reason Indian marble stays popular in Ajmer homes despite the ₹348 laid rate and the polishing cycle. Second, dust: Ajmer is dry and dusty for months, so a floor you can damp-mop daily without worrying — vitrified, granite, Kota — earns its keep in a way a high-maintenance floor does not, and a washable finish in the living spaces stays clean where a delicate one shows every footprint. If the floor is part of a larger build, our [house construction cost guide for Ajmer](/blog/cost-of-building-a-house-in-ajmer-2026) puts flooring inside the full budget — flooring and tiles run about ₹150–300 per sq ft of the overall build rate — and our [house painting cost guide](/blog/house-painting-cost-per-sq-ft-india-2026) prices the finish that goes on after the floor is laid, because painting always comes last.
+
+## 7 flooring mistakes Indian homeowners keep making
+
+**1. Polished vitrified in wet areas.** Polished tile plus water is a skating rink. Bathrooms, balconies and entrances need matt or anti-skid grades, or an anti-skid treatment at ₹26 per sq ft.
+
+**2. Marble in the kitchen or bathroom.** Marble stains with turmeric and lime and etches with acids. Keep it in the living room, the pooja space and feature areas; use vitrified or ceramic where food and water actually land.
+
+**3. Laminate near a leaking balcony door.** The fibreboard core swells if water stands on it, and one monsoon leak is enough. Laminate belongs in dry bedrooms, never beside an external door that sees rain.
+
+**4. Wood on a damp ground floor.** Engineered wood is for dry upper bedrooms and air-conditioned rooms. On a ground floor with damp it fails from below, where you cannot see it until the boards lift.
+
+**5. Large-format GVT on an unlevel slab.** 800×1600 mm tiles need a flat substrate and skilled layers. Skipping the ₹46 per sq ft levelling screed to save money is how you buy hollow tiles and cracked corners.
+
+**6. Comparing a material-only rate with a laid rate.** Material is roughly 60–70% of the installed figure. A ₹80 material rate and a ₹138 laid rate can be the same floor — always compare laid-to-laid, with the same grout, skirting and taxes.
+
+**7. Budgeting the floor and forgetting the rest.** Removal, levelling, skirting and grout frequently add 40–60% to a re-flooring project. The floor is the material line; the job is the total, and the total is what the bank account feels.
+
+## Frequently asked questions
+
+**How much does flooring cost per sq ft in India in 2026?**
+
+Published 2026 guides put supplied-and-laid rates at ₹102 for ceramic tile, ₹138 for 600×600 vitrified, ₹180 for SPC vinyl, ₹222 for laminate, ₹234 for large-format GVT, ₹348 for Indian marble, ₹372 for granite, ₹474 for engineered wood and ₹624 for Italian marble. Taxes, removal, levelling and skirting are extra.
+
+**Which flooring is best for a house in India?**
+
+Vitrified tile is the best all-rounder: water-resistant, hard-wearing, about ₹138 per sq ft laid, and the cheapest per year of service at ₹6.90. Use large-format vitrified in living areas, vitrified or ceramic in kitchens and bathrooms, and engineered wood or laminate only in dry bedrooms.
+
+**Which flooring lasts the longest in an Indian home?**
+
+Granite lasts longest at 40-plus years, followed by Indian and Italian marble at 30-plus and vitrified tile at 20-plus. Laminate lasts only 8–12 years and SPC vinyl 10–15, which is why both cost three to four times more than vitrified per year of service despite lower upfront prices.
+
+**Is marble flooring better than vitrified tiles?**
+
+Marble is cooler underfoot and more prestigious, but it costs ₹348 per sq ft laid against ₹138 for vitrified, stains with turmeric and lime, and needs re-polishing every few years. Vitrified is cheaper, harder-wearing and nearly maintenance-free. Choose marble for living and feature areas, vitrified everywhere else.
+
+**Can I lay new flooring over old tiles?**
+
+Often. It saves about ₹54 per sq ft of removal plus a week of dust, but raises the floor by around 22 mm, so doors must be trimmed. The old floor must be sound when tapped, and you must never overlay a wet area — the waterproofing membrane has to sit below the floor. SPC vinyl at 4–6 mm is the best overlay material.
+
+**What is the cheapest flooring option for a house in India?**
+
+Ceramic tile is cheapest upfront at about ₹102 per sq ft laid, but it lasts only 10–15 years and chips at the edges. Vitrified tile at ₹138 is the cheapest over its life — ₹6.90 per sq ft per year — and Kota stone at ₹70–130 installed is the cheapest durable option for utility areas, balconies and stairs.
+
+## Book Site Consultation
+
+The cheapest floor is the one specified properly before it starts — the material chosen by room, the levelling and skirting written into the quote, the laid rate compared laid-to-laid, and the cost per year of service checked before the headline rate. [Book a site consultation](/contact) and Design Plus will check your plot and your slab, size the flooring scope room by room, and give you an itemised estimate for the flooring — separately, in writing — before you commit to anything. Bring your floor plan and your contractor's quote if you have them, and judge the studio on whether its numbers add up.`,
+  },
 ];
 
 export function getBlogHubPost(slug: string): BlogHubPost | undefined {
