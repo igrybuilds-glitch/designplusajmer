@@ -155,7 +155,7 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
       { '@type': 'City', name: 'Pushkar' },
       { '@type': 'City', name: 'Kishangarh' }
     ],
-    description: 'Vastu home design in Ajmer: Shastra-aligned house plans with directional room zoning, entrance analysis and Vastu defect correction, reconciled with ADA byelaws and structural engineering.'
+    description: 'Vastu-compliant modern home design in Ajmer: Shastra-aligned house plans with directional room zoning, entrance analysis and Vastu defect correction, reconciled with ADA byelaws and structural engineering.'
   };
 
   const faqSchema = {
@@ -181,9 +181,9 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
   return (
     <main id="vastu-home-design-ajmer-page" className="pt-28 pb-20">
       <SEOHead
-        title="Vastu Home Design in Ajmer | Shastra-Aligned House Plans | Design Plus"
-        description="Vastu home design in Ajmer — Shastra-aligned house plans with directional zoning, entrance analysis & Vastu defect correction, reconciled with ADA byelaws & structural engineering."
-        keywords="vastu home design ajmer, vastu compliant house plan ajmer, vastu architect ajmer, vastu house plan rajasthan, vastu consultation ajmer, east facing house plan ajmer"
+        title="Vastu-Compliant Modern Home Design in Ajmer | Shastra-Aligned House Plans | Design Plus"
+        description="Vastu-compliant modern home design in Ajmer — Shastra-aligned house plans with directional zoning, entrance analysis & Vastu defect correction, reconciled with ADA byelaws & structural engineering."
+        keywords="vastu compliant modern home design, vastu home design ajmer, vastu compliant house plan ajmer, vastu architect ajmer, vastu house plan rajasthan, vastu consultation ajmer, east facing house plan ajmer"
         image="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80"
         canonical={canonicalUrl}
         schema={[professionalServiceSchema, serviceSchema, faqSchema, breadcrumbSchema]}
