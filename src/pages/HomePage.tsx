@@ -14,7 +14,6 @@ import { EditorialJournalSection } from '../components/home/EditorialJournalSect
 import { ClientReviewsSection } from '../components/home/ClientReviewsSection';
 import { HomeFaqSection } from '../components/home/HomeFaqSection';
 import { HOME_FAQS } from '../data/homeFaq';
-import { InstagramReel } from '../components/InstagramReel';
 import { FinalConsultationCTA } from '../components/home/FinalConsultationCTA';
 import { prepareFirstPaint, prepareHomepageAssets } from '../utils/homepageAssetPreloader';
 import { HOMEPAGE_PREPARATION_ASSETS } from '../utils/homepageAssetManifest';
@@ -206,9 +205,6 @@ export function HomePage({ onOpenConsultation }: HomePageProps) {
 
         {/* 11a. AEO/GEO: ANSWER-FIRST BLOCKS + VISIBLE FAQ (mirrored in FAQPage schema above) */}
         <HomeFaqSection />
-
-        {/* 11b. INSTAGRAM REEL */}
-        <InstagramReel reelId="DeP-WaAzaWX" />
 
         {/* 12. CONTACT & COMMISSION INTAKE: DIRECT TELEPHONE, WHATSAPP, EMAIL & BRIEF */}
         <FinalConsultationCTA onOpenConsultation={onOpenConsultation} />
