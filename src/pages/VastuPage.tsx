@@ -183,7 +183,7 @@ export function VastuPage({ onOpenConsultation }: VastuPageProps) {
       { '@type': 'State', name: 'Rajasthan' },
       { '@type': 'Country', name: 'India' }
     ],
-    description: 'Chartered Vastu architect in Ajmer. Scientific Vastu compliant house design, modern floor plans, and layout audits without compromising structural safety.',
+    description: 'Vastu-compliant modern home design in Ajmer by a chartered Vastu architect. Scientific Vastu compliant house design, modern floor plans, and layout audits without compromising structural safety.',
     offers: {
       '@type': 'Offer',
       priceCurrency: 'INR',
@@ -208,9 +208,9 @@ export function VastuPage({ onOpenConsultation }: VastuPageProps) {
   return (
     <main id="vastu-page" className="pt-28 pb-24 bg-[#FBFBF9] text-[#1A1917]">
       <SEOHead
-        title="Vastu Architect in Ajmer | Vastu Compliant House Plans"
-        description="Chartered Vastu architect in Ajmer. Scientific Vastu compliant house design, modern floor plans, and layout audits without compromising structural safety."
-        keywords="vastu compliant house design ajmer, vastu architect ajmer, vastu house plan, vastu floor plan ajmer, vastu audit rajasthan, chartered engineer vastu ajmer"
+        title="Vastu-Compliant Modern Home Design in Ajmer | Vastu Architect | Design Plus"
+        description="Vastu-compliant modern home design in Ajmer by a chartered Vastu architect. Scientific Vastu compliant house design, modern floor plans, and layout audits without compromising structural safety."
+        keywords="vastu compliant modern home design, vastu architect ajmer, vastu compliant house design ajmer, vastu house plan, vastu floor plan ajmer, vastu audit rajasthan, chartered engineer vastu ajmer"
         canonical="https://www.designplusajmer.co.in/vastu"
         schema={[vastuServiceSchema, vastuFAQSchema]}
       />
