@@ -10532,6 +10532,175 @@ A 12–16 way distribution board with RCCBs and MCBs typically costs ₹8,000–
 
 The cheapest wiring job is the one specified properly before it starts — the cable sized to the load, the points counted room by room, the board and earthing in the quote rather than added later, and the RCCB fitted before a single wall is closed. [Book a site consultation](/contact) and Design Plus will check your plot and your floor plan, size the electrical scope to the house, and give you an itemised estimate for the wiring — separately, in writing — before you commit to anything. Bring your floor plan and your electrician's quote if you have them, and judge the studio on whether its numbers add up. If you are planning the rest of the concealed work too, read our [house plumbing cost per sq ft](/blog/house-plumbing-cost-per-sq-ft-india) guide and our [terrace waterproofing cost](/blog/terrace-waterproofing-cost-per-sq-ft-india) guide — water in, water out, power in, and power protected are one system, and they should be priced as one.`,
   },
+  {
+    slug: 'overhead-water-tank-capacity-house-india',
+    seoTitle: 'Overhead Water Tank Capacity for House in India (2026)',
+    title: 'Overhead Water Tank Capacity for House in India: How Many Litres Your Family Actually Needs (2026)',
+    description: 'How many litres of overhead water tank does your house need? Sizing formula, 135 lpcd rule, sizes by family, 2026 prices and roof-load checks.',
+    date: '2026-12-09',
+    category: 'Guides',
+    image: '/images/blog/cost-of-building-a-house-in-ajmer-2026.jpg',
+    faqs: [
+      { question: 'How many litres of overhead water tank is required for a house in India?', answer: 'Multiply the people in the house by 135 litres per person per day, then by the days of water you need to store. A family of four uses about 540 litres a day, so a 1,000-litre overhead tank covers a day and a half, and a family of five needs a 1,000-litre tank. Add an underground sump for backup.' },
+      { question: 'Is a 1000 litre water tank enough for a family of 4?', answer: 'Yes, for about a day and a half. Four people use roughly 540 litres a day at the 135-litre planning figure, and about 900 litres of a 1,000-litre tank is usable once the overflow level and outlet clearance are allowed for. If your supply comes every other day or power cuts are common, pair it with a 1,000-litre underground sump.' },
+      { question: 'What size water tank do I need for a family of 5 in India?', answer: 'Five people use about 675 litres a day, so a 1,000-litre overhead tank is the right starting size, and a 1,500 to 2,000-litre underground sump covers the days between supplies. Prefer two 1,000-litre overhead tanks over one 2,000-litre tank: two tanks sit easier over beams, and one can be cleaned while the other serves the house.' },
+      { question: 'How much does a 1000 litre Sintex water tank cost in India in 2026?', answer: 'Published 2026 lists put a 1,000-litre Sintex tank at roughly ₹7,200 to ₹10,700 for the common double- and triple-layer models, with premium ranges such as Pure Antimicrobial near ₹14,500 and insulated TruPUF far higher. Prices vary by city and dealer, so treat these as planning figures and get a written Ajmer dealer quote before budgeting.' },
+      { question: 'Where should an overhead water tank be placed on the roof?', answer: 'Directly over a load-bearing wall, beam or column, never in the middle of a slab span. A full 1,000-litre tank weighs a tonne, and a roof slab is designed for about 150 kg per square metre of live load, so the weight must land on structure. Raise the tank on a staging where possible, and keep it reachable for cleaning.' },
+      { question: 'Why is my top floor shower pressure low even with a full water tank?', answer: 'Tap pressure comes from the height of the water above the tap, not from tank fullness. Every metre gives about 0.1 bar, and a shower needs 1.0 to 1.5 bar — ten to fifteen metres of head. A top-floor bathroom two metres below the tank gets about 0.2 bar, so raise the tank or fit a booster pump.' }
+    ],
+    content: `Ask ten Indian homeowners what size overhead water tank their house needs and you will get ten answers, most of them copied from a neighbour. A 500-litre tank on a four-bedroom house, a 2,000-litre tank on a two-bedroom flat, a tank so big the roof slab deflects under it — the sizing is usually a guess, and the guess is usually wrong in the expensive direction. This guide works out the overhead water tank capacity for a house in India properly: the per-person figure Indian codes actually use, the three-step formula, the split between the overhead tank and the underground sump, the roof-load check, the pressure maths, and the 2026 prices — so you buy the tank your house needs, not the one the dealer had in stock.
+
+**Short answer:** Size an overhead tank from 135 litres per person per day, multiplied by the number of people and the days of water you need to store, then round up to the next standard size (500, 750, 1,000, 1,500 or 2,000 litres). A family of four uses about 540 litres a day, so a 1,000-litre overhead tank is the right size for most Indian homes; a family of five needs the same 1,000 litres overhead plus a 1,500 to 2,000-litre underground sump for backup. The overhead tank exists to give the taps gravity pressure, not to store days of water — the sump does the storing. A full 1,000-litre tank weighs a tonne, so it must sit over a wall, beam or column, and a bigger tank will not fix a weak shower: pressure comes from height, at about 0.1 bar per metre.
+
+## The one number that sizes every tank: 135 litres per person per day
+
+Indian plumbing design does not guess how much water a household uses. The National Building Code of India 2016 (Part 9, plumbing services) and the CPHEEO manual on water supply work to about 135 litres per person per day for a home with full indoor plumbing and flush toilets, and the Bureau of Indian Standards code IS 1172:1993 gives the same figure as the lower end of its 150 to 200 litre range for towns of more than a lakh people, allowing it to come down to 135 for smaller houses. That 135-litre figure is the planning number every sizing guide in India converges on, and it breaks down roughly like this:
+
+| Use in the home | Litres per person per day |
+|---|---|
+| Drinking | 5 |
+| Cooking | 5 |
+| Bathing (bucket or short shower) | 55 |
+| Flushing the WC | 30 |
+| Washing clothes | 20 |
+| Washing utensils | 10 |
+| Cleaning the house | 10 |
+| **Total** | **135** |
+
+Two things about that table are worth noticing before you use it. First, bathing is the single largest use — more than a third of the total — which is why a long shower changes the maths so much: a ten-minute shower can double the bathing figure, and a household of long-shower users should plan on 150 to 200 litres per person instead. Second, the figure assumes a home with full plumbing. A home without flush toilets uses far less, around 70 to 100 litres per person, while a large home with a garden, a car to wash, several bathrooms and an RO unit that throws away reject water uses more, often 150 to 200 litres. Use 135 as the starting point for a typical urban family home, adjust it up for a garden and a water-hungry lifestyle, and down only if the house genuinely has no flush toilets.
+
+The most common sizing mistake is to treat 135 litres as the tank size rather than the daily use. It is not. It is what one person uses in one day. The tank size comes from multiplying it by people and by days, which is the next section.
+
+## Overhead water tank capacity: the sizing formula in three steps
+
+The whole calculation is one line: storage needed = people × litres per person per day × days of storage. Then round up to the next standard tank size. The only judgement call is the number of days, and that is decided by how your water actually arrives:
+
+| Supply pattern | Days of storage to plan for | What it means |
+|---|---|---|
+| Continuous pressurised supply, 24×7 | 1 day | Rare in India; the tank is a buffer, not a lifeline |
+| Daily supply for fixed hours | 2 days | The common city case — one missed day must not empty the house |
+| Alternate-day supply | 3 days | Two full days between deliveries |
+| Tanker-dependent or unreliable | 5 days | The house must ride out a missed tanker |
+
+Most Indian cities need at least two to three days of total storage, and that total is split between two tanks — which is why the formula is applied twice, once for each tank, in the next section. Worked examples for the overhead tank alone, at 135 litres per person and one day of storage:
+
+| Household | Daily use at 135 litres | Overhead tank (1 day, rounded up) |
+|---|---|---|
+| 2 people | 270 litres | 500 litres |
+| 3 people | 405 litres | 500 litres |
+| 4 people | 540 litres | 1,000 litres (750 is enough, 1,000 is the common buy) |
+| 5 people | 675 litres | 1,000 litres |
+| 6 people | 810 litres | 1,000 litres |
+| 8 people (joint family) | 1,080 litres | 1,500 litres |
+| 12 people (three families) | 1,620 litres | 2,000 litres |
+
+Notice how flat the overhead column stays: from four people to six, the answer is the same 1,000-litre tank. That is because the overhead tank is deliberately sized for about a day, and the extra days of storage live underground. If you size the overhead tank for three days you end up with a 2,000 or 3,000-litre tank on the roof — a tonne or three of dead weight, water standing and stagnating for days, and no extra pressure at the taps. The right instinct is the opposite: keep the roof tank modest and put the volume where it belongs, in the ground.
+
+One more adjustment before you buy: a tank's label is not its usable water. The outlet sits a little above the base, the ball valve and overflow stop the fill a little below the brim, and guides generally count about nine-tenths of the label as usable — about 900 litres from a 1,000-litre tank, about 450 from a 500-litre tank. For an RCC tank built on site, work from the inside dimensions and the water depth to the overflow, add 150 to 200 mm of freeboard above the design water level for the inlet and air, and remember that one cubic metre is 1,000 litres and one cubic foot is about 28.3 litres.
+
+## Overhead water tank capacity vs underground sump: two tanks, two jobs
+
+Almost every Indian home on municipal or tanker supply runs the same two-tank system, and confusing the two jobs is the second most common sizing mistake. The underground tank — the sump — is the godown: it sits at ground level where the municipal line or the tanker can fill it easily, and it holds the bulk of the storage, one to two days of use or more. The overhead tank is the shop shelf: it is small, it sits up high, and it serves every tap by gravity alone, even during a power cut. A pump lifts water from the sump to the roof tank, and a float valve or automatic level controller switches the pump off when the roof tank is full.
+
+| Household | Daily use (approx) | Underground sump | Overhead tank |
+|---|---|---|---|
+| 1–2 people | 270–350 litres | 750–1,000 litres | 300–500 litres |
+| 3–4 people | 400–550 litres | 1,000–1,500 litres | 500–750 litres |
+| 5–6 people | 675–800 litres | 1,500–2,000 litres | 750–1,000 litres |
+| 7–8 people | 950–1,100 litres | 2,000–3,000 litres | 1,000–1,500 litres |
+
+The split matters for a practical reason as well as a structural one. If the municipal supply comes every other day, a 1,000-litre overhead tank alone gives a family of four about a day and a half — and then the house is dry until the next supply. The same family with a 1,000-litre overhead tank plus a 2,000-litre sump has roughly three to five days of buffer, because the pump refills the roof tank every morning from the sump. In a borewell-only house the logic flips: the borewell itself is the godown, so one larger overhead tank — 1,500 to 2,000 litres — is often enough, with a sump added only if the borewell yield drops in summer. In a flat in a society, the society already runs a common sump and overhead tank, so an individual flat needs nothing, or at most a small 300 to 500-litre loft tank if the supply hours are short.
+
+The pump that connects the two tanks has one job: fill the roof tank in a reasonable time against the real lift. A 1 HP pump fills a 1,000-litre tank on a two-storey house in about half an hour, which is ample — a bigger pump fills the tank in a flash, cycles off, and starts again at the next draw-off, wearing out the motor and the switchgear. Fit an automatic level controller so the pump cannot dry-run when the sump empties and switches off when the roof tank is full; it ends the daily ritual of someone remembering to switch the pump on and off, and it is the cheapest reliability upgrade in the whole system.
+
+## Standard sizes, dimensions and the roof-load check
+
+Moulded polyethylene tanks in India come in standard sizes — 500, 750, 1,000, 1,500, 2,000, 3,000 and 5,000 litres — and the common domestic range is 500 to 2,000 litres. Approximate dimensions for the sizes most homes buy:
+
+| Capacity | Approx dimensions (round vertical tank) | Full weight (water alone) |
+|---|---|---|
+| 500 litres | About 0.8 m diameter × 1.0 m high | About 500 kg |
+| 750 litres | About 0.95 m diameter × 1.1 m high | About 750 kg |
+| 1,000 litres | About 1.0 m diameter × 1.25 m high | About 1 tonne |
+| 1,500 litres | About 1.2 m diameter × 1.35 m high | About 1.5 tonnes |
+| 2,000 litres | About 1.35 m diameter × 1.45 m high | About 2 tonnes |
+
+That last column is the check most people skip, and it is a structural one. Water weighs 1,000 kg per cubic metre, so a full 1,000-litre tank is a tonne sitting on your roof, plus the tank shell and fittings. An accessible flat roof in India is designed for about 150 kg per square metre of live load under IS 875 Part 2 — a tonne spread over the roughly one square metre a 1,000-litre tank occupies is far beyond that. The tank must therefore sit directly over a load-bearing wall, beam or column, never in the middle of a slab span, where it would bend the slab at its weakest point. This is also why, above 1,000 litres, two tanks beat one big tank: two 1,000-litre tanks can each sit over their own wall or beam, joined at the bottom so they fill and drain together, while one 2,000-litre tank, 1.35 metres across, rarely finds a single structural spot to sit on. Two tanks have a second advantage that has nothing to do with structure: one can be emptied and cleaned while the other keeps serving the house.
+
+If you are building new, tell your structural engineer the tank size and position before the slab is designed, not after — the staging, the beam below it and the slab thickness are all decided at drawing stage, and retrofitting a support under a loaded roof is expensive work. For an existing house, a structural engineer should confirm the placement before a 1,500 or 2,000-litre tank goes up; a 500 or 1,000-litre tank over a wall or beam is the safe default. Rotomoulded polyethylene tanks should conform to IS 12701:1996, the BIS specification for rotational moulded polyethylene water storage tanks; a three-layer ISI-marked tank is the usual choice for an exposed roof, with a four-layer or foam-insulated tank where the roof takes full sun all day.
+
+## Why a bigger tank will not fix a weak shower
+
+The third common mistake is buying a bigger tank — or a bigger pump — to fix a weak top-floor shower. Neither helps, because tap pressure in a gravity system comes from head: the vertical height of the water surface in the overhead tank above the tap. Every metre of height gives about 0.1 bar of pressure. A tap three metres below the tank sees roughly 0.3 bar; six metres gives 0.6 bar; ten metres gives 1.0 bar. The pump that filled the tank hours earlier adds nothing to that figure — it only decides how fast the tank fills.
+
+| Fitting | Comfortable pressure | Head needed (approx) |
+|---|---|---|
+| Basin or kitchen tap | 0.3–0.5 bar | 3–5 m above the tap |
+| WC cistern | 0.2–0.5 bar | 2–5 m above the tap |
+| Overhead shower | 1.0–1.5 bar | 10–15 m above the tap |
+| Rain or body shower | 1.2–2.0 bar | 12–20 m, or a booster pump |
+| Storage geyser | 0.3–0.8 bar | 3–8 m above the tap |
+
+That table explains the classic complaint: the ground-floor taps feel strong and the top-floor shower dribbles, which is the opposite of what people expect. The top-floor bathroom sits only two or three metres below the roof tank, so it gets about 0.2 to 0.3 bar — fine for a basin tap, hopeless for a rain shower. The fixes, in order, are to raise the tank on a taller staging, to enlarge the feed pipe (a 15 mm branch feeds one tap; a 20 or 25 mm feed carries a shower with far less friction loss), and only then to fit a small booster pump on the weak line. A booster on a line with no water behind it, or through a pipe too thin to carry the flow, achieves nothing — storage, head and pipe size come first, and the booster is the last step, not the first reflex. Check the cheap causes first as well: a clogged aerator, cartridge or shower head chokes the fitting itself, and a partly shut valve or trapped air in the line does the same.
+
+## What a tank costs in 2026
+
+Tank prices move by city, dealer and model, and online lists disagree with each other by wide margins — so treat every figure below as a planning range and get a written dealer quote before budgeting. The pattern across published 2026 lists is consistent even where the exact numbers differ: a basic double-layer tank costs roughly ₹9 to ₹10 per litre of capacity, a triple-layer ISI-marked tank a little more, and premium antimicrobial or insulated ranges cost several times as much.
+
+| Tank (1,000 litres, 2026 lists) | Indicative price |
+|---|---|
+| Sintex Neo (2-layer, budget) | About ₹7,200 |
+| Sintex Smart | About ₹7,500 |
+| Sintex Reno | About ₹8,300 |
+| Sintex Titus (3-layer, 10-year warranty) | About ₹9,500 |
+| Sintex double-layer (dealer list) | About ₹9,600 |
+| Sintex Hero | About ₹10,700 |
+| Sintex Classic Double Wall | About ₹11,200 |
+| Sintex Pure Antimicrobial | About ₹14,500 |
+| Sintex TruPUF (insulated) | About ₹55,300 |
+
+The same per-litre logic scales up: a 500-litre double-layer tank lists around ₹4,500, a 1,500-litre around ₹14,400 and a 2,000-litre around ₹19,000 on dealer lists. The tank itself is only part of the job — budget separately for the staging or stand, the inlet and overflow piping, the ball valve, the automatic level controller, the pump if the house does not already have one, and the plumber's labour to connect it all. No published Ajmer-only tank price list was found for this guide, so Ajmer prices should be confirmed with a local dealer; the sizing method itself is national, and the tank you need does not change with the city.
+
+## Seven mistakes that waste money or water
+
+1. **Sizing from the neighbour's tank.** Household size, supply pattern and lifestyle decide the size; the neighbour's 2,000-litre tank on a two-person house is a tonne of stagnant water, not a standard to copy.
+2. **One giant roof tank instead of a sump plus a modest overhead tank.** The volume belongs underground, where it costs nothing structurally and keeps the roof light.
+3. **Placing the tank mid-span.** A tonne on the middle of a slab is a structural problem that shows up years later. Over a wall, beam or column — every time.
+4. **Buying a bigger pump for a weak shower.** The pump fills the tank; height feeds the taps. Raise the tank, enlarge the feed pipe, then consider a booster.
+5. **No level controller.** Without one, the pump dry-runs when the sump empties and overflows when nobody is watching. It is the cheapest part of the system and the one most often skipped.
+6. **No cleaning access.** A tank that cannot be reached, opened and scrubbed will grow biofilm and sediment. Two tanks let one be cleaned while the other serves the house.
+7. **Forgetting the overflow.** A tank without a working overflow and ball valve wastes water on the roof and, worse, hides a leak in the supply line for months.
+
+## Frequently asked questions
+
+**How many litres of overhead water tank is required for a house in India?**
+
+Multiply the people in the house by 135 litres per person per day, then by the days of water you need to store. A family of four uses about 540 litres a day, so a 1,000-litre overhead tank covers a day and a half, and a family of five needs a 1,000-litre tank. Add an underground sump for backup.
+
+**Is a 1000 litre water tank enough for a family of 4?**
+
+Yes, for about a day and a half. Four people use roughly 540 litres a day at the 135-litre planning figure, and about 900 litres of a 1,000-litre tank is usable once the overflow level and outlet clearance are allowed for. If your supply comes every other day or power cuts are common, pair it with a 1,000-litre underground sump.
+
+**What size water tank do I need for a family of 5 in India?**
+
+Five people use about 675 litres a day, so a 1,000-litre overhead tank is the right starting size, and a 1,500 to 2,000-litre underground sump covers the days between supplies. Prefer two 1,000-litre overhead tanks over one 2,000-litre tank: two tanks sit easier over beams, and one can be cleaned while the other serves the house.
+
+**How much does a 1000 litre Sintex water tank cost in India in 2026?**
+
+Published 2026 lists put a 1,000-litre Sintex tank at roughly ₹7,200 to ₹10,700 for the common double- and triple-layer models, with premium ranges such as Pure Antimicrobial near ₹14,500 and insulated TruPUF far higher. Prices vary by city and dealer, so treat these as planning figures and get a written Ajmer dealer quote before budgeting.
+
+**Where should an overhead water tank be placed on the roof?**
+
+Directly over a load-bearing wall, beam or column, never in the middle of a slab span. A full 1,000-litre tank weighs a tonne, and a roof slab is designed for about 150 kg per square metre of live load, so the weight must land on structure. Raise the tank on a staging where possible, and keep it reachable for cleaning.
+
+**Why is my top floor shower pressure low even with a full water tank?**
+
+Tap pressure comes from the height of the water above the tap, not from tank fullness. Every metre gives about 0.1 bar, and a shower needs 1.0 to 1.5 bar — ten to fifteen metres of head. A top-floor bathroom two metres below the tank gets about 0.2 bar, so raise the tank or fit a booster pump.
+
+## Book Site Consultation
+
+The cheapest water system is the one sized properly before it is built — the sump sized to your supply pattern, the overhead tank sized to a day of use, the tank placed over structure rather than mid-span, and the pipe sized for the shower you actually want. [Book a site consultation](/contact) and Design Plus will check your plot and your floor plan, size the water storage to the household and the supply pattern, and give you an itemised estimate for the tanks, pump and piping — separately, in writing — before you commit to anything. Bring your floor plan and your plumber's quote if you have them, and judge the studio on whether its numbers add up. If you are planning the rest of the water system too, read our [house plumbing cost per sq ft](/blog/house-plumbing-cost-per-sq-ft-india) guide, our [rainwater harvesting cost](/blog/rainwater-harvesting-cost-home-india) guide and our [borewell cost in Ajmer](/blog/borewell-cost-ajmer-house-construction) guide — water in, water stored, water out and water recharged are one system, and they should be priced as one.`,
+  },
 ];
 
 export function getBlogHubPost(slug: string): BlogHubPost | undefined {
