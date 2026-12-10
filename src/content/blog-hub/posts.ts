@@ -10701,6 +10701,193 @@ Tap pressure comes from the height of the water above the tap, not from tank ful
 
 The cheapest water system is the one sized properly before it is built — the sump sized to your supply pattern, the overhead tank sized to a day of use, the tank placed over structure rather than mid-span, and the pipe sized for the shower you actually want. [Book a site consultation](/contact) and Design Plus will check your plot and your floor plan, size the water storage to the household and the supply pattern, and give you an itemised estimate for the tanks, pump and piping — separately, in writing — before you commit to anything. Bring your floor plan and your plumber's quote if you have them, and judge the studio on whether its numbers add up. If you are planning the rest of the water system too, read our [house plumbing cost per sq ft](/blog/house-plumbing-cost-per-sq-ft-india) guide, our [rainwater harvesting cost](/blog/rainwater-harvesting-cost-home-india) guide and our [borewell cost in Ajmer](/blog/borewell-cost-ajmer-house-construction) guide — water in, water stored, water out and water recharged are one system, and they should be priced as one.`,
   },
+  {
+    slug: 'solar-panels-for-home-ajmer-cost-subsidy',
+    seoTitle: 'Solar Panels for Home in Ajmer: Cost & Subsidy (2026)',
+    title: 'Solar Panels for Home in Ajmer: Cost, Subsidy & Savings (2026)',
+    description: 'Solar panels for a home in Ajmer cost ₹1.65–2.25 lakh for 3 kW before subsidy; PM Surya Ghar pays up to ₹78,000. Sizes, AVVNL net metering and payback.',
+    date: '2026-12-10',
+    category: 'Guides',
+    image: '/images/blog/cost-of-building-a-house-in-ajmer-2026.jpg',
+    faqs: [
+      { question: 'How much do solar panels for a home cost in Ajmer in 2026?', answer: 'A 3 kW rooftop system costs about ₹1.65–2.25 lakh before subsidy, and about ₹87,000–1.47 lakh after the ₹78,000 central subsidy. A 1 kW system is about ₹60,000–80,000 and a 2 kW system about ₹1.2–1.5 lakh before subsidy. No published Ajmer-only rate card exists, so get three written quotes from portal-registered vendors in Ajmer.' },
+      { question: 'How much subsidy do I get for solar panels on my home in Ajmer?', answer: 'The central subsidy under PM Surya Ghar is ₹30,000 for 1 kW, ₹60,000 for 2 kW and ₹78,000 for 3 kW or larger, paid by DBT after DISCOM commissioning, usually within 30 days. Rajasthan\'s extra ₹17,000 applies to the state\'s 1.1 kW free-electricity programme households, not as a general top-up — confirm with AVVNL before budgeting.' },
+      { question: 'How many units does a 3 kW solar system generate in Ajmer?', answer: 'Roughly 300–360 units a month, and Ajmer\'s 6.0–6.5 kWh per square metre per day of sunshine pushes generation toward the top of that range. A 3 kW system suits homes using 250–400 units a month. Generation falls with shade, dust and wrong tilt, so a clean, shade-free roof matters more than the panel brand.' },
+      { question: 'What size solar system do I need for my house in Ajmer?', answer: 'Match twelve months of bills: 0–150 units a month needs 1–2 kW, 150–300 units needs 2–3 kW, and above 300 units needs 3 kW or more. A 3 kW system needs 250–300 sq ft of shade-free roof. Do not oversize: the subsidy caps at ₹78,000 and exported units may be credited below your tariff.' },
+      { question: 'How do I apply for the PM Surya Ghar solar subsidy in Ajmer?', answer: 'Register at pmsuryaghar.gov.in with Rajasthan, AVVNL and your consumer number; get feasibility approval; install through a portal-registered vendor using DCR, ALMM-listed panels; AVVNL inspects and commissions the system and fits the net meter; the subsidy then reaches your bank by DBT.' },
+      { question: 'Do solar panels work during a power cut in Ajmer?', answer: 'On-grid systems shut down during a power cut for safety, so no. If cuts are frequent, a hybrid system with batteries gives backup for essential loads but costs noticeably more, and batteries need replacement every few years. Most Ajmer homes on a stable AVVNL supply are fine with on-grid.' }
+    ],
+    content: `Ask any Ajmer homeowner what stops them putting solar panels on the roof and the answer is almost never the sun. Ajmer gets some of the strongest sunshine in India. The answer is the money question nobody can answer cleanly: what does it actually cost, how much subsidy really comes back, and how long before the system pays for itself. Installer quotes disagree by tens of thousands of rupees, subsidy figures get quoted as if they were discounts, and the state top-up is described three different ways by three different websites. This guide sorts it out for Ajmer specifically: the 2026 cost of a home solar system, the exact PM Surya Ghar subsidy, what Ajmer's DISCOM and Rajasthan's sunshine change about the maths, and the roof checks to make before anyone drills a single hole.
+
+**Short answer:** A 3 kW rooftop solar system for a home in Ajmer costs about ₹1.65–2.25 lakh before subsidy in 2026, and the central government pays ₹78,000 of it under PM Surya Ghar: Muft Bijli Yojana, leaving roughly ₹87,000–1.47 lakh out of pocket. A 1 kW system costs about ₹60,000–80,000 with a ₹30,000 subsidy, and a 2 kW system about ₹1.2–1.5 lakh with a ₹60,000 subsidy. A 3 kW system generates roughly 300–360 units a month, and in Ajmer's sunshine it sits at the top of that range, so a typical 2–3 BHK home can cut its bill by 80–90% and recover the net cost in about three to four years. The subsidy is paid straight into your bank account after the DISCOM commissions the system, and only systems with made-in-India DCR panels installed by a portal-registered vendor qualify.
+
+## The subsidy first: what PM Surya Ghar actually pays
+
+Most solar confusion starts here, because the subsidy is quoted as a percentage in old articles and as a fixed amount in new ones. The current scheme is fixed amounts. PM Surya Ghar: Muft Bijli Yojana was launched in February 2024 with an outlay of ₹75,021 crore, aiming to put rooftop solar on one crore homes and give them up to 300 units of free electricity a month. The Union Cabinet approved it on 29 February 2024. The subsidy is called Central Financial Assistance, and it is paid by direct benefit transfer into the household's bank account after installation and DISCOM commissioning — it is not a discount on the invoice, and you pay the vendor first.
+
+| System size | Central subsidy | What it means |
+|---|---|---|
+| 1 kW | ₹30,000 | ₹30,000 per kW |
+| 2 kW | ₹60,000 | ₹30,000 per kW |
+| 3 kW | ₹78,000 | ₹60,000 for the first 2 kW + ₹18,000 for the third |
+| 5 kW or 10 kW | ₹78,000 | Capped — a bigger system gets no more subsidy |
+
+The cap is the number that matters most. A 5 kW system costs roughly ₹2.55–3.20 lakh and a 10 kW system ₹4.80–5.90 lakh, but both receive the same ₹78,000 as a 3 kW system. That is why 3 kW is the sweet spot for most Indian homes: it is the smallest system that earns the full subsidy. Going bigger only makes sense if your consumption genuinely needs it, because every extra kilowatt beyond 3 kW is paid for entirely by you.
+
+Eligibility is deliberately broad. The household must be an Indian citizen, own a house with a suitable roof, hold a valid domestic electricity connection, and not have taken any other solar subsidy before. The system must use panels listed on the ALMM (Approved List of Models and Manufacturers) and, for the subsidy, made-in-India DCR (Domestic Content Requirement) panels — panels made with Indian cells. A vendor who fits cheaper imported non-DCR panels can cost you the entire ₹78,000, which is the single most expensive mistake in this whole process. Housing societies can claim ₹18,000 per kW for common facilities such as lifts, pumps and corridor lighting, for systems up to 500 kW.
+
+The scheme is working at scale. By August 2026, more than 50.06 lakh households had benefited from rooftop solar under PM Surya Ghar, ₹28,024 crore in subsidy had been released directly to beneficiaries, 14.8 GW of rooftop capacity had been commissioned under the scheme, and nearly 19 lakh households were receiving zero electricity bills, according to the PIB update of August 2026. Earlier in the year, data submitted to the Rajya Sabha put the figure at 26.14 lakh households with ₹14,771.82 crore disbursed. The subsidy itself usually reaches the bank account within about 30 days of commissioning, though some installers quote 30 to 45 days — budget for the longer end and treat anything earlier as a bonus.
+
+## What solar panels for a home cost in Ajmer in 2026
+
+There is no single official price list for rooftop solar, because the final quote depends on the city, the vendor, the panel brand and what the roof needs. Two kinds of figures are useful as a starting point: the government's indicative rate and what the market is actually quoting in 2026. The Delhi government's solar portal puts installation at about ₹60,000 per kW for plants up to 5 kW. Market surveys published in 2026 land in the same range, and the full published span for a 3 kW system runs from about ₹1.65 lakh to ₹2.25 lakh before subsidy.
+
+| System size | Indicative cost before subsidy | Central subsidy | Approx. cost after subsidy |
+|---|---|---|---|
+| 1 kW | ₹60,000–80,000 | ₹30,000 | ₹30,000–50,000 |
+| 2 kW | ₹1,20,000–1,50,000 | ₹60,000 | ₹60,000–90,000 |
+| 3 kW | ₹1,65,000–2,25,000 | ₹78,000 | ₹87,000–1,47,000 |
+| 5 kW | ₹2,55,000–3,20,000 | ₹78,000 | ₹1,77,000–2,42,000 |
+| 10 kW | ₹4,80,000–5,90,000 | ₹78,000 | ₹4,02,000–5,12,000 |
+
+No published Ajmer-only solar rate card was found for this guide, so treat these national 2026 ranges as planning figures and get three written quotes from portal-registered vendors working in Ajmer before budgeting. Ajmer prices should sit near the national range — the panels, inverter and structure cost the same everywhere, and only labour, transport and the mounting structure vary by city.
+
+Where the money actually goes matters more than the headline total, because it is how you spot a quote that is too cheap to trust. A 3 kW system breaks down roughly like this, from installer-published 2026 breakdowns:
+
+| Component | Cost range (3 kW) | Share of system |
+|---|---|---|
+| Solar modules (3 kW) | ₹66,000–90,000 | 40–50% |
+| Inverter (3 kW, on-grid) | ₹18,000–45,000 | 11–20% |
+| Mounting structure | ₹24,000–45,000 | 14–20% |
+| Cables, earthing, protection | ₹15,000–25,000 | 9–11% |
+| Net meter, labour, paperwork | Remainder | Balance |
+| **Total before subsidy** | **₹1,65,000–2,25,000** | **100%** |
+
+Panels are the largest single item, and the panel type is the main price lever. Standard Mono PERC modules sit at roughly ₹22–28 per watt at module level; newer N-type TOPCon panels cost 10–15% more and return 8–12% more energy over 25 years. A 3 kW array today is usually five or six modules of 580–745 Wp, or six to eight panels in the older 400–550 W class. The inverter is the second decision: a basic on-grid inverter is the cheapest option, while a hybrid inverter with batteries costs noticeably more and is only worth it if power cuts are frequent. The mounting structure is where Ajmer roofs surprise people — a low structure is cheap, but a raised structure that lets you keep using the terrace underneath costs more, and on a roof that already holds a water tank, a stair room and a solar water heater, the structure has to be designed around what is already there.
+
+Two changes since 2024 have cut the effective cost. First, at its 56th meeting on 3 September 2025, the GST Council cut the rate on solar devices from 12% to 5%, and the Ministry of New and Renewable Energy estimated this makes a typical 3 kW rooftop system cheaper by about ₹9,000 to ₹10,500. If a vendor's quote still shows 12% GST on the system, ask why. Second, public sector banks offer collateral-free solar loans for home systems up to 3 kW, with the rate linked to the RBI repo rate plus 0.5 percentage points — around 7% in 2024, about 6% in December 2025, and about 5.75% according to the August 2026 PIB update, which also says such loans had been sanctioned for 21.87 lakh applicants. The loan covers up to ₹2 lakh with 10% margin money, so check the current terms with your bank before signing.
+
+## How much electricity a 3 kW system makes in Ajmer
+
+This is where Ajmer has a genuine advantage over most of India. Rajasthan has the highest solar irradiance in the country, at approximately 6.0–6.5 kWh per square metre per day in the western desert districts, and a 3 kW system here generates 20–35% more electricity than the same system in most Indian cities. That is not a marketing line — it is the reason Rajasthan homeowners see some of the fastest solar paybacks in India, often 2.5 to 3.5 years after subsidy compared with 3.5 to 5 years in lower-irradiance states.
+
+| System size | Generation per month | Suits a home using |
+|---|---|---|
+| 1 kW | About 90–120 units | Up to 150 units a month |
+| 2 kW | About 180–240 units | 150–300 units a month |
+| 3 kW | About 270–360 units | 250–400 units a month |
+| 5 kW | About 450–600 units | Above 400 units a month |
+
+The national figure for a 3 kW system is 270–360 units a month, or 12–15 units a day, and the government says a 3 kW system will generate more than 300 units a month on average. In Ajmer, with irradiance at the top of the national range, expect the top half of that band and beyond on clear summer days — which is why the payback worked example below uses 360 units a month. Generation still falls with shade, dust and the wrong tilt, so a clean, shade-free, correctly tilted roof matters more than the panel brand. Dust is a real factor in Ajmer: panels need regular cleaning with plain water, and a vendor quote should say whether a free maintenance period and a generation-monitoring app are included.
+
+The payback maths, worked honestly, looks like this for a 3 kW on-grid system in Ajmer. This is our own arithmetic from the published figures above, with the tariff labelled as an assumption you should replace with your own bill:
+
+1. **System cost:** 3 kW at about ₹60,000 per kW = ₹1,80,000.
+2. **Less central subsidy:** ₹1,80,000 − ₹78,000 = ₹1,02,000 net.
+3. **Generation:** about 360 units a month in Ajmer, or about 4,320 units a year.
+4. **Assumed tariff:** ₹7 per unit (the average Rajasthan residential tariff quoted by state calculators — check the top slab on your own bill).
+5. **Yearly saving:** 4,320 × ₹7 = ₹30,240.
+6. **Simple payback:** ₹1,02,000 ÷ ₹30,240 ≈ 3.4 years.
+
+If your tariff is ₹5 per unit, the saving falls to ₹21,600 a year and payback stretches to about 4.7 years. If you pay ₹9 per unit in the top slab, payback drops to about 2.6 years. This is a simple calculation that leaves out loan interest, panel ageing and tariff rises, but it is good enough to judge whether solar makes sense for your house. Panels last far longer than the payback period: the government's brochure refers to a 25-year lifetime for rooftop systems, and modules usually lose less than 1% of their output a year. The inverter is a separate component with its own, shorter warranty, so ask the vendor about it separately.
+
+## What size solar system does your house need?
+
+Size the system to your electricity use, not to the space you have. Over-sizing raises the cost while the subsidy stays capped at ₹78,000, and excess units exported to the grid may be credited at a lower rate than you pay. Take the average of 12 monthly bills, because summer air-conditioning use can double consumption in an Ajmer home.
+
+| Monthly use | Recommended size | Shade-free roof needed | Central subsidy |
+|---|---|---|---|
+| 0–150 units | 1–2 kW | 100–200 sq ft | ₹30,000–60,000 |
+| 150–300 units | 2–3 kW | 200–300 sq ft | ₹60,000–78,000 |
+| 300–400 units | 3 kW | About 250–300 sq ft | ₹78,000 |
+| Above 400 units | 3–5 kW | 300–500 sq ft | ₹78,000 (capped) |
+
+Each kilowatt needs about 100 sq ft of shadow-free roof, so a 3 kW system needs roughly 250–300 sq ft. Water tanks, stair rooms and parapets cast shadows and shrink the usable area, so get the vendor to check shading at different times of day rather than at noon only. A 3 kW system suits a 2–3 BHK home with a refrigerator, a washing machine, fans, lighting and one or two air conditioners used seasonally — the profile the YouTube buying guides for 2026 describe as the most common Indian case, for homes with monthly bills roughly between ₹2,000 and ₹5,000.
+
+## Rajasthan and AVVNL: the local layer
+
+The central subsidy is the same everywhere in India, but three things change in Ajmer: the DISCOM, the sunshine, and the state scheme. Ajmer's electricity distribution company is Ajmer Vidyut Vitran Nigam Limited (AVVNL), one of Rajasthan's three DISCOMs alongside JVVNL in Jaipur and JdVVNL in Jodhpur. Your PM Surya Ghar application, feasibility approval, inspection and net metering all run through AVVNL, and each DISCOM has its own timeline — published Rajasthan guides put net-metering timelines at 60–100 days depending on location, so ask for the timeline in writing before you pay the vendor in full.
+
+Rajasthan allows net metering for residential rooftop systems up to 10 kW. Under net metering, the system generates electricity during the day, the household uses what it needs directly, and any excess is fed back into the grid and credited against future bills. The Electricity (Rights of Consumers) Rules allow net metering for systems up to 500 kW or up to your sanctioned load, whichever is lower, and the August 2026 PIB update notes deemed approval and a feasibility waiver for rooftop solar up to 10 kW, which shortens the DISCOM approval wait. Exact rules for export rates and settlement vary by state, and Rajasthan's published buy-back figure is around ₹2.50 per unit — confirm the current rate with AVVNL, because it decides whether exporting extra units is worth anything to you.
+
+The state top-up needs a careful word, because published sources disagree. Some guides say Rajasthan adds ₹17,000 on top of the central ₹78,000, for a combined ₹95,000. Others say Rajasthan offers no separate state cash top-up at all, and that its advantage is irradiance, not extra money. Both are partly right, and the distinction matters. The ₹17,000 is tied to the state's Mukhyamantri Nishulk Bijli Yojana, the free-electricity programme that gives eligible households up to 150 units a month free: under that programme each eligible consumer receives a 1.1 kW rooftop system, with ₹33,000 from MNRE and ₹17,000 from the Government of Rajasthan embedded in a system cost of about ₹50,000, so the consumer's out-of-pocket contribution is minimal or nil. It is not a general top-up you can add to a standard 3 kW purchase. A third figure also circulates — ₹5,000 extra via RRECL, the state's renewable energy body — but RRECL does not process residential PM Surya Ghar applications directly. Before you budget for any state amount beyond the central ₹78,000, confirm it in writing with AVVNL or on the national portal. The central ₹78,000 is certain; everything else is conditional.
+
+## How to apply for the PM Surya Ghar subsidy in Ajmer
+
+The whole process runs through the national portal, pmsuryaghar.gov.in, and the order matters — registering after installation is the classic way to lose the subsidy.
+
+1. **Register on the national portal.** Open pmsuryaghar.gov.in, select Rajasthan and AVVNL as your DISCOM, and enter your consumer number (K-number) and mobile number. You need to be the owner of the house with a valid domestic connection in your name.
+2. **Get feasibility approval.** AVVNL checks whether your sanctioned load and the local transformer can take the system. For systems up to 10 kW the August 2026 changes allow deemed approval and a feasibility waiver, which shortens this step.
+3. **Choose a registered vendor.** Pick a vendor registered on the portal for AVVNL. Get three itemised quotes that list panel brand, model and wattage, ALMM listing, inverter make, structure height and material, cable type and warranty terms. Do not pay in full before installation.
+4. **Install with DCR panels.** The vendor installs ALMM-listed, made-in-India DCR panels. Keep the invoices and the panel serial numbers — they are checked at inspection.
+5. **DISCOM inspection and commissioning.** AVVNL inspects the installation and commissions the system. The net meter is fitted at this stage.
+6. **Submit bank details and receive the subsidy.** Once bank details are verified, the subsidy is transferred by DBT, usually within about 30 days, sometimes up to 45. The toll-free helpline for the national portal is 15555.
+
+Do not pay any private agent a commission to "arrange" the subsidy. The portal process is designed to be done directly, and agents who promise faster approval are selling something the portal gives free.
+
+## On-grid, off-grid or hybrid: which costs less?
+
+The type of system changes the price more than the brand of panel, so choose the type before comparing brands.
+
+| System type | How it works | Cost | Power cut behaviour |
+|---|---|---|---|
+| On-grid (grid-tied) | No batteries; extra power goes to the grid through net metering | Cheapest; the only common type that gets the PM Surya Ghar subsidy | Shuts down during a power cut for safety |
+| Off-grid | Batteries store power; works without the grid | Expensive; batteries add a large cost and need regular care | Keeps running during cuts |
+| Hybrid | Grid-connected plus a battery for backup | More than on-grid, less than full off-grid | Backup for essential loads during cuts |
+
+For most Ajmer homes on a stable AVVNL supply, on-grid is the right answer: it is the cheapest, it earns the subsidy, and the grid is effectively your battery through net metering. Choose hybrid only if power cuts are frequent where you live, and size the battery for essential loads — fans, lights, fridge — not for the air conditioner. Off-grid makes sense for a farmhouse or a home with no reliable connection, not for a house on a city grid.
+
+## Is your roof ready? The structural checks before you sign
+
+Solar panels are not heavy one by one, but a 3 kW array plus its steel structure, ballast and fixings is a real load spread across a roof that already carries a water tank, a stair room and often a solar water heater. This is the part of the job where an architect or structural engineer earns their fee, and it is the part most vendors skip. Four checks before anyone drills:
+
+1. **Slab capacity.** An accessible flat roof in India is designed for about 150 kg per square metre of live load under IS 875 Part 2. A full 1,000-litre water tank weighs a tonne and must sit over a wall, beam or column — the same logic applies to a panel array and its structure. If the roof is old, cracked or already carrying heavy loads, a structural engineer should confirm the placement before installation, not after.
+2. **Shade, all day.** A panel in shade produces far less than a panel in sun, and a single shaded panel can drag down a whole string. Check shading at morning, noon and evening — the water tank, stair room, parapet and the neighbour's upper floor all cast shadows that move through the day.
+3. **Roof condition and waterproofing.** Panels sit on the roof for 25 years. If the roof needs waterproofing or repair, do it before the panels go on, not after — removing and refitting an array to fix a leak is expensive work. This is also the moment to coordinate with the terrace waterproofing, which is a separate job with its own cost.
+4. **Access for cleaning and maintenance.** Panels in Ajmer need regular cleaning, and someone has to reach them safely with water. Leave walkways between panel rows, keep the inverter reachable and shaded, and make sure the structure does not block access to the water tank or the stair room.
+
+If you are building a new house, tell your architect the panel size and position before the slab is designed, not after — the staging, the beam below it and the slab thickness are all decided at drawing stage, and retrofitting support under a loaded roof is expensive. For an existing house, a structural engineer should confirm the placement before a large array goes up. This is exactly the check Design Plus runs as part of a site consultation: the roof, the structure and the shading, priced as one job rather than three separate surprises.
+
+## Seven mistakes that cost Ajmer homeowners money
+
+1. **Buying non-DCR panels to save money.** Cheaper imported panels can cost you the entire ₹78,000 subsidy. Only ALMM-listed, made-in-India DCR panels qualify — verify the listing before paying.
+2. **Oversizing past 3 kW for the subsidy.** The subsidy caps at ₹78,000, and exported units may be credited below your tariff. Size to your annual units, not to your roof area.
+3. **Paying in full before commissioning.** The subsidy follows DISCOM commissioning, not installation. Hold a retention until the net meter is fitted and the system is commissioned.
+4. **Accepting a lump-sum quote.** Demand an itemised quote: panel brand, model and wattage, inverter make, structure height and material, cable type, warranty terms. Two quotes with the same total can hide very different equipment.
+5. **Budgeting for a state top-up that is not yours.** The ₹17,000 Rajasthan figure belongs to the 1.1 kW free-electricity programme, not to a standard 3 kW purchase. Confirm any state amount with AVVNL in writing.
+6. **Ignoring the roof.** A shaded, leaking or overloaded roof wastes the investment. Check structure, shade and waterproofing before installation, not after.
+7. **Forgetting the dust.** Ajmer dust cuts output, and panels nobody can reach do not get cleaned. Plan the cleaning access and the maintenance period into the quote.
+
+## Frequently asked questions
+
+**How much do solar panels for a home cost in Ajmer in 2026?**
+
+A 3 kW rooftop system costs about ₹1.65–2.25 lakh before subsidy, and about ₹87,000–1.47 lakh after the ₹78,000 central subsidy. A 1 kW system is about ₹60,000–80,000 and a 2 kW system about ₹1.2–1.5 lakh before subsidy. No published Ajmer-only rate card exists, so get three written quotes from portal-registered vendors in Ajmer.
+
+**How much subsidy do I get for solar panels on my home in Ajmer?**
+
+The central subsidy under PM Surya Ghar is ₹30,000 for 1 kW, ₹60,000 for 2 kW and ₹78,000 for 3 kW or larger, paid by DBT after DISCOM commissioning, usually within 30 days. Rajasthan's extra ₹17,000 applies to the state's 1.1 kW free-electricity programme households, not as a general top-up — confirm with AVVNL before budgeting.
+
+**How many units does a 3 kW solar system generate in Ajmer?**
+
+Roughly 300–360 units a month, and Ajmer's 6.0–6.5 kWh per square metre per day of sunshine pushes generation toward the top of that range. A 3 kW system suits homes using 250–400 units a month. Generation falls with shade, dust and wrong tilt, so a clean, shade-free roof matters more than the panel brand.
+
+**What size solar system do I need for my house in Ajmer?**
+
+Match twelve months of bills: 0–150 units a month needs 1–2 kW, 150–300 units needs 2–3 kW, and above 300 units needs 3 kW or more. A 3 kW system needs 250–300 sq ft of shade-free roof. Do not oversize: the subsidy caps at ₹78,000 and exported units may be credited below your tariff.
+
+**How do I apply for the PM Surya Ghar solar subsidy in Ajmer?**
+
+Register at pmsuryaghar.gov.in with Rajasthan, AVVNL and your consumer number; get feasibility approval; install through a portal-registered vendor using DCR, ALMM-listed panels; AVVNL inspects and commissions the system and fits the net meter; the subsidy then reaches your bank by DBT.
+
+**Do solar panels work during a power cut in Ajmer?**
+
+On-grid systems shut down during a power cut for safety, so no. If cuts are frequent, a hybrid system with batteries gives backup for essential loads but costs noticeably more, and batteries need replacement every few years. Most Ajmer homes on a stable AVVNL supply are fine with on-grid.
+
+## Book Site Consultation
+
+The cheapest solar system is the one sized properly before it is bought — the capacity matched to twelve months of bills, the subsidy claimed on DCR panels through a registered vendor, the net metering approved by AVVNL, and the array placed on a roof a structural engineer has actually checked. [Book a site consultation](/contact) and Design Plus will check your plot and your roof, size the system to your household and your bills, and give you an itemised estimate for the panels, structure and wiring — separately, in writing — before you commit to anything. Bring your last twelve electricity bills and your floor plan if you have them, and judge the studio on whether its numbers add up. If you are planning the rest of the house systems too, read our [electrical wiring cost per sq ft](/blog/electrical-wiring-house-construction-cost-india) guide, our [rainwater harvesting cost](/blog/rainwater-harvesting-cost-home-india) guide and our [cost of building a house in Ajmer](/blog/cost-of-building-a-house-in-ajmer-2026) guide — power, water and structure are one system, and they should be priced as one.`,
+  },
 ];
 
 export function getBlogHubPost(slug: string): BlogHubPost | undefined {
