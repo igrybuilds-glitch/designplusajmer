@@ -1043,16 +1043,16 @@ Yes — custom homes are our core practice, led by Ar. Vipul Verma with in-house
   {
     slug: 'earthquake-resistant-house-ajmer',
     image: '/images/blog/commercial-facade-columns.webp',
-    seoTitle: 'Earthquake-Resistant House in Ajmer: 2026 Guide',
-    title: 'Earthquake-Resistant House in Ajmer: What Seismic Zone II/III Means for Your Construction (2026)',
-    description: 'Building in Ajmer\u2019s Seismic Zone II/III? Ductile detailing per IS 13920, soil-matched foundations, and supervised steel — the 7 rules of an earthquake-safe home.',
+    seoTitle: 'Earthquake-Resistant Home Design in India: 2026 Guide',
+    title: 'Earthquake-Resistant Home Design in India: What Seismic Zone II/III Means for Your Ajmer Construction (2026)',
+    description: 'Earthquake-resistant home design in India, explained from Ajmer\u2019s Seismic Zone II/III: ductile detailing per IS 13920, soil-matched foundations, and supervised steel — the 7 rules of an earthquake-safe home.',
     date: '2026-10-05',
     category: 'Guides',
-    content: `# Earthquake-Resistant House in Ajmer: What Seismic Zone II/III Means for Your Construction (2026)
+    content: `# Earthquake-Resistant Home Design in India: What Seismic Zone II/III Means for Your Ajmer Construction (2026)
 
 Ajmer sits in Seismic Zone II–III under IS 1893:2016 — "low to moderate" on paper. But "moderate" is a statistical category, not a promise. The 2001 Bhuj earthquake damaged buildings 300 km from its epicentre, and Rajasthan's own fault systems have produced damaging tremors within living memory. If you're building a home in Ajmer, earthquake resistance isn't an upgrade — it's the part of the design you never see until the day it matters most.
 
-> **Short answer:** An earthquake-resistant house in Ajmer needs: RCC frame designed per IS 1893:2016 and IS 456:2000, ductile detailing per IS 13920 (proper stirrup spacing, lap lengths, anchorage), foundations matched to your plot's actual soil (borehole/SPT test first), and supervision that verifies the steel on site matches the drawings. The extra cost is a small fraction of the structure it protects — the expensive option is discovering the gaps after the earthquake.
+> **Short answer:** Earthquake-resistant home design in India — including Ajmer's Zone II–III — needs: RCC frame designed per IS 1893:2016 and IS 456:2000, ductile detailing per IS 13920 (proper stirrup spacing, lap lengths, anchorage), foundations matched to your plot's actual soil (borehole/SPT test first), and supervision that verifies the steel on site matches the drawings. The extra cost is a small fraction of the structure it protects — the expensive option is discovering the gaps after the earthquake.
 
 ## Why Ajmer's zone rating should change how you build
 
