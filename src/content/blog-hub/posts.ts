@@ -10888,6 +10888,163 @@ On-grid systems shut down during a power cut for safety, so no. If cuts are freq
 
 The cheapest solar system is the one sized properly before it is bought — the capacity matched to twelve months of bills, the subsidy claimed on DCR panels through a registered vendor, the net metering approved by AVVNL, and the array placed on a roof a structural engineer has actually checked. [Book a site consultation](/contact) and Design Plus will check your plot and your roof, size the system to your household and your bills, and give you an itemised estimate for the panels, structure and wiring — separately, in writing — before you commit to anything. Bring your last twelve electricity bills and your floor plan if you have them, and judge the studio on whether its numbers add up. If you are planning the rest of the house systems too, read our [electrical wiring cost per sq ft](/blog/electrical-wiring-house-construction-cost-india) guide, our [rainwater harvesting cost](/blog/rainwater-harvesting-cost-home-india) guide and our [cost of building a house in Ajmer](/blog/cost-of-building-a-house-in-ajmer-2026) guide — power, water and structure are one system, and they should be priced as one.`,
   },
+  {
+    slug: 'modular-kitchen-cost-per-sq-ft-india',
+    seoTitle: 'Modular Kitchen Cost per Sq Ft in India (2026)',
+    title: 'Modular Kitchen Cost per Sq Ft in India: Rates, Layouts & What Is Included (2026)',
+    description: 'Modular kitchen cost per sq ft in India is ₹1,200–4,000+ by finish and city. Cabinet-area maths, layout bands, carcass, hardware and GST explained.',
+    date: '2026-12-11',
+    category: 'Guides',
+    image: '/images/blog/interior-design-cost-per-sqft-ajmer.jpg',
+    faqs: [
+      { question: 'What is the modular kitchen cost per sq ft in India in 2026?', answer: 'Published 2026 rates run from about ₹1,200 per sq ft for laminate on HDHMR from a Delhi NCR firm and ₹1,340–1,800 for BWR plywood with laminate, through ₹2,200–4,000 for basic and mid-range kitchens in HomeLane\'s Hyderabad guide, to ₹4,000–6,000 and above for premium acrylic and PU finishes. The rate applies to cabinet area, not floor area.' },
+      { question: 'How is modular kitchen cost calculated in India?', answer: 'By cabinet area: the length of each run of base, wall and tall units multiplied by its height, times the rate per sq ft, with corners counted once and chimney, fridge and window gaps deducted. The countertop, accessories, appliances, site work and sometimes GST are added separately. A per-running-foot rate is simply the per-sq-ft rate multiplied by the unit height.' },
+      { question: 'How much does a 10x8 modular kitchen cost in India?', answer: 'An L-shaped 10 ft × 8 ft kitchen measures about 64 sq ft of cabinet area on the base-plus-wall method, or 162 sq ft at 9 ft full height including the loft. Published examples put cabinetry at ₹1,94,400 in laminate on the full-height method, and a complete kitchen with countertop, sink, backsplash and accessories at roughly ₹2.5–3 lakh plus GST.' },
+      { question: 'Which is cheaper, laminate or acrylic modular kitchen?', answer: 'Laminate, in every published ladder. Shutter rates run ₹350–650 per sq ft for laminate against ₹900–1,500 for acrylic, and finished-kitchen rates show the same order. On one firm\'s 162 sq ft example, laminate saved ₹38,880 against acrylic. Laminate is also more scratch-resistant and easier to maintain; acrylic gives a high-gloss mirror finish but shows fingerprints.' },
+      { question: 'Is the countertop and chimney included in modular kitchen price?', answer: 'Usually not. Countertops are often listed separately — granite and quartz slab rates run roughly ₹100–450 per sq ft depending on source and city, before cut-outs — and chimneys, hobs, ovens and dishwashers are priced separately in published city guides. A chimney alone can cost ₹15,000 to ₹60,000 and above. Make every quote list inclusions and exclusions in writing.' },
+      { question: 'Is GST included in modular kitchen prices in India?', answer: 'Sometimes. Some firms include GST in the project cost; others state it is extra. Since 22 September 2025 the standard GST rate is 18%, and only furniture wholly of bamboo, cane or rattan moved to 5%, so board and wooden cabinets should not be assumed at 5%. Ask for the HSN code and GST rate on the quote and invoice.' }
+    ],
+    content: `Ask three firms for a modular kitchen cost per sq ft in India and you will get three numbers that cannot all be describing the same kitchen: ₹1,200, ₹2,800 and ₹4,500, each quoted with complete confidence. None of them has to be dishonest. The rate is meaningless until you know what area it is multiplied by, which board sits behind the shutters, which finish is on the face, which hardware brand is inside, and whether the countertop, chimney and GST are inside the number or waiting outside it. This guide explains how modular kitchen pricing actually works in India in 2026, what published rates from real firms say, how to measure your own kitchen the way a quotation does, and how to compare two quotes line by line instead of guessing which headline is cheaper.
+
+**Short answer:** Modular kitchen cost in India is quoted per sq ft of cabinet area — the length of each cabinet run multiplied by its height — not per sq ft of kitchen floor. Published 2026 rates run from about ₹1,200 per sq ft for a laminate kitchen on HDHMR board from a Delhi NCR firm, through ₹1,340–1,800 per sq ft for BWR plywood with laminate in trade price references, to ₹2,200–4,000 per sq ft for basic and mid-range kitchens in HomeLane's Hyderabad guide, with premium acrylic and PU finishes at ₹4,000–6,000 and above. A typical L-shaped kitchen therefore lands around ₹1.5–3 lakh for cabinetry, before the countertop, appliances and GST. The spread is not a mistake; it is city, finish, measurement height and scope, and this guide shows you how to read each one.
+
+## Modular kitchen cost per sq ft in India: what published 2026 rates say
+
+There is no single official rate card for modular kitchens, and any website that gives you one number without naming the board, finish and city is selling you a headline, not a price. What does exist is a set of rates firms publish on their own websites, and putting them side by side is the fastest way to understand the market. Member of Architecture collected five such published bands in October 2026, and they are worth reading exactly as published, because each firm measures and includes different things.
+
+| Source and date | Basis stated | Published rate per sq ft |
+|---|---|---|
+| Classic Infrahomes, Delhi NCR (Nov 2026) | Cabinet area, 9 ft height incl. loft | Laminate ₹1,200; membrane ₹1,320; acrylic ₹1,440; veneer ₹1,620 |
+| Aaditya Interior price reference (Oct 2026) | Per sq ft of cabinetry | HDHMR + laminate ₹1,340 (hardware extra); BWR ply + laminate ₹1,340–1,800; premium ₹2,200–3,500 |
+| HomeLane, Hyderabad (Jan 2026) | Running cabinetry area, not floor size | Basic ₹2,200–2,800; mid ₹2,800–4,000; premium ₹4,000+ |
+| HomeLane, Bhubaneswar (Feb 2026) | Cabinet area, not floor area | Low ₹2,100–2,700; mid ₹2,800–3,800; premium ₹4,000–5,500+ |
+| Interior Company calculator (undated) | Not stated | Laminate ₹1,800–2,800; membrane ₹2,500–3,500; acrylic ₹3,000–4,500; PU ₹4,000–6,000+ |
+| HomeLane, Kolkata (Feb 2026) | Not stated | About ₹800 for laminate; over ₹1,200 for premium finishes |
+
+Three things explain almost the whole spread. The first is the **city**: HomeLane's own entry band for Kolkata and Hyderabad differs by more than double, which tells you local labour, factory overheads and competition move the rate as much as materials do. The second is the **finish**: laminate is the cheapest shutter face everywhere, acrylic sits above it, and PU paint sits at the top in every published ladder. The third is the **scope**: HomeLane's Bhubaneswar ranges usually include cabinets, shutters, standard hardware, factory production, delivery and installation, while the Interior Company says countertops are often listed separately, and Classic Infrahomes prices countertop, sink, backsplash and appliances separately with GST extra. Two quotes at the same rate can buy two different kitchens.
+
+No published Ajmer-only modular kitchen rate card was found for this guide. That matters, because it means an Ajmer homeowner comparing quotes is really comparing national and metro figures against local workshop figures with no published local anchor. Treat every number here as a planning range, and judge an Ajmer quote by whether it names its board, finish, hardware and inclusions — not by whether its headline rate matches a Hyderabad or Delhi website. If you want the local picture first, read our [modular kitchen designer in Ajmer](/blog/modular-kitchen-designer-ajmer) guide alongside this one.
+
+## How modular kitchen cost is calculated: cabinet area, not floor area
+
+The single most expensive misunderstanding in kitchen pricing is the denominator. The rate applies to **cabinet area**: each run of cabinets measured as length multiplied by height. Base units under the counter are one rectangle, wall units above the counter are another, tall units and lofts are measured width by height as their own items, and the countertop is usually priced separately per sq ft of slab. The floor area of the room never enters the calculation. A kitchen with 65 sq ft of floor can easily carry 170 sq ft of cabinets once base, wall and loft units are counted, as Classic Infrahomes shows in a real 3 BHK quotation where 173 sq ft of cabinets in a roughly 65 sq ft kitchen came to ₹2,07,600 at ₹1,200 per sq ft.
+
+Height is where quotes quietly diverge. Classic Infrahomes measures a full 9 ft cabinet height covering base cabinets, wall cabinets and the loft together, so a 10 ft × 8 ft L-shaped kitchen is 18 ft of run × 9 ft = 162 sq ft, and laminate cabinetry comes to ₹1,94,400. Member of Architecture's worked example measures base and wall units separately and leaves gaps for the chimney and window, so the same 10 ft and 8 ft walls produce 64 sq ft of cabinet area. Both methods can be honest; they simply produce different areas, which is why a ₹1,200 rate at 9 ft height and a ₹2,800 rate on base-plus-wall area can land in a similar total. Never compare rates. Compare the measured area, the rate and the total together.
+
+| Worked example | Measurement | Cabinet area | Cabinetry cost |
+|---|---|---|---|
+| 10 ft straight kitchen (base 2.75 ft + wall 2 ft, chimney gap left) | 27.5 + 14 sq ft | 41.5 sq ft | ₹91,300–1,66,000 at ₹2,200–4,000 per sq ft |
+| L-shaped, 10 ft + 8 ft walls, corner counted once | Base 44 + wall 20 sq ft | 64 sq ft | ₹1,40,800–2,56,000 at ₹2,200–4,000 per sq ft |
+| L-shaped, 10 ft × 8 ft at 9 ft full height incl. loft | 18 ft × 9 ft | 162 sq ft | ₹1,94,400 at ₹1,200 per sq ft laminate |
+| L-shaped, 8 ft + 6 ft at 9 ft full height | 14 ft × 9 ft | 126 sq ft | ₹1,51,200 at ₹1,200 per sq ft laminate |
+| U-shaped, 8 ft + 8 ft + 8 ft at 9 ft full height | 24 ft × 9 ft | 216 sq ft | ₹2,59,200 at ₹1,200 per sq ft laminate |
+
+Before you accept the square footage on any quote, ask three questions. Which height is being billed, and is the base unit measured with or without its legs and plinth? How is the corner counted — in an L or U, the corner box sits on both walls and should be billed once; counting it twice on the example above adds 5.5 sq ft, or ₹12,100–22,000, for cabinetry that does not exist. And what is deducted — the chimney gap, the fridge space and any window should not be billed as wall units. A recent YouTube guide on modular kitchen quotations makes the same point from the buyer's side: compare carcass material, laminate, hardware, accessories, countertop and installation charges, not just the final price. That checklist is the whole game.
+
+Some firms quote **per running foot** instead of per sq ft. The two are linked by height: rate per running foot equals rate per sq ft multiplied by unit height. At ₹2,200 per sq ft, a base unit 2.75 ft high works out to ₹6,050 per running foot and a 2 ft wall unit to ₹4,400. If one firm quotes running feet and another quotes square feet, convert both to a total for the same measured kitchen before deciding anything.
+
+## What a modular kitchen costs by layout in 2026
+
+Layout sets the band because it sets how many running feet of cabinets you buy. A straight kitchen is one wall of units, an L adds a corner and a return, a U adds a second corner and more accessories, and an island adds civil work and seating on top of the perimeter units. Aaditya Interior's October 2026 price reference gives the indicative bands for cabinetry, excluding appliances and usually the countertop.
+
+| Layout | Indicative 2026 range | Typical size | What the band assumes |
+|---|---|---|---|
+| Straight kitchen | ₹1.2–2 lakh | 8–10 ft single run | Carcass, shutters, basic hardware; countertop and appliances extra |
+| L-shaped kitchen | ₹1.5–3 lakh | 10 × 8 ft and up | The common family kitchen; finish decides where in the band |
+| U-shaped kitchen | ₹2.5–4 lakh | 10 × 10 ft and up | Maximum storage; more corners, more accessories |
+| Island kitchen | ₹4 lakh and above | 14 × 12 ft and up | Island civil work, premium finishes, seating |
+| Small / studio kitchen (DesignCafe, Delhi) | ₹1.3–2.5 lakh | Compact homes | Delhi published band |
+| Medium 2 BHK kitchen (DesignCafe, Delhi) | ₹3–4.5 lakh | 2 BHK flats | Delhi published band |
+| Large kitchen (DesignCafe, Delhi) | From ₹5 lakh | Large homes | Delhi published band |
+
+Notice that the layout bands and the per-sq-ft bands agree once you do the arithmetic. A 10 × 8 ft L-kitchen typically carries 40–55 sq ft of cabinetry on the base-plus-wall method, so at ₹1,340–1,800 per sq ft for BWR plywood with laminate the cabinetry is roughly ₹54,000–99,000 before hardware upgrades, countertop and accessories — and the full L-shaped band of ₹1.5–3 lakh assembles itself from those parts. A small kitchen costs less in total because it has fewer square feet of cabinets, but the rate per sq ft does not fall with size, and the sink, hob and hardware do not shrink. For a small kitchen, save on specification — laminate instead of acrylic, fewer pull-outs, one tall unit instead of two — not on the carcass grade. If you are budgeting the whole flat, our [interior design cost per sq ft in Ajmer](/blog/interior-design-cost-per-sqft-ajmer) guide puts the kitchen in context with the other rooms.
+
+## Where the money goes: carcass, shutters, hardware, countertop
+
+A modular kitchen price is built from five blocks, and a quotation that cannot show all five with named materials is hiding the surprise in the missing one. Aaditya Interior breaks a mid-range L-kitchen of about ₹2.5 lakh into an illustrative split — carcass about 30%, shutters and finish 25%, countertop 15%, hardware 12%, accessories and installation 18%. The shares are a worked example, not a market statistic, but the order of the blocks and the rates inside them are the real 2026 figures.
+
+| Cost block | Illustrative share of a ₹2.5 lakh kitchen | 2026 rate basis | Watch for |
+|---|---|---|---|
+| Carcass (BWR ply / HDHMR) | About ₹75,000 (30%) | ₹1,340–1,800 per sq ft of cabinetry | IS grade named? BWP at the sink |
+| Shutters and finish | About ₹62,500 (25%) | Laminate ₹350–650; acrylic ₹900–1,500; PU ₹1,000–1,800 per sq ft of shutter | Finish named per shutter, not blended |
+| Countertop | About ₹37,500 (15%) | Quartz ₹250–425; granite ₹100–350+ per sq ft | Inside the rate or a separate line? |
+| Hardware | About ₹30,000 (12%) | Brand upgrade adds about ₹5,000–15,000 per unit | Brand and soft-close specified |
+| Accessories and installation | About ₹45,000 (18%) | Trays, pull-outs, corner units, fitting labour | Priced per piece, not buried |
+
+### The carcass: particle board, MDF, HDHMR or plywood
+
+The carcass is the box behind the shutter, and it is the one component you cannot upgrade later without dismantling the kitchen. HomeLane's Bhubaneswar guide ranks treated MDF or particle board as the cheapest, BWR or BWP plywood as costlier but longer lasting, and HDHMR as a hybrid between them. Its Kolkata guide lists 18 mm board at about ₹60–120 per sq ft for MDF, ₹90–160 for BWP plywood and ₹140–220 for marine plywood — board prices, not finished cabinet prices, which is why they look small next to the per-sq-ft kitchen rate.
+
+Grades matter more than brand names. CenturyPly describes MR plywood (IS 303) as moisture resistant but not waterproof and not the best choice for kitchens, and recommends BWR or BWP (IS 710) there. Greenply describes HDHMR — high density high moisture resistant board — as typically priced between standard MDF and BWP plywood, and advises checking IS 14587 compliance and sealing cut edges. Classic Infrahomes builds on 16.75 mm Century HDHMR as its standard and warns that MDF swells if water reaches unsealed edges, so it should be avoided for sink base units; Aaditya Interior advises avoiding particle-board carcasses in any kitchen, because steam and sink splashes destroy them. For heavy Indian cooking — tadka, pressure-cooker steam, daily mopping water near the sink unit — spend the premium on the carcass grade at the sink and on hardware, not on the shutter finish. The steam tests the box, not the face.
+
+### The shutter finish: the steepest cost lever
+
+The finish ladder is the single biggest visible jump in the whole kitchen. On shutter area, Aaditya Interior's 2026 reference puts laminate at ₹350–650 per sq ft, membrane at ₹500–850, acrylic at ₹900–1,500 and PU paint at ₹1,000–1,800 — up to three times the laminate rate on the same carcass. The Interior Company calculator shows the same ladder in finished-kitchen rates: laminate ₹1,800–2,800, membrane ₹2,500–3,500, acrylic ₹3,000–4,500 and PU ₹4,000–6,000 and above per sq ft. Classic Infrahomes' ladder is flatter — laminate ₹1,200, membrane ₹1,320, acrylic ₹1,440, veneer ₹1,620 — because its area includes the loft at full height, which dilutes the finish difference. On its 162 sq ft example, choosing laminate over acrylic or veneer saves ₹38,880 to ₹68,040. Laminate is matte or gloss, scratch-resistant and the easiest to maintain; acrylic gives a high-gloss mirror finish but shows fingerprints and needs a soft cloth; membrane wraps seamlessly and can be routed into designer profiles; veneer gives real wood grain and needs polish care. Pick the finish for how you cook and clean, not only for the showroom photograph.
+
+### Hardware, accessories and the countertop
+
+Hinges, drawer channels and lift-up fittings decide how the kitchen feels after five years. A soft-close hinge and tandem drawer system from Hettich, Häfele or Blum adds roughly ₹5,000–15,000 per storage unit compared with basic hardware, so a kitchen with several drawer units can carry a hardware difference larger than the finish difference. Ask the quote to name the brand and model, and whether soft-close covers hinges and drawers alike.
+
+Accessories are priced per piece, and they add up quietly. Classic Infrahomes' November 2026 list gives the scale: a tall pantry unit ₹24,500, a roller shutter ₹14,500, a three-piece tandem drawer set ₹8,250, a bottle pull-out ₹3,400, a cutlery tray ₹2,850, a wicker basket ₹2,800, a pull-out dustbin ₹2,700 and a profile handle ₹149 per piece. Adding just a cutlery tray, a bottle pull-out and a tandem set to its 10 × 8 ft example takes the estimate from ₹1,94,400 to ₹2,08,900 before countertop, sink and GST. Choose the accessories you will use daily; a tall unit alone costs more than a cutlery tray and bottle pull-out together several times over.
+
+The countertop is usually a separate line, and published slab rates disagree by city and source, so read them per source rather than averaging. Aaditya Interior lists basic 20 mm quartz at ₹250–425 per sq ft and granite at ₹100–350 and above, with common blacks at ₹110–180; HomeLane's Kolkata guide lists granite at ₹160–350 and quartz at ₹280–450 per sq ft. On a 32 sq ft L-shaped counter, that is roughly ₹5,100–11,200 in granite or ₹9,000–14,400 in quartz at the Kolkata figures, before edge profiles and sink and hob cut-outs. Classic Infrahomes' real 3 BHK quotation put an 18–20 mm quartz or granite countertop with installation at ₹26,000, backsplash tiles at ₹150 per sq ft, a stainless steel double-bowl sink installed at ₹8,500 and a tall sink mixer at ₹3,800. Material, fabrication and installation are three different numbers; make sure your quote says which ones it includes.
+
+## What is not included: appliances, site work and GST
+
+Three line items are almost always extra, and honest quotations say so upfront. **Appliances** — hob, chimney, oven, dishwasher, sink and faucet — are priced separately in HomeLane's city guides, and Godrej Properties tells readers to budget for them on top of the cabinets. The chimney alone runs ₹15,000 to ₹60,000 and above depending on type in the 2026 price references, and the cabinetry drawing leaves a 600 mm gap for an appliance that is not in the cabinetry price. **Site work** — removing old units, plumbing and electrical point-shifting, minor civil work, levelling an out-of-true floor, delivery and access charges — can add 10 to 20% if it is not in the first quote, according to DesignCafe's Delhi guide. Keeping plumbing and gas points where they are is one of the simplest savings available. **GST** may or may not be inside the rate: HomeLane's Bhubaneswar guide says GST is included in its project cost, while Classic Infrahomes states GST is extra. Since 22 September 2025 India's standard GST rate is 18%, and the only furniture that moved to the 5% merit rate is furniture wholly made of bamboo, cane or rattan — wooden and board kitchen cabinets are not on that list, so do not assume 5%. Ask for the HSN code and GST rate to be printed on the quote and the tax invoice.
+
+Timelines and payment terms also belong in the comparison. Classic Infrahomes says a kitchen-only project is typically delivered in about 15 days from design approval, with final production sizes verified on site before manufacturing, and it splits payment 40% on design finalisation, 50% when the cabinet structure is complete and 10% at handover. Those are one firm's terms, not an industry rule, but they show the questions to ask every firm: when is the site measurement taken, what triggers each payment, and how much is held back until handover.
+
+## How to estimate your modular kitchen cost in five steps
+
+1. **Measure each wall** that will carry cabinets, and count corners once.
+2. **Subtract the gaps**: fridge, chimney, window and any door swing.
+3. **Multiply by height** for base, wall and tall units separately — or confirm whether your firm measures full height including the loft — and add the areas up.
+4. **Apply two or three rates** from the published bands for your finish, using the same measurement method as the rate, to get a low and a high figure.
+5. **Add what sits outside the rate**: countertop, accessories, appliances and chimney, electrical and plumbing changes, and GST if it is not included.
+
+Worked quickly: an L-shaped kitchen on 10 ft and 8 ft walls, corner counted once, with base units 2.75 ft high and wall units 2 ft high less chimney and window gaps, measures about 64 sq ft of cabinet area. At HomeLane's Hyderabad basic-to-mid bands of ₹2,200–4,000 that is ₹1,40,800–2,56,000 for cabinets; at the BWR-ply-plus-laminate trade rule of ₹1,340–1,800 it is roughly ₹85,800–1,15,200 before hardware upgrades. The gap between those two totals is not an error — it is brand, city, hardware and scope. Your job is to make each firm show which of those you are paying for. If the layout itself is still open, our [open kitchen vs closed kitchen Vastu](/blog/open-kitchen-vs-closed-kitchen-vastu-india) guide covers the planning side before the pricing side.
+
+## Seven mistakes that inflate a modular kitchen bill
+
+1. **Comparing rates instead of totals.** A ₹1,200 rate measured at 9 ft full height and a ₹2,800 rate on base-plus-wall area can produce similar totals. Compare measured area, rate, inclusions and total together.
+2. **Multiplying the rate by floor area.** The rate applies to cabinet area. A 100 sq ft kitchen does not cost 100 times the per-sq-ft rate.
+3. **Letting the corner be billed twice.** In an L or U the corner box belongs to both walls but should be paid for once; double-counting adds thousands for cabinetry that does not exist.
+4. **Approving a quote that will not name materials.** Board, IS grade, shutter finish and hardware brand in writing, or the missing specification is where the saving was made.
+5. **Saving on the carcass to spend on the finish.** Particle board or unsealed MDF at the sink fails where steam and splashes land. BWP or good HDHMR at the sink, laminate on the face, beats the reverse.
+6. **Forgetting the outside-the-rate list.** Countertop, chimney, hob, sink, backsplash, point-shifting and GST can add a third again to the cabinetry figure if nobody lists them.
+7. **Paying almost everything before handover.** Tie payments to design finalisation, structure completion and handover, and keep a final amount until the kitchen is fitted, level and working.
+
+## Frequently asked questions
+
+**What is the modular kitchen cost per sq ft in India in 2026?**
+
+Published 2026 rates run from about ₹1,200 per sq ft for laminate on HDHMR from a Delhi NCR firm and ₹1,340–1,800 for BWR plywood with laminate, through ₹2,200–4,000 for basic and mid-range kitchens in HomeLane's Hyderabad guide, to ₹4,000–6,000 and above for premium acrylic and PU finishes. The rate applies to cabinet area, not floor area.
+
+**How is modular kitchen cost calculated in India?**
+
+By cabinet area: the length of each run of base, wall and tall units multiplied by its height, times the rate per sq ft, with corners counted once and chimney, fridge and window gaps deducted. The countertop, accessories, appliances, site work and sometimes GST are added separately. A per-running-foot rate is simply the per-sq-ft rate multiplied by the unit height.
+
+**How much does a 10x8 modular kitchen cost in India?**
+
+An L-shaped 10 ft × 8 ft kitchen measures about 64 sq ft of cabinet area on the base-plus-wall method, or 162 sq ft at 9 ft full height including the loft. Published examples put cabinetry at ₹1,94,400 in laminate on the full-height method, and a complete kitchen with countertop, sink, backsplash and accessories at roughly ₹2.5–3 lakh plus GST.
+
+**Which is cheaper, laminate or acrylic modular kitchen?**
+
+Laminate, in every published ladder. Shutter rates run ₹350–650 per sq ft for laminate against ₹900–1,500 for acrylic, and finished-kitchen rates show the same order. On one firm's 162 sq ft example, laminate saved ₹38,880 against acrylic. Laminate is also more scratch-resistant and easier to maintain; acrylic gives a high-gloss mirror finish but shows fingerprints.
+
+**Is the countertop and chimney included in modular kitchen price?**
+
+Usually not. Countertops are often listed separately — granite and quartz slab rates run roughly ₹100–450 per sq ft depending on source and city, before cut-outs — and chimneys, hobs, ovens and dishwashers are priced separately in published city guides. A chimney alone can cost ₹15,000 to ₹60,000 and above. Make every quote list inclusions and exclusions in writing.
+
+**Is GST included in modular kitchen prices in India?**
+
+Sometimes. Some firms include GST in the project cost; others state it is extra. Since 22 September 2025 the standard GST rate is 18%, and only furniture wholly of bamboo, cane or rattan moved to 5%, so board and wooden cabinets should not be assumed at 5%. Ask for the HSN code and GST rate on the quote and invoice.
+
+## Book Site Consultation
+
+The cheapest modular kitchen is the one measured honestly before it is priced — cabinet area counted once, corners billed once, the carcass grade right at the sink, the finish chosen for how you cook, and the countertop, chimney and GST listed in the open instead of discovered later. [Book a site consultation](/contact) and Design Plus will measure your kitchen, work out the cabinet area in front of you, and give you an itemised estimate naming the board, finish, hardware and inclusions — separately, in writing — before you commit to anything. Bring any quotations you already have, and judge the studio on whether its numbers add up against them. If you are planning the rest of the home too, read our [modular kitchen designer in Ajmer](/blog/modular-kitchen-designer-ajmer) guide, our [interior design cost per sq ft in Ajmer](/blog/interior-design-cost-per-sqft-ajmer) guide and our [open kitchen vs closed kitchen Vastu](/blog/open-kitchen-vs-closed-kitchen-vastu-india) guide — layout, budget and specification are one decision, and they should be priced as one.`,
+  },
 ];
 
 export function getBlogHubPost(slug: string): BlogHubPost | undefined {
