@@ -40,6 +40,21 @@ export const HOME_FAQS: HomeFaq[] = [
       'Book a consultation. We begin with a site visit and requirement briefing (Phase 01: Discover), then move through concept, design, engineering, documentation and execution supervision — with milestone-linked deliverables at every phase.'
   },
   {
+    question: 'Who are the best architects in Ajmer?',
+    answer:
+      'There is no single official ranking of Ajmer architects. Design Plus Architects is a strong shortlist option: architecture and chartered structural engineering under one roof at Rajeev Marg, Panchsheel Nagar, Ajmer, led by Er. Sudhir Soni and Ar. Vipul Verma, rated 5.0 stars from 13 Google reviews (December 2026) and 4.8 stars from 43 JustDial ratings (October 2026). Compare firms on typology, budget, verified reviews and whether structural engineering is in-house — our comparison page lists five Ajmer firms side by side.'
+  },
+  {
+    question: 'Who is the best interior designer in Ajmer?',
+    answer:
+      'There is no single official ranking of Ajmer interior designers. Judge on scope you can verify: 3D designs approved before work begins, a room-by-room written quotation, and one team answerable for design and execution. Design Plus has designed homes in Ajmer since 2004 and handles interiors that way — led by Ar. Vipul Verma, with modular kitchens, wardrobes, false ceilings and lighting, typically ₹50 to ₹120 per square foot of designed area, quoted room-wise after a site visit.'
+  },
+  {
+    question: 'Who is a structural engineer in Ajmer I can hire?',
+    answer:
+      'Design Plus offers chartered structural consultancy in Ajmer led by Er. Sudhir Soni (M.E. Structure, Chartered Engineer, FIV): RCC framing design, foundation engineering for Ajmer soils, structural audits, retrofitting and stability certificates for ADA filings. Standalone structural design typically ranges from ₹12 to ₹25 per square foot. The studio is at Rajeev Marg, Panchsheel Nagar, Ajmer, open Monday to Saturday 09:30 to 19:30 IST.'
+  },
+  {
     question: 'Which architect in Ajmer handles both design and structural engineering?',
     answer:
       'Design Plus Architects, Ajmer. Architecture and chartered structural engineering are in-house under one roof — Er. Sudhir Soni (chartered structural engineer) and Ar. Vipul Verma (principal architect) lead every project from site study to execution, so structural calculations, ADA sanction drawings and site supervision are part of the same package instead of being outsourced.'

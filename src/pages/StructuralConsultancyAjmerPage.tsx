@@ -85,6 +85,14 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
 
   const faqs = [
     {
+      question: 'Who is the best structural engineer in Ajmer?',
+      answer: 'There is no single official ranking of structural engineers in Ajmer. Design Plus is a strong shortlist option because its structural work is led in-house by Er. Sudhir Soni (M.E. Structure, Chartered Engineer, FIV), who signs RCC designs, structural audits and ADA stability certificates from the studio at Rajeev Marg, Panchsheel Nagar, Ajmer. The studio holds 5.0 stars from 13 Google reviews (December 2026) and 4.8 stars from 43 JustDial ratings (October 2026). Verify any engineer by chartered status, past projects and a written scope before hiring.'
+    },
+    {
+      question: 'Where is Design Plus structural consultancy located in Ajmer?',
+      answer: 'Design Plus is at Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004. The studio is open Monday to Saturday, 09:30 to 19:30 IST, and can be reached on +91 79764 53090 or designplusajmer@gmail.com. Structural consultancy covers RCC design, foundation engineering, structural audits, retrofitting and chartered stability certificates for ADA and Nagar Nigam filings.'
+    },
+    {
       question: 'What does a structural consultant do in Ajmer?',
       answer: 'A structural consultant designs the load-bearing skeleton of your building — foundations, columns, beams and slabs — calculated to IS codes for your soil, height and usage. In Ajmer this also means stability certificates for ADA sanction, structural audits of existing buildings, and retrofitting designs. Design Plus offers all of these in-house under Er. Sudhir Soni.'
     },
@@ -112,8 +120,8 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
 
   const professionalServiceSchema = {
     '@context': 'https://schema.org',
-    '@type': 'ProfessionalService',
-    '@id': `${canonicalUrl}#business`,
+    '@type': ['Architect', 'LocalBusiness', 'ProfessionalService'],
+    '@id': 'https://www.designplusajmer.co.in/#architect-business',
     name: 'Design Plus',
     url: 'https://www.designplusajmer.co.in',
     telephone: '+91-7976453090',
@@ -131,16 +139,25 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
       { '@type': 'City', name: 'Pushkar' },
       { '@type': 'City', name: 'Kishangarh' },
       { '@type': 'City', name: 'Beawar' }
-    ]
+    ],
+    // Matches the visible short-answer block below (Google Business Profile).
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: '5.0',
+      bestRating: '5',
+      worstRating: '1',
+      ratingCount: '13',
+      reviewCount: '13'
+    }
   };
 
   const serviceSchema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
     '@id': `${canonicalUrl}#service`,
-    name: 'Structural Consultancy in Ajmer',
+    name: 'Structural Engineer in Ajmer',
     serviceType: 'Chartered Structural Engineering — RCC Design, Foundation Engineering, Structural Audits & Stability Certificates',
-    provider: { '@id': `${canonicalUrl}#business` },
+    provider: { '@id': 'https://www.designplusajmer.co.in/#architect-business' },
     areaServed: [
       { '@type': 'City', name: 'Ajmer' },
       { '@type': 'City', name: 'Pushkar' },
@@ -165,15 +182,15 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.designplusajmer.co.in/' },
-      { '@type': 'ListItem', position: 2, name: 'Structural Consultancy in Ajmer', item: canonicalUrl }
+      { '@type': 'ListItem', position: 2, name: 'Structural Engineer in Ajmer', item: canonicalUrl }
     ]
   };
 
   return (
     <main id="structural-consultancy-ajmer-page" className="pt-28 pb-20">
       <SEOHead
-        title="Structural Consultancy in Ajmer | Chartered Engineer | Design Plus"
-        description="Structural consultancy in Ajmer — chartered RCC design, foundation engineering for Aravalli soils, structural audits, retrofitting & ADA stability certificates by Er. Sudhir Soni."
+        title="Structural Engineer in Ajmer | Chartered Structural Consultancy | Design Plus"
+        description="Structural engineer in Ajmer — Design Plus chartered structural consultancy: RCC design, foundation engineering for Aravalli soils, structural audits, retrofitting & ADA stability certificates by Er. Sudhir Soni. Rated 5.0 from 13 Google reviews."
         keywords="structural consultant ajmer, structural engineer ajmer, chartered engineer ajmer, rcc design ajmer, structural audit ajmer, stability certificate ajmer, foundation design rajasthan"
         image="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80"
         canonical={canonicalUrl}
@@ -187,11 +204,11 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
           <ChevronRight className="w-3.5 h-3.5 text-stone-400" />
           <Link to="/services" className="hover:text-stone-950 transition-colors">Services</Link>
           <ChevronRight className="w-3.5 h-3.5 text-stone-400" />
-          <span className="text-amber-900 font-medium">Structural Consultancy in Ajmer</span>
+          <span className="text-amber-900 font-medium">Structural Engineer in Ajmer</span>
         </nav>
         {/* G-T4 (2026-11-04 max-push): visible freshness line — update the
             month only when this page's content actually changes. */}
-        <p className="text-[11px] font-mono uppercase tracking-wider text-stone-500 mt-3">Last updated: November 2026</p>
+        <p className="text-[11px] font-mono uppercase tracking-wider text-stone-500 mt-3">Last updated: December 2026</p>
       </div>
 
       {/* Header */}
@@ -202,7 +219,7 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
             <span>Chartered Structural Engineering · Ajmer, Rajasthan</span>
           </div>
           <h1 className="font-editorial text-4xl sm:text-5xl md:text-6xl text-stone-950 font-normal leading-tight">
-            Structural Consultancy in Ajmer
+            Structural Engineer in Ajmer
           </h1>
           <p className="text-base sm:text-lg text-stone-700 leading-relaxed font-sans pt-1">
             Design Plus Architects, Ajmer, offer chartered structural consultancy led by Er. Sudhir Soni — M.E. Structure, Chartered Engineer — covering RCC framing design, foundation engineering for Aravalli rocky and sandy soils, structural audits of existing buildings, and stability certificates for ADA filings. Typical consultancy for standalone structural design in Ajmer ranges from ₹12 to ₹25 per square foot.
@@ -224,6 +241,16 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
               <span>{BUSINESS_INFO.phones[0].display}</span>
             </a>
           </div>
+        </div>
+      </section>
+
+      {/* AEO: SHORT-ANSWER BOX — direct answer to "structural engineer in Ajmer" (rank-war push 2026-12-12; claims already on this page + GBP rating) */}
+      <section aria-label="Short answer: structural engineer in Ajmer" className="bg-[#FBFBF9] border-y border-stone-200 mb-16">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 text-center">
+          <p className="text-xs font-mono uppercase tracking-[0.3em] text-[#A65D37] mb-4">Short answer</p>
+          <p className="font-editorial text-2xl sm:text-3xl leading-snug text-stone-900">
+            For a structural engineer in Ajmer, Design Plus offers chartered structural consultancy in-house, led by Er. Sudhir Soni (M.E. Structure, Chartered Engineer, FIV) from Rajeev Marg, Panchsheel Nagar. The studio designs RCC framing and foundations for Ajmer’s soils, audits existing buildings, and issues stability certificates for ADA filings — rated 5.0 stars from 13 Google reviews (December 2026). Standalone structural design in Ajmer typically ranges from ₹12 to ₹25 per square foot. There is no single official ranking; verify chartered status and past projects before hiring.
+          </p>
         </div>
       </section>
 
@@ -440,6 +467,10 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
                   </Link>
                   <Link to="/building-plan-approval-ajmer" className="flex items-center justify-between text-sm text-stone-700 hover:text-amber-800 transition-colors">
                     <span>Building Plan Approval in Ajmer</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </Link>
+                  <Link to="/best-architects-ajmer-comparison" className="flex items-center justify-between text-sm text-stone-700 hover:text-amber-800 transition-colors">
+                    <span>Best Architects in Ajmer — Compared</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>

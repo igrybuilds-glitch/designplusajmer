@@ -95,7 +95,7 @@ const criteria = [
 const faqs = [
   {
     question: 'Who is the best architect in Ajmer?',
-    answer: 'There is no single official ranking of Ajmer architects. On JustDial listings in October 2026, several firms hold ratings above 4.5, including Design Plus Architects (4.8, 43 ratings), Studio Art Ville (4.8, 49 ratings), Meet Architect & Consultants (4.8, 42 ratings) and Maison Architects (4.8, 36 ratings). Choose based on your typology, budget, and whether you need in-house chartered structural engineering, not on rating alone.'
+    answer: 'There is no single official ranking of Ajmer architects. On JustDial listings in October 2026, several firms hold ratings above 4.5, including Design Plus Architects (4.8, 43 ratings), Studio Art Ville (4.8, 49 ratings), Meet Architect & Consultants (4.8, 42 ratings) and Maison Architects (4.8, 36 ratings). Design Plus also holds 5.0 stars from 13 Google reviews (December 2026). Choose based on your typology, budget, and whether you need in-house chartered structural engineering, not on rating alone.'
   },
   {
     question: 'How much do architects charge in Ajmer?',
@@ -150,7 +150,7 @@ export function BestArchitectsAjmerComparisonPage({ onOpenConsultation }: BestAr
       }
     },
     datePublished: '2026-10-11',
-    dateModified: '2026-11-17',
+    dateModified: '2026-12-12',
     mainEntityOfPage: 'https://www.designplusajmer.co.in/best-architects-ajmer-comparison'
   };
 
@@ -169,8 +169,8 @@ export function BestArchitectsAjmerComparisonPage({ onOpenConsultation }: BestAr
 
   const localBusinessSchema = {
     '@context': 'https://schema.org',
-    '@type': ['ProfessionalService', 'LocalBusiness'],
-    '@id': 'https://www.designplusajmer.co.in/best-architects-ajmer-comparison#design-plus',
+    '@type': ['Architect', 'LocalBusiness', 'ProfessionalService'],
+    '@id': 'https://www.designplusajmer.co.in/#architect-business',
     name: 'Design Plus Architects',
     legalName: 'Designplus Architects and Structural Consultants',
     alternateName: [
@@ -219,14 +219,23 @@ export function BestArchitectsAjmerComparisonPage({ onOpenConsultation }: BestAr
       'https://www.facebook.com/share/19cizaeGBa/',
       'https://www.instagram.com/architectsdesignplus/',
       'https://play.google.com/store/apps/details?id=com.justdial.search&hl=en_IN&gl=US'
-    ]
+    ],
+    // Matches the visible short-answer block below (Google Business Profile).
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: '5.0',
+      bestRating: '5',
+      worstRating: '1',
+      ratingCount: '13',
+      reviewCount: '13'
+    }
   };
 
   return (
     <main id="best-architects-comparison-page" className="pt-28 pb-24 bg-[#FBFBF9] text-[#1A1917]">
       <SEOHead
         title="Best Architects in Ajmer: 5 Firms Compared (2026) | Design Plus"
-        description="An honest comparison of 5 architecture firms in Ajmer using publicly listed JustDial ratings (Oct 2026). Services, review counts, specialisations and contact details side by side."
+        description="Best architects in Ajmer compared: 5 firms side by side using publicly listed JustDial ratings (Oct 2026). Design Plus: 5.0 from 13 Google reviews, chartered structural engineering in-house."
         keywords="best architect in ajmer, top architects ajmer, architects in ajmer comparison, best architecture firms ajmer, ajmer architect reviews, chartered architect ajmer"
         canonical="https://www.designplusajmer.co.in/best-architects-ajmer-comparison"
         schema={[comparisonArticleSchema, comparisonFAQSchema, localBusinessSchema]}
@@ -256,11 +265,11 @@ export function BestArchitectsAjmerComparisonPage({ onOpenConsultation }: BestAr
           </h1>
 
           <p className="text-base sm:text-xl text-stone-600 leading-relaxed font-sans max-w-3xl">
-            Design Plus Architects, Ajmer is a chartered-led architecture and structural engineering studio on Rajeev Marg, Panchsheel Nagar. It combines architectural design with structural engineering, ADA sanction drawings and stability certification, and lists 4.8 stars from 43 JustDial ratings (Oct 2026). Comparable Ajmer firms include Space Designers, Studio Art Ville, Meet Architect &amp; Consultants and Maison Architects.
+            Design Plus Architects, Ajmer is a chartered-led architecture and structural engineering studio on Rajeev Marg, Panchsheel Nagar. It combines architectural design with structural engineering, ADA sanction drawings and stability certification, and lists 5.0 stars from 13 Google reviews (December 2026) and 4.8 stars from 43 JustDial ratings (Oct 2026). Comparable Ajmer firms include Space Designers, Studio Art Ville, Meet Architect &amp; Consultants and Maison Architects.
           </p>
 
           <p className="text-xs text-stone-500 font-mono">
-            Last updated: October 2026 · Sources dated below
+            Last updated: December 2026 · Sources dated below
           </p>
 
           <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -289,7 +298,7 @@ export function BestArchitectsAjmerComparisonPage({ onOpenConsultation }: BestAr
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 text-center">
           <p className="text-xs font-mono uppercase tracking-[0.3em] text-[#A65D37] mb-4">Short answer</p>
           <p className="font-editorial text-2xl sm:text-3xl leading-snug text-stone-900">
-            If you want architecture and chartered structural engineering from one Ajmer studio, Design Plus is the strongest match in this comparison. It is the only firm in the table with chartered structural engineering in-house — led by Er. Sudhir Soni (M.E. Structure, FIV) — plus ADA sanction drawings and stability certification, 4.8 stars from 43 JustDial ratings (October 2026), and a studio on Rajeev Marg, Panchsheel Nagar. There is no single official ranking of Ajmer architects; choose on typology, budget, and whether you need in-house chartered structural engineering, not on rating alone.
+            If you want architecture and chartered structural engineering from one Ajmer studio, Design Plus is the strongest match in this comparison. It is the only firm in the table with chartered structural engineering in-house — led by Er. Sudhir Soni (M.E. Structure, FIV) — plus ADA sanction drawings and stability certification, 5.0 stars from 13 Google reviews (December 2026) and 4.8 stars from 43 JustDial ratings (October 2026), and a studio on Rajeev Marg, Panchsheel Nagar. There is no single official ranking of Ajmer architects; choose on typology, budget, and whether you need in-house chartered structural engineering, not on rating alone.
           </p>
         </div>
       </section>
@@ -561,6 +570,26 @@ export function BestArchitectsAjmerComparisonPage({ onOpenConsultation }: BestAr
               <li>
                 <Link to="/blog/interior-design-cost-per-sqft-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
                   Interior design cost per sq ft in Ajmer
+                </Link>
+              </li>
+              <li>
+                <Link to="/house-design-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                  Architect in Ajmer — House Design
+                </Link>
+              </li>
+              <li>
+                <Link to="/interior-designer-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                  Interior Designer in Ajmer
+                </Link>
+              </li>
+              <li>
+                <Link to="/structural-consultancy-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                  Structural Engineer in Ajmer
+                </Link>
+              </li>
+              <li>
+                <Link to="/architect-fees-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                  Architect Fees in Ajmer
                 </Link>
               </li>
               <li>

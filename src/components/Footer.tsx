@@ -202,6 +202,18 @@ export function Footer() {
             <Link to="/structural-drawing-ajmer" className="hover:text-[#B86B38] py-1 -my-1 underline decoration-white/30 underline-offset-4 transition-colors font-semibold">
               Structural Drawings
             </Link>
+            <Link to="/best-architects-ajmer-comparison" className="hover:text-[#B86B38] py-1 -my-1 underline decoration-white/30 underline-offset-4 transition-colors">
+              Best Architects in Ajmer
+            </Link>
+            <Link to="/house-design-ajmer" className="hover:text-[#B86B38] py-1 -my-1 underline decoration-white/30 underline-offset-4 transition-colors">
+              Architect in Ajmer
+            </Link>
+            <Link to="/interior-designer-ajmer" className="hover:text-[#B86B38] py-1 -my-1 underline decoration-white/30 underline-offset-4 transition-colors">
+              Interior Designer in Ajmer
+            </Link>
+            <Link to="/structural-consultancy-ajmer" className="hover:text-[#B86B38] py-1 -my-1 underline decoration-white/30 underline-offset-4 transition-colors">
+              Structural Engineer in Ajmer
+            </Link>
             <Link to="/admin" className="inline-flex items-center gap-1.5 hover:text-[#B86B38] py-1 -my-1 underline decoration-white/30 underline-offset-4 transition-colors">
               Studio Portal
             </Link>
