@@ -155,7 +155,7 @@ export function ModularKitchenAjmerPage({ onOpenConsultation }: ModularKitchenAj
         <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-stone-500 font-sans">
           <Link to="/" className="hover:text-stone-950 transition-colors">Home</Link>
           <ChevronRight className="w-3.5 h-3.5 text-stone-400" />
-          <Link to="/services/interior-design" className="hover:text-stone-950 transition-colors">Interior Design</Link>
+          <Link to="/interior-designer-ajmer" className="hover:text-stone-950 transition-colors">Interior Design</Link>
           <ChevronRight className="w-3.5 h-3.5 text-stone-400" />
           <span className="text-amber-900 font-medium">Modular Kitchen in Ajmer</span>
         </nav>
@@ -186,7 +186,7 @@ export function ModularKitchenAjmerPage({ onOpenConsultation }: ModularKitchenAj
               <ArrowRight className="w-4 h-4" />
             </button>
             <Link
-              to="/services/interior-design"
+              to="/interior-designer-ajmer"
               className="inline-flex items-center gap-2 border border-stone-300 hover:border-stone-500 text-stone-800 px-6 py-3 text-xs font-semibold uppercase tracking-wider transition-colors min-h-[44px]"
             >
               <span>Full Interior Services</span>
@@ -373,7 +373,7 @@ export function ModularKitchenAjmerPage({ onOpenConsultation }: ModularKitchenAj
                   Related Services
                 </div>
                 <div className="space-y-2">
-                  <Link to="/services/interior-design" className="flex items-center justify-between text-sm text-stone-700 hover:text-amber-800 transition-colors">
+                  <Link to="/interior-designer-ajmer" className="flex items-center justify-between text-sm text-stone-700 hover:text-amber-800 transition-colors">
                     <span>Full Home Interiors</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </Link>

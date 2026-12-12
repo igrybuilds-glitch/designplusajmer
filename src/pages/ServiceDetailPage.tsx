@@ -61,7 +61,14 @@ export function ServiceDetailPage({ onOpenConsultation }: ServiceDetailPageProps
       ? rawDescription
       : `${rawDescription.slice(0, 152).slice(0, rawDescription.slice(0, 152).lastIndexOf(' '))}...`;
 
-  const canonicalUrl = `https://www.designplusajmer.co.in/services/${service.slug}`;
+  // One keyword = one canonical page (2026-12-12 changeset): the interior
+  // service page stays reachable from the services index, but canonicalises
+  // to the dedicated /interior-designer-ajmer/ landing page so both URLs do
+  // not compete for "interior designer in ajmer".
+  const canonicalUrl =
+    service.slug === 'interior-design'
+      ? 'https://www.designplusajmer.co.in/interior-designer-ajmer'
+      : `https://www.designplusajmer.co.in/services/${service.slug}`;
 
   const serviceSchema = {
     '@context': 'https://schema.org',

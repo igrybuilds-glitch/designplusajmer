@@ -368,7 +368,7 @@ export function RenovationAjmerPage({ onOpenConsultation }: RenovationAjmerPageP
                     <span>Structural Engineering</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </Link>
-                  <Link to="/services/interior-design" className="flex items-center justify-between text-sm text-stone-700 hover:text-amber-800 transition-colors">
+                  <Link to="/interior-designer-ajmer" className="flex items-center justify-between text-sm text-stone-700 hover:text-amber-800 transition-colors">
                     <span>Interior Design</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </Link>

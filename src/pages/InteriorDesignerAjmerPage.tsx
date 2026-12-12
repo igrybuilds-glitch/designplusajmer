@@ -460,6 +460,10 @@ export function InteriorDesignerAjmerPage({ onOpenConsultation }: InteriorDesign
                     <span>Structural Consultancy in Ajmer</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </Link>
+                  <Link to="/blog/wardrobe-design-bedroom-india-cost" className="flex items-center justify-between text-sm text-stone-700 hover:text-amber-800 transition-colors">
+                    <span>Wardrobe design cost in India</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </Link>
                 </div>
               </div>
             </div>

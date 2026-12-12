@@ -11045,6 +11045,151 @@ Sometimes. Some firms include GST in the project cost; others state it is extra.
 
 The cheapest modular kitchen is the one measured honestly before it is priced — cabinet area counted once, corners billed once, the carcass grade right at the sink, the finish chosen for how you cook, and the countertop, chimney and GST listed in the open instead of discovered later. [Book a site consultation](/contact) and Design Plus will measure your kitchen, work out the cabinet area in front of you, and give you an itemised estimate naming the board, finish, hardware and inclusions — separately, in writing — before you commit to anything. Bring any quotations you already have, and judge the studio on whether its numbers add up against them. If you are planning the rest of the home too, read our [modular kitchen designer in Ajmer](/blog/modular-kitchen-designer-ajmer) guide, our [interior design cost per sq ft in Ajmer](/blog/interior-design-cost-per-sqft-ajmer) guide and our [open kitchen vs closed kitchen Vastu](/blog/open-kitchen-vs-closed-kitchen-vastu-india) guide — layout, budget and specification are one decision, and they should be priced as one.`,
   },
+  {
+    slug: 'wardrobe-design-bedroom-india-cost',
+    seoTitle: 'Wardrobe Design for Bedroom in India: Cost (2026)',
+    title: 'Wardrobe Design for Bedroom in India: Cost, Sliding vs Hinged & Internal Layout (2026)',
+    description: 'Wardrobe design for bedroom in India costs ₹750–3,500 per sq ft of front in 2026. Hinged vs sliding, depth, internal layout, loft and GST explained.',
+    date: '2026-12-12',
+    category: 'Guides',
+    image: '/images/blog/interior-design-cost-per-sqft-ajmer.jpg',
+    faqs: [
+      { question: "How much does a bedroom wardrobe cost in India in 2026?", answer: "Published 2026 guides put fitted wardrobes at about ₹750–1,200 per sq ft of front for budget specification, ₹1,200–2,200 for mid-range and ₹2,200–3,500 for premium, before GST. A 6×7 ft hinged wardrobe in laminate therefore costs roughly ₹42,000–75,600 in a metro city, without a loft." },
+      { question: "What is the standard wardrobe depth for a bedroom in India?", answer: "About 600 mm internally for a hinged wardrobe, because a hanger is roughly 450 mm wide and must hang square without rubbing the shutter. Sliding wardrobes are built deeper, around 650–680 mm overall, because the track and overlapping shutters take 80–100 mm, leaving about 550–600 mm usable inside." },
+      { question: "Which is better for a bedroom, sliding or hinged wardrobe?", answer: "Hinged, where the room allows it: it costs less, opens fully, seals against dust and keeps the full depth. Sliding earns its premium only in narrow bedrooms, where it needs about 600–750 mm of clear floor instead of 900–1,000 mm, at the cost of opening only half to two-thirds at once." },
+      { question: "How much extra does a sliding wardrobe cost than a hinged one?", answer: "Sources measure it differently. One 2026 guide puts sliding about ₹600–1,200 per sq ft above hinged; another models about ₹200 per sq ft plus ₹1,000 per ft of width for a soft-close track, roughly ₹13,000–16,500 extra on a 6×7 ft wardrobe. Either way, sliding costs noticeably more." },
+      { question: "Is the loft included in wardrobe cost per sq ft?", answer: "Only if the quote says so. Most designers include the loft in the measured front and bill it at the same rate; others price it separately, at about ₹800 per sq ft in one worked example. An 1800 × 600 mm loft is about 12 sq ft, roughly ₹14,000–26,000 at mid-range rates." },
+      { question: "Which board is best for a wardrobe, plywood or HDHMR?", answer: "Both are sensible mid-range carcasses: 18 mm BWR plywood (IS 303) or HDHMR for ordinary bedroom walls, and BWP plywood (IS 710) where the wardrobe backs onto a bathroom or a damp external wall. Avoid plain particle board or MDF carcasses in damp locations, whatever the saving." }
+    ],
+    content: `A wardrobe design for bedroom in India fails in two opposite ways. In one home it is a handsome wall of shutters hiding one long rod, shelves at random heights and a metre of dead air below the shirts. In another it is a sensible inside quoted at a rate nobody can compare, because one firm has included the loft, soft-close hardware and internal drawers and the next has quietly left all three outside the number. The shutter photograph is the least important part of the decision. What you live with every morning is the depth behind the shutter, the height of each hanging rail, the gap between shelves, and whether the door type suits the clear floor between the wardrobe and the bed.
+
+**Short answer:** A fitted bedroom wardrobe in India is priced per sq ft of front elevation — width multiplied by height — not per sq ft of bedroom floor. Published 2026 guides put budget wardrobes at about ₹750–1,200 per sq ft, mid-range at ₹1,200–2,200 and premium at ₹2,200–3,500, before GST. A mid-range hinged wardrobe typically runs ₹1,200–1,800 per sq ft; a comparable sliding wardrobe runs higher because of its track system. Plan the inside first — about 600 mm depth for hanging, one long-hang section, double-hang for shirts, shelves 300–400 mm apart — and let the shutter type follow the room.
+
+## Wardrobe design bedroom India cost: what published 2026 rates say
+
+There is no official all-India wardrobe rate card. What exists is a set of rates firms and guides publish, and they only become useful when the basis is named: which board, which finish, whether the loft is inside the measured height, and whether GST, mirrors, lighting and accessories are included. Two recent published sources illustrate the range honestly.
+
+Aaditya Interior's October 2026 wardrobe cost guide prices a finished, installed wardrobe per sq ft of elevation in an Indian metro or tier-2 city, including carcass, shutters, standard hardware, internal shelving, fabrication and installation, and excluding GST, civil work, electrical work and loose accessories:
+
+| Band (Aaditya Interior, Oct 2026) | ₹ per sq ft of elevation | Typical specification |
+|---|---|---|
+| Budget | ₹750–1,200 | Pre-laminated particle board or MR-grade ply, laminate shutters, basic hinges |
+| Mid-range | ₹1,200–2,200 | BWR plywood (IS 303) or HDHMR, laminate or membrane shutters, branded soft-close hardware |
+| Premium | ₹2,200–3,500 | BWP plywood (IS 710), acrylic, PU or veneer shutters, branded systems and tandem drawers |
+| Luxury walk-in with glass fronts | ₹3,500–5,000 | Premium carcass, glass or framed shutters, integrated lighting |
+| Hinged wardrobe, all-in | ₹1,200–1,800 | Mid-range specification, soft-close hinges |
+| Sliding wardrobe, all-in | ₹1,800–3,000 | Mid to premium specification, top-hung or bottom-running track |
+
+Design IRL's November 2026 guide, with figures checked on 7 November 2026, prices the same object a second way — by shutter finish, on HDHMR boxes in a metro city, before GST and without a loft:
+
+| Finish (Design IRL, Nov 2026) | ₹ per sq ft of front | 6×7 ft hinged wardrobe (42 sq ft) |
+|---|---|---|
+| Laminate | ₹1,000–1,800 | ₹42,000–75,600 |
+| Membrane / PVC | ₹1,200–1,900 | ₹50,400–79,800 |
+| Acrylic | ₹1,600–2,700 | ₹67,200–1,13,400 |
+| Veneer | ₹2,000–3,500 | ₹84,000–1,47,000 |
+| PU | ₹2,500–4,500 | ₹1,05,000–1,89,000 |
+| Glass or lacquered glass | ₹2,600–5,000 | ₹1,09,200–2,10,000 |
+
+The two tables agree where it matters: laminate is the cheapest shutter face in every published ladder, acrylic and veneer sit above it, and PU and glass sit at the top. Design IRL notes its figures sit close to other published sources — WoodenStreet's 2026 guide gives laminate at ₹1,200–1,800 per sq ft, acrylic at ₹2,000–3,000, PU at ₹2,500–4,500 and glass at ₹3,000–5,000 — and that metros run roughly 15–25 per cent higher, with tier-2 cities about 15 per cent below its metro table. No published Ajmer-only wardrobe rate card was found for this guide, so treat the tier-2 adjustment as a planning indication only, never as a promised Ajmer price. For the room around the wardrobe, see our [bedroom interior design cost in Ajmer](/blog/bedroom-interior-design-cost-in-ajmer) guide.
+
+## How wardrobe cost is calculated: front area, loft and the small print
+
+The quantity is the elevation. A wardrobe 6 ft wide and 7 ft tall has a front of 42 sq ft. Add a 2 ft loft above it and the front becomes 6 × 9 = 54 sq ft. Depth is not billed separately in most quotations: a 600 mm deep hanging wardrobe and a 450 mm deep shelf unit with the same front are usually charged at the same rate, because the extra board is built into the rate. The bedroom floor area never enters the calculation, and neither does the internal shelf area — shelves, partitions and the back panel sit inside the rate.
+
+The loft is where quotes most often diverge. Aaditya Interior notes that most designers bill the loft at the same rate per sq ft as the wardrobe below, some at a slightly lower rate, and either is fair if written down; what is not fair is a rate that silently excludes the loft, which then reappears as an extra of ₹15,000–30,000 per room once the carcass is on site. Its example loft, 1800 × 600 mm or about 12 sq ft, comes to roughly ₹14,000–26,000 at mid-range rates. Design IRL prices lofts separately at about ₹800 per sq ft in its worked example. Both approaches can be honest. A quote that does not state which one it uses cannot be compared with anything.
+
+Beware one more denominator trap: a rate for doors alone is not a wardrobe rate. Design IRL points out that laminate sliding doors with a basic frame, tracks and fitting are listed at ₹350–650 per sq ft by one platform — that buys the moving front, not the boxes, shelves, rod, drawers and fitting behind it. Whenever a per-sq-ft figure looks impossibly low, ask what object it is actually pricing.
+
+## Hinged or sliding wardrobe: decide from the clear floor, not the photograph
+
+This is the decision homeowners most often make backwards, choosing sliding shutters because they look modern and discovering the trade-offs afterwards. A Houme Interior Design video comparing sliding and hinged wardrobes works through the mechanisms in detail, and its central point matches the published guides: choose from the space in front of the wardrobe.
+
+A hinged wardrobe needs its shutter swing — roughly 450–600 mm for a standard shutter — plus room for a person to stand and step back with clothes in hand. Aaditya Interior puts the clear floor in front at about 750 mm at the very least and 900–1,000 mm for comfort; the Houme video suggests going hinged when about 4 ft remains in front, and reducing wardrobe depth rather than forcing access when less than 2 ft remains. In return, hinged shutters open the whole inside at once, cost less, seal fully against dust, and accept almost any handle.
+
+A sliding wardrobe needs no swing, so 600–750 mm of clear floor is enough — in a narrow bedroom that 150–250 mm difference can decide whether a queen bed keeps a comfortable walkway. The costs are mechanical. A two-track system opens only about half the wardrobe at a time; a three-track system opens roughly two-thirds. The track and overlapping shutters eat depth: the video measures about 4.5 inches of a 24-inch depth going to backing and the sliding system, leaving 19.5–20 inches clear, against about 22 inches clear in a hinged unit of the same depth. Published guides therefore build sliding carcasses deeper — around 650–680 mm overall — to keep 550–600 mm usable inside. Sliding shutters also need recessed, groove or profile handles, because a projecting handle stops the panels passing each other, and the bottom channel collects dust in a way a hinged wardrobe never does, which matters on ground floors and road-facing homes.
+
+The sliding premium is real, and sources measure it differently, so read each on its own basis. Aaditya Interior puts a comparable sliding wardrobe about ₹600–1,200 per sq ft above hinged, because of the track system, heavier shutters and tighter tolerances. Design IRL models it as about ₹200 per sq ft of front plus ₹1,000 per ft of width for a soft-close track — about ₹13,000–16,500 extra on a 6×7 ft wardrobe — and notes HomeLane and NoBroker report sliding at about 20–30 per cent more than hinged. The Houme video gives the same direction from the hardware side: sliding systems themselves range from a few thousand rupees to very expensive in-line systems, while the difference between a basic hinge and a good soft-close hinge is comparatively small. Whichever basis a quote uses, the conclusion holds: sliding buys floor space, not storage, and it is worth paying for only when the room forces it.
+
+Two sliding details are worth specifying before fabrication, not after. First, accessories: because a sliding front never opens fully, a fixed-size pull-out needs extra internal width — the video's example is that a 900 mm accessory in a 900 mm internal bay will not fit once the parked shutter takes its share, so the bay needs roughly 925–930 mm. Second, shutter stiffness: large sliding panels bend more readily than small hinged shutters, so the video recommends a thicker shutter board for sliding fronts and door straighteners where tall laminated panels are used. A bent sliding shutter does not just look wrong; it stops running true in its track.
+
+## The inside: dimensions that decide whether the wardrobe works
+
+Garment sizes do not change with fashion, so the internal numbers are stable across every serious guide. A clothes hanger is about 440–450 mm wide across the shoulders and must hang square without the garment rubbing the shutter, which sets the standard internal depth at about 550–600 mm, with 600 mm the comfortable figure. Shallower than about 550 mm and hanging clothes crease against the shutter; a 40–45 cm deep unit is a shelf cupboard, not a hanging wardrobe, whatever the shutter looks like.
+
+| Internal zone | Clear dimension | What it holds |
+|---|---|---|
+| Long hanging | Rod about 1,700 mm up; 1,400–1,600 mm clear below | Sarees, gowns, long kurtas, coats, sherwanis |
+| Short hanging | 1,000–1,100 mm clear drop | Shirts, blouses, jackets, folded trousers |
+| Double hanging | Two rods, roughly 1,950 mm and 1,000 mm | Twice the shirts and trousers in one bay |
+| Folded shelves | 300–400 mm gap; 500–550 mm deep | Stacks of shirts, t-shirts, jeans, bedsheets |
+| Shallow drawer | 100–150 mm high | Innerwear, socks, ties, handkerchiefs |
+| Medium drawer | 180–220 mm high | Folded t-shirts, nightwear |
+| Deep drawer | 250–300 mm high | Jeans, towels, bulky knitwear |
+| Loft | 400–600 mm high | Suitcases, quilts, seasonal bedding |
+| Hinged shutter width | 450–600 mm per shutter | Wider panels sag on their hinges over time |
+| Plinth / skirting recess | 80–100 mm | Keeps the carcass off a wet-mopped floor |
+
+The commonest planning waste is a single rod across a tall wardrobe: it leaves more than a metre of dead space below the shirts, where drawers or a shelf stack should be. A three-bay layout suits most Indian households — one long-hanging bay for sarees, kurtas and coats, one double-hanging bay for shirts and trousers, and one shelf-and-drawer bay for folded clothes and small things, with the loft above for suitcases and seasonal bedding. Drawers are the expensive internal item, because each one needs a front, four sides, a base and a pair of runners; Aaditya Interior notes that using three drawers rather than eight in a mid-range wardrobe can save ₹10,000–20,000 without losing useful storage. Spend drawer money where small, private things genuinely need it, and let shelves and rails do the rest. Adjustable shelves on pins cost little extra and let the mix change as the family does. For the wider room layout around these zones, read our [master bedroom interior design in Ajmer](/blog/master-bedroom-interior-design-ajmer) guide.
+
+Small construction details protect the inside. A hanging rod of about 19–25 mm diameter needs a centre support on any span over roughly 900 mm, or a row of winter coats will bow it. The rod sits about 60 mm back from the front of the carcass so hangers clear the shutter. A plinth recess of 80–100 mm keeps the base board out of mop water and lets your toes clear the unit when you reach in. None of these appear in a shutter photograph; all of them decide whether the wardrobe still works in year eight.
+
+## Materials and finishes: where the money actually goes
+
+The carcass is the box nobody sees — side panels, top, bottom, shelves, partitions and back — usually 18 mm board with a 6–9 mm back panel in mid-range work. Indicative October 2026 board prices in Aaditya Interior's guide are about ₹90–130 per sq ft for 18 mm BWR plywood (IS 303), ₹120–180 for 18 mm BWP plywood (IS 710), ₹90–120 for 18 mm HDHMR and ₹55–75 for 18 mm MDF. A wardrobe around 2400 × 2100 mm at 600 mm depth uses roughly six to eight full 2440 × 1220 mm sheets once shelves, partitions and the back are counted, so the board grade alone moves the bill by several thousand rupees per wardrobe.
+
+Choose the board for the wall, not the brochure. BWR plywood or HDHMR is the sensible mid-range carcass for a bedroom; BWP plywood earns its premium where the wardrobe backs onto a bathroom or an external wall prone to damp. Plain particle board and MDF carcasses are the budget band for a reason, and a damp wall is exactly where that saving comes back as swelling and smell. The shutter finish is the visible lever: indicative shutter rates run laminate ₹350–650, membrane ₹500–850, natural veneer ₹600–1,100, acrylic ₹900–1,500, PU paint ₹1,000–1,800 and glass or mirror ₹700–1,400 per sq ft of shutter. The same carcass can therefore differ by close to three times on its most visible surface. Laminate remains the practical default for children's and guest rooms — tough, scratch-resistant and easy to clean — while acrylic and PU suit a master bedroom where the wardrobe is a feature wall and fingerprints are an accepted chore. One finish across the flat also costs less than mixed finishes, because offcuts multiply.
+
+Hardware is what the wardrobe feels like after years of daily use, and it is the worst place to economise. A branded soft-close set — hinges, telescopic or tandem drawer runners and lift-ups where needed — adds about ₹5,000–15,000 per wardrobe over standard hardware in published guides. On sliding wardrobes the track is the equivalent decision: basic aluminium channels are reported at ₹200–400 per running ft against ₹900–1,500 for soft-close tracks, and cheap tracks are the usual reason sliding doors jam. Internal accessories — trouser pull-outs, tie and belt trays, jewellery trays, pull-down rails — are billed per piece across a wide brand range, roughly ₹5,000–40,000 per wardrobe in one published band, so get each one priced in writing rather than bundled into a vague accessories line. A mirror runs about ₹150–400 per sq ft fixed, and profile LED lighting inside the wardrobe about ₹150–300 per running ft installed, with the electrical point planned before the carcass is fixed, not chased afterwards.
+
+## Worked budgets: one wardrobe, and a whole home
+
+Put the rates on real sizes. A single 6×7 ft hinged wardrobe in laminate — 42 sq ft of front — comes to about ₹42,000–75,600 before GST on Design IRL's metro table, and about ₹50,400–75,600 at Aaditya Interior's ₹1,200–1,800 hinged band. The same wardrobe in acrylic runs roughly ₹67,200–1,13,400, and in PU ₹1,05,000–1,89,000. Add a 2 ft loft and the front grows to 54 sq ft; add sliding doors and Design IRL's model adds about ₹13,000–16,500 on this size. Every one of those numbers is before GST, which Design IRL applies at 18 per cent in its worked example — always confirm the rate and whether it is already inside your quote.
+
+Across a home, wardrobes are usually the second-largest furniture line after the kitchen. Aaditya Interior's home-size table, assuming full-height wardrobes of about 2100 mm plus a 600 mm loft, puts two wardrobes for a 2BHK at roughly 98 sq ft of elevation — about ₹1.2–2.2 lakh at mid-range rates — and three wardrobes for a 3BHK at roughly 160 sq ft, about ₹2.0–3.5 lakh mid-range, before hardware upgrades, accessories, mirrors and lighting. Design IRL's separate 3BHK example — an 8×7 ft sliding wardrobe in the main bedroom, two 6×7 ft hinged wardrobes, all laminate on HDHMR with 2 ft lofts — totals about ₹2,40,200 before GST, within a range of roughly ₹1.9–3.1 lakh, with GST adding about ₹43,000 at the typical figure. The two examples use different sizes and loft treatment, which is precisely why they should be read as planning ranges with their workings shown, not averaged into a single promise. If you are budgeting the whole flat, our [interior design cost per sq ft in Ajmer](/blog/interior-design-cost-per-sqft-ajmer) and [modular kitchen cost per sq ft in India](/blog/modular-kitchen-cost-per-sq-ft-india) guides use the same read-the-basis method.
+
+How the wardrobe is made also moves the rate within its band. A site carpenter team usually sits in the lower half of each band, takes about 7–15 working days per wardrobe, and handles odd sizes and uneven walls well, at the cost of dust and variable finish. A local modular factory sits in the middle to upper half, with about 2–4 days on site after 2–4 weeks of production, cleaner edge-banding and consistent gaps, but it needs accurate measurements and punishes late changes. A branded modular store sits in the upper half or above, adding showroom, design and warranty overheads. None is automatically better; what matters is that all three quote the same board grade, finish, hardware brand and inclusions.
+
+## Seven mistakes that make a wardrobe expensive or unusable
+
+1. **Choosing sliding doors for looks in a room that fits hinged.** You pay the track premium, lose depth to the overlap, and open only half the wardrobe at a time, for no space benefit.
+2. **Comparing rates without the loft.** A quote excluding the loft looks cheaper until the loft reappears as a ₹15,000–30,000 extra per room.
+3. **Building hanging space shallower than 550 mm.** Clothes press and crease against the shutter every day; no finish compensates for a crushed rail.
+4. **One long rod and random shelves.** Dead air below shirts and 500 mm shelf gaps waste the volume you paid for. Zone the inside: long hang, double hang, shelves, drawers, loft.
+5. **Drawer-heavy internals.** Eight drawers where three would do can add ₹10,000–20,000 per wardrobe. Shelves and rails store folded clothes more cheaply.
+6. **Saving on tracks, hinges and channels.** Cheap sliding channels jam and collect dust; a ₹5,000–15,000 branded soft-close upgrade is small against the wardrobe total and is the part touched every day.
+7. **Wrong board on a damp wall.** Particle board or MDF against a bathroom or external wall swells where BWR, HDHMR or BWP would not. Match the carcass to the wall's moisture, not the lowest rate.
+
+## Frequently asked questions
+
+**How much does a bedroom wardrobe cost in India in 2026?**
+
+Published 2026 guides put fitted wardrobes at about ₹750–1,200 per sq ft of front for budget specification, ₹1,200–2,200 for mid-range and ₹2,200–3,500 for premium, before GST. A 6×7 ft hinged wardrobe in laminate therefore costs roughly ₹42,000–75,600 in a metro city, without a loft.
+
+**What is the standard wardrobe depth for a bedroom in India?**
+
+About 600 mm internally for a hinged wardrobe, because a hanger is roughly 450 mm wide and must hang square without rubbing the shutter. Sliding wardrobes are built deeper, around 650–680 mm overall, because the track and overlapping shutters take 80–100 mm, leaving about 550–600 mm usable inside.
+
+**Which is better for a bedroom, sliding or hinged wardrobe?**
+
+Hinged, where the room allows it: it costs less, opens fully, seals against dust and keeps the full depth. Sliding earns its premium only in narrow bedrooms, where it needs about 600–750 mm of clear floor instead of 900–1,000 mm, at the cost of opening only half to two-thirds at once.
+
+**How much extra does a sliding wardrobe cost than a hinged one?**
+
+Sources measure it differently. One 2026 guide puts sliding about ₹600–1,200 per sq ft above hinged; another models about ₹200 per sq ft plus ₹1,000 per ft of width for a soft-close track, roughly ₹13,000–16,500 extra on a 6×7 ft wardrobe. Either way, sliding costs noticeably more.
+
+**Is the loft included in wardrobe cost per sq ft?**
+
+Only if the quote says so. Most designers include the loft in the measured front and bill it at the same rate; others price it separately, at about ₹800 per sq ft in one worked example. An 1800 × 600 mm loft is about 12 sq ft, roughly ₹14,000–26,000 at mid-range rates.
+
+**Which board is best for a wardrobe, plywood or HDHMR?**
+
+Both are sensible mid-range carcasses: 18 mm BWR plywood (IS 303) or HDHMR for ordinary bedroom walls, and BWP plywood (IS 710) where the wardrobe backs onto a bathroom or a damp external wall. Avoid plain particle board or MDF carcasses in damp locations, whatever the saving.
+
+## Book Site Consultation
+
+The cheapest wardrobe is the one planned from the inside out before it is priced — depth enough for hangers, one long-hang bay, double-hang for shirts, shelves and drawers sized to your clothes, the door type chosen from the clear floor in front, and the loft, hardware and GST listed in the open. [Book a site consultation](/contact) and Design Plus will measure your bedroom, draw the wardrobe inside with hanging, shelf and drawer heights, and give you an itemised estimate naming the board, finish, hardware and inclusions — separately, in writing — before you commit to anything. Bring any quotations you already have, and judge the studio on whether its numbers add up against them. If you are planning the rest of the room too, read our [bedroom interior design cost in Ajmer](/blog/bedroom-interior-design-cost-in-ajmer) guide, our [master bedroom interior design in Ajmer](/blog/master-bedroom-interior-design-ajmer) guide and our [interior design cost per sq ft in Ajmer](/blog/interior-design-cost-per-sqft-ajmer) guide — the wardrobe, the bed wall and the ceiling are one budget, and they should be priced as one.`,
+  },
 ];
 
 export function getBlogHubPost(slug: string): BlogHubPost | undefined {
