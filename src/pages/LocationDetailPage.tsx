@@ -139,7 +139,7 @@ export function LocationDetailPage({ onOpenConsultation }: LocationDetailPagePro
   // Localized FAQs
   const localFaqs = LOCATION_FAQS[location.slug] || LOCATION_FAQS.ajmer;
 
-  const canonicalUrl = `https://www.designplusajmer.co.in/locations/${location.slug}`;
+  const canonicalUrl = location.slug === 'jaipur' ? 'https://www.designplusajmer.co.in/architect-in-jaipur/' : `https://www.designplusajmer.co.in/locations/${location.slug}`;
 
   const locationSchema = {
     '@context': 'https://schema.org',
