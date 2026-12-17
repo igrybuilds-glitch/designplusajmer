@@ -31,6 +31,9 @@ function getRoutes() {
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   const paths = [...new Set(locs.map((u) => new URL(u).pathname))];
   // Skip anything that isn't a public content page.
+  // /locations/jaipur/ is canonicalised to /architect-in-jaipur/ and kept out
+  // of the sitemap, but still prerendered so its canonical ships in raw HTML.
+  if (!paths.includes('/locations/jaipur/')) paths.push('/locations/jaipur/');
   return paths.filter((p) => !p.startsWith('/admin'));
 }
 
