@@ -12147,6 +12147,150 @@ Neither material is universally superior. Red brick remains a trusted choice for
 
 Design Plus designs framed and load-bearing houses across Ajmer and Rajasthan with architecture and structural engineering under one roof, so the wall material, frame design and estimate are checked against each other before you order a single block. [Book a site consultation](/contact) and bring your plot size and floor plan — we will tell you honestly which wall your house actually needs.`,
   },
+  {
+    slug: '2bhk-interior-design-cost-india',
+    seoTitle: "2BHK Interior Design Cost in India 2026",
+    title: "2BHK Interior Design Cost in India (2026): Budget, Mid-Range and Premium, Line by Line",
+    description: "2BHK interior design cost in India 2026: budget, mid-range and premium totals for a 900 sq ft flat, line by line, with GST, fees and exclusions explained.",
+    date: '2026-12-20',
+    category: 'Guides',
+    image: '/images/blog/interior-design-cost-per-sqft-ajmer.jpg',
+    faqs: [
+      { question: "How much does 2BHK interior design cost in India in 2026?", answer: "For a 900 sq ft carpet-area 2BHK, published 2026 line-by-line estimates put the works at \u20b95.4\u20138.7 lakh budget, \u20b99.6\u201315.8 lakh mid-range and \u20b916\u201323.4 lakh or more premium, before GST. With design fee, contingency and 18% GST, expect roughly \u20b97\u201312.5 lakh, \u20b912.5\u201322.7 lakh and \u20b921 lakh upwards." },
+      { question: "What is the 2BHK interior cost per sq ft in India?", answer: "On carpet area, all-in rates including design fee, contingency and GST work out to roughly \u20b9780\u20131,400 per sq ft budget, \u20b91,390\u20132,520 mid-range and \u20b92,320\u20133,750 premium in published 2026 estimates. Always check whether a quoted rate uses carpet area or the larger saleable area, and whether GST is inside it." },
+      { question: "Can I do a full 2BHK interior for \u20b95 lakh?", answer: "A focused scope, yes: a laminate kitchen, wardrobes and a TV unit is exactly what published essentials packages cover at about \u20b95\u20137 lakh, and some city packages start lower. A finished home at that price \u2014 painting, electrical, ceilings, furniture, GST included \u2014 means something significant is excluded. Check the exclusions list first." },
+      { question: "Which part of a 2BHK interior costs the most?", answer: "The modular kitchen and the wardrobes together take close to half the budget: published breakdowns put the kitchen at 20\u201325% of the total and wardrobes and storage at 18\u201322%. That is where board grade, shutter finish and hardware choices move the total most, and where quotations are padded most often." },
+      { question: "How long does a 2BHK interior take to complete?", answer: "Factory-made modular work is typically quoted at 30\u201345 days after final design sign-off, plus 2\u20133 weeks if civil work is involved. Counting design finalisation and society working-hour limits, published guides put a full 2BHK at 8\u201312 weeks of execution, or three to five months end to end." },
+      { question: "Is GST included in interior design quotations?", answer: "Often not. A turnkey interior is a works contract taxed at 18% GST, and a separate design fee also attracts 18%. Many package prices are quoted before GST, so the payable amount can be lakhs higher than the headline. Insist GST appears as its own line in every quotation you compare." },
+    ],
+    content: `Search for 2BHK interior design cost in India and you will find answers from ₹3 lakh to ₹35 lakh, all presented with total confidence. They cannot all be describing the same flat — and they are not. One number is a kitchen, two wardrobes and a TV unit in laminate. Another is every room finished, furnished, painted and lit, with GST on top. Until you know which scope a number covers, the number itself tells you almost nothing. This guide separates the scopes, prices each one from published 2026 sources, and shows you how to read any quotation line by line before you sign it.
+
+**Short answer:** For a typical 2BHK of about 900 sq ft carpet area, published 2026 line-by-line estimates put the works at roughly ₹5.4–8.7 lakh at a budget level, ₹9.6–15.8 lakh mid-range and ₹16–23.4 lakh or more premium, before GST. Add a design fee, a contingency and 18% GST and the amount actually paid is closer to ₹7–12.5 lakh, ₹12.5–22.7 lakh and ₹21 lakh upwards. Cheaper "packages" usually cover only the kitchen, wardrobes and TV unit — compare scope first, price second.
+
+## Why every 2BHK interior quote sounds different
+
+Three things move the total more than anything else: how much of the flat is in scope, the finish level, and whether taxes and fees are inside the number.
+
+**Scope.** A modular-brand package and a full-home interior are different products. One published 2026 comparison notes HomeLane's Pune packages at about ₹3.4 lakh basic, ₹4.8 lakh comfort and ₹5.8 lakh luxury — each covering a kitchen, a wardrobe in each bedroom and a TV unit. Design Cafe's 2026 packages run ₹5–7 lakh for essentials (kitchen, two wardrobes, TV unit in laminate), ₹7–12 lakh mid-range adding beds, dining, a living-room ceiling and better hardware, and from ₹12 lakh premium. Neither is a finished home: painting, electrical points, bathroom fittings, curtains, appliances and loose furniture are commonly listed as exclusions. A full interior adds all of those lines, which is why full-scope totals start where package prices end.
+
+**Finish level.** Laminate shutters on standard board, acrylic or membrane shutters on better board, and PU or veneer with premium hardware are three different budgets wearing the same room names. A July 2026 breakdown for a 700–950 sq ft carpet-area 2BHK puts an essential scope (laminate kitchen, two wardrobes, living-room ceiling only, painting, basic lighting, no furniture) at ₹6–9 lakh, a comfort scope with TV unit, beds, ceilings in all rooms and layered lighting at ₹10–18 lakh, and premium at ₹20–35 lakh.
+
+**What the number includes.** GST on a turnkey interior works contract is 18%, and a separate design fee also attracts 18%. On a mid-range project that tax line alone can exceed ₹2.5 lakh. Two quotes for identical work can therefore differ by lakhs simply because one is quoted before GST and the other after it. Always ask which one you are looking at.
+
+## 2BHK interior design cost in India: the tiers side by side
+
+The table below is built line by line for a 900 sq ft carpet-area flat — living and dining, two bedrooms, kitchen, two bathrooms — from figures published in 2026 by Design Cafe, HomeLane, NoBroker and Asian Paints, compiled in October 2026. Treat it as a market range, not a quote for your flat.
+
+|  | Budget | Mid-range | Premium |
+|---|---|---|---|
+| Works, line by line (before GST) | ₹5.4–8.7 lakh | ₹9.6–15.8 lakh | ₹16–23.4 lakh and up |
+| With design fee, contingency and 18% GST | About ₹7–12.5 lakh | About ₹12.5–22.7 lakh | About ₹21–34 lakh |
+| All-in per sq ft of carpet area | About ₹780–1,400 | About ₹1,390–2,520 | About ₹2,320–3,750 |
+
+The all-in row assumes a design fee of 5–12% of the works and a contingency of 5–10%, with GST at 18% on the lot; budget packages often bundle design, which lowers the fee line. Note the area basis: carpet area, the floor inside your walls. A developer's saleable or super built-up area is larger, so the same job looks cheaper per sq ft when measured that way. If a quote gives a per-sq-ft rate, make it name the area it uses. Our [interior design cost per sq ft in Ajmer](/blog/interior-design-cost-per-sqft-ajmer) guide explains how local per-sq-ft quoting works and what it hides.
+
+City moves the same design too. Design Cafe puts the city effect at roughly 10–20%, with its September 2026 mid-range 2BHK figures at ₹8–12 lakh in Mumbai, ₹7–11 lakh in Delhi NCR, ₹7–10 lakh in Bengaluru and Chennai, and ₹6.5–9.5 lakh in Hyderabad — for its package scope, not a full interior. Another 2026 guide puts tier-2 cities 15–25% below the top of each range, with labour as the main swing factor while branded material prices stay fairly uniform. We found no published Ajmer-only 2BHK rate card we could verify, so price your flat line by line with local quotes rather than importing a metro package price. For choosing who to get those quotes from, see our guide to the [best interior designers in Ajmer for flats](/blog/best-interior-designers-ajmer-flats).
+
+## Where the money goes, line by line
+
+This is the same 900 sq ft example split into the lines a proper quotation should show. Figures are in lakh, before GST.
+
+| Line | How it is priced | Budget | Mid-range | Premium |
+|---|---|---|---|---|
+| Kitchen | Per running ft of base and wall cabinets | 1.5–2 | 2–3 | 3–4.5 |
+| Wardrobes ×2, with lofts | Per sq ft of shutter face | 1.5–1.9 | 1.9–2.5 | 2.5–3 |
+| Living and dining units | Per unit (TV, crockery, shoe, foyer) | 0.7–1.2 | 1.2–2.5 | 2.5–4 |
+| Beds, study and dressers | Per unit | 0–0.8 | 1.5–3 | 3–4.5 |
+| False ceiling | Per sq ft of ceiling covered | 0.18–0.28 | 0.44–0.6 | 0.83–1.02 |
+| Electrical and lighting | Per point, plus fittings | 0.35–0.6 | 0.6–1 | 1–1.6 |
+| Painting | Per sq ft painted | 0.35–0.55 | 0.6–0.95 | 1–1.8 |
+| Bathrooms ×2 | Per bathroom | 0.8–1.4 | 1.4–2.2 | 2.2–3 |
+| **Total works** |  | **5.4–8.7** | **9.6–15.8** | **16–23.4** |
+
+Two lines dominate. The kitchen and the wardrobes together typically take close to half the budget — one 2026 breakdown puts the kitchen at 20–25% of the total and wardrobes and storage at 18–22%. A site-experience walkthrough by Studio Onda (May 2026) lands in the same place from the execution side: kitchen roughly ₹1–1.5 lakh basic, ₹1.5–3 lakh mid-range and ₹3 lakh plus premium; wardrobes ₹1–2 lakh basic, ₹2–4 lakh mid-range and around ₹4 lakh premium, depending on internal layout, shutter finish and sliding versus hinged shutters. That is where material decisions matter most, and where quotations get padded most. Our [modular kitchen cost per sq ft in India](/blog/modular-kitchen-cost-per-sq-ft-india) and [wardrobe design cost](/blog/wardrobe-design-bedroom-india-cost) guides price those two lines in detail.
+
+A few pricing mechanics worth knowing before you compare quotes:
+
+- **Wardrobes are priced on shutter face area, and lofts count.** The example above assumes 126 sq ft of shutter: an 8 ft wardrobe in the master bedroom and a 6 ft one in the second, each 9 ft high including its loft. Published 2026 shutter rates run about ₹1,200–1,500 per sq ft budget, ₹1,500–2,000 mid-range and ₹2,000–2,400 premium. A quote that prices only the lower shutter and adds the loft later is not cheaper; it is incomplete.
+- **Ceiling is priced per sq ft covered, not per sq ft of flat.** Published gypsum rates run roughly ₹70–110 per sq ft basic and ₹110–185 premium. Covering only the living-dining area versus every room but the kitchen and bathrooms is a deliberate budget lever — see our [false ceiling design cost in Ajmer](/blog/false-ceiling-design-ajmer-cost-per-sq-ft) guide for local rates.
+- **Painting area is roughly three times your carpet area.** Asian Paints' 2BHK example puts a flat of 800–1,200 sq ft carpet at about 2,500–3,500 sq ft of paintable surface, costing ₹35,000–55,000 in economy paint, ₹60,000–95,000 in standard emulsion and ₹1–1.8 lakh premium.
+- **Bathrooms in a new flat are usually already tiled and waterproofed.** The bathroom line above covers vanity, storage and fittings. Retiling, re-waterproofing or moving plumbing is civil work and belongs in a renovation estimate, not an interiors package.
+
+## The costs that rarely appear in the first quotation
+
+Budget these from day one, because they arrive whether you planned them or not. Published 2026 guides list the usual suspects:
+
+| Often-missed cost | Typical published range |
+|---|---|
+| Society deposit and work charges | ₹10,000–50,000 refundable deposit, plus debris and work fees in many societies |
+| Debris removal (full renovation) | ₹15,000–40,000 |
+| Extra electrical points | ₹800–1,500 per point; a 2BHK often adds 25–40 points |
+| Deep cleaning and shifting at handover | ₹8,000–20,000 |
+| Contingency | 5–10% of the works |
+| GST | 18% on the works contract and on any separate design fee |
+
+The Studio Onda walkthrough makes the same point from site experience: painting, polishing, electrical changes, curtains and furniture add-ons are the items people forget, and together they can easily add ₹1–3 lakh. It also names the four habits that inflate a budget after work starts — design changes during execution, mid-project material upgrades, extra small storage units added one at a time, and last-minute decisions. The fix is unglamorous: freeze the design and the material list before execution begins, and treat every later change as a priced variation, not a favour.
+
+## How to spend a fixed budget well
+
+If your number is fixed — and for most families it is — allocate it where daily use is heaviest. The consistent advice across the sources above is to invest in the kitchen and wardrobes, which you open dozens of times a day, and save on decorative elements that photograph well but wear no load. Concretely:
+
+1. **Protect the wet and moving parts.** Board grade below the kitchen counter, hinges, channels and waterproofing are the components that fail expensively. Soft-close hardware throughout is repeatedly cited as a small upgrade you feel every day.
+2. **Use laminate where it performs the same.** Premium shutter finishes change the look, not the storage. Keep the finish upgrade for the surfaces guests actually see, if at all.
+3. **Ceiling only where it works.** A living-room and master-bedroom cove delivers most of the effect; ceilings in every room mostly add cost and reduce height.
+4. **Phase the decor.** Curtains, rugs, art and lamps can be bought over months. Rooms styled slowly usually look better anyway, and phasing keeps the execution budget for joinery.
+5. **Keep the contingency.** A 5–10% buffer is what turns a surprise into a decision instead of a compromise.
+
+One worked example from a 2026 guide shows the shape of a ₹12 lakh full interior: kitchen ₹2.8 lakh, two wardrobes with lofts ₹2.4 lakh, false ceiling in all rooms ₹1.1 lakh, electrical and lighting ₹85,000, painting ₹75,000, TV and crockery units ₹95,000, beds, sofa and dining ₹1.6 lakh, bathroom vanities and partitions ₹90,000, curtains and decor ₹55,000, and about ₹1.1 lakh of contingency. Your split will differ, but a quote that cannot be laid out like this is not ready to sign.
+
+## Timeline and payments
+
+Published timelines differ because they measure different things. Factory-made modular work is quoted at 30–45 days after final design sign-off, with 2–3 weeks more if civil work is involved. A full 2BHK from finalised design to handover, counting society limits on working hours and lift use, is put at three to five months in one guide and 8–12 weeks from the start of civil work in another. Ask any firm which clock its promise uses, and get the design-freeze date in writing — the factory clock only starts there.
+
+On payments, the standard protective pattern is milestone-linked: a modest advance, staged payments against work you have inspected, and a final 5–10% held back until the snag list is closed. If a contractor wants to be paid well ahead of work done, that is a leverage problem you will feel later, not a discount.
+
+## Quotation checklist: comparing two 2BHK quotes fairly
+
+1. **Area basis named** — carpet area stated, and any per-sq-ft rate says which area it uses.
+2. **Quantities shown** — kitchen in running feet, wardrobes in sq ft of shutter including lofts, ceiling in sq ft covered, painting in sq ft painted, electrical as a count of points.
+3. **Materials named** — board type and grade per room, shutter finish and make, hinge and channel brand, paint product and number of coats.
+4. **Scope mapped** — every line in the table above marked included or excluded, with countertop, chimney and hob explicitly in or out.
+5. **Exclusions in writing** — loose furniture, curtains, appliances, civil work, debris removal, society deposits.
+6. **GST and fee as separate lines** — 18% shown, and the design fee states how many revisions and site visits it covers.
+7. **Payments and warranty** — milestones tied to inspected work, a holdback until snags close, and who warrants workmanship and hardware, for how long.
+
+## Frequently asked questions
+
+### How much does 2BHK interior design cost in India in 2026?
+
+For a 900 sq ft carpet-area 2BHK, published 2026 line-by-line estimates put the works at ₹5.4–8.7 lakh budget, ₹9.6–15.8 lakh mid-range and ₹16–23.4 lakh or more premium, before GST. With design fee, contingency and 18% GST, expect roughly ₹7–12.5 lakh, ₹12.5–22.7 lakh and ₹21 lakh upwards.
+
+### What is the 2BHK interior cost per sq ft in India?
+
+On carpet area, all-in rates including design fee, contingency and GST work out to roughly ₹780–1,400 per sq ft budget, ₹1,390–2,520 mid-range and ₹2,320–3,750 premium in published 2026 estimates. Always check whether a quoted rate uses carpet area or the larger saleable area, and whether GST is inside it.
+
+### Can I do a full 2BHK interior for ₹5 lakh?
+
+A focused scope, yes: a laminate kitchen, wardrobes and a TV unit is exactly what published essentials packages cover at about ₹5–7 lakh, and some city packages start lower. A finished home at that price — painting, electrical, ceilings, furniture, GST included — means something significant is excluded. Check the exclusions list first.
+
+### Which part of a 2BHK interior costs the most?
+
+The modular kitchen and the wardrobes together take close to half the budget: published breakdowns put the kitchen at 20–25% of the total and wardrobes and storage at 18–22%. That is where board grade, shutter finish and hardware choices move the total most, and where quotations are padded most often.
+
+### How long does a 2BHK interior take to complete?
+
+Factory-made modular work is typically quoted at 30–45 days after final design sign-off, plus 2–3 weeks if civil work is involved. Counting design finalisation and society working-hour limits, published guides put a full 2BHK at 8–12 weeks of execution, or three to five months end to end.
+
+### Is GST included in interior design quotations?
+
+Often not. A turnkey interior is a works contract taxed at 18% GST, and a separate design fee also attracts 18%. Many package prices are quoted before GST, so the payable amount can be lakhs higher than the headline. Insist GST appears as its own line in every quotation you compare.
+
+## The bottom line
+
+A 2BHK interior in India is not one product with one price; it is a stack of scopes. Packages covering the kitchen, wardrobes and TV unit legitimately start in the ₹3.5–7 lakh zone depending on city and finish. A full interior — every room, painting, electrical, ceilings, furniture, fee, contingency and GST — is a ₹7–12.5 lakh budget project, a ₹12.5–22.7 lakh mid-range project, and ₹21 lakh upwards at premium level for a 900 sq ft flat. Neither number is a scam; quoting one while delivering the other is. Compare line by line, freeze the design before execution, and the budget you sign is the budget you pay.
+
+Design Plus designs and executes flat and house interiors across Ajmer and Rajasthan with architecture and structural engineering under one roof, so layout changes, electrical points and joinery are checked against the building, not just the catalogue. [Book a site consultation](/contact) with your flat's carpet area and a rough budget, and we will map it against the lines above — honestly, including what it cannot buy.`,
+  },
 ];
 
 export function getBlogHubPost(slug: string): BlogHubPost | undefined {
