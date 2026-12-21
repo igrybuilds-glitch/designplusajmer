@@ -50,7 +50,7 @@ export function ModularKitchenAjmerPage({ onOpenConsultation }: ModularKitchenAj
   const materials = [
     {
       title: 'Carcass: BWP Plywood, Always',
-      text: 'We build carcasses from boiling-water-proof (BWP) grade plywood — never MDF or particle board in wet zones. In Ajmer\u2019s hard-water belt, this is the difference between a kitchen that lasts 15 years and one that swells in 3.'
+      text: 'We build carcasses from boiling-water-proof (BWP) grade plywood — never MDF or particle board in wet zones. In Ajmer’s hard-water belt, this is the difference between a kitchen that lasts 15 years and one that swells in 3.'
     },
     {
       title: 'Shutters: Acrylic, PU, Laminate or Membrane',
@@ -73,7 +73,7 @@ export function ModularKitchenAjmerPage({ onOpenConsultation }: ModularKitchenAj
     },
     {
       question: 'Is BWP plywood really necessary, or is HDHMR enough?',
-      answer: 'For the sink and hob zones, BWP plywood is non-negotiable in our specification — HDHMR swells with prolonged water exposure, and Ajmer\u2019s hard water accelerates the damage. We use HDHMR only for dry tall-unit shutters where it performs well and saves cost. Any vendor offering an all-HDHMR kitchen at a suspicious discount is cutting the carcass where you cannot see it.'
+      answer: 'For the sink and hob zones, BWP plywood is non-negotiable in our specification — HDHMR swells with prolonged water exposure, and Ajmer’s hard water accelerates the damage. We use HDHMR only for dry tall-unit shutters where it performs well and saves cost. Any vendor offering an all-HDHMR kitchen at a suspicious discount is cutting the carcass where you cannot see it.'
     },
     {
       question: 'How long does a modular kitchen take from design to installation?',

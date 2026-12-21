@@ -16,5 +16,19 @@ http://designplusajmer.co.in/* https://www.designplusajmer.co.in/:splat 301
 /blog/house-construction-cost-ajmer /blog/cost-of-building-a-house-in-ajmer-2026/ 301
 /blog/house-construction-cost-ajmer/ /blog/cost-of-building-a-house-in-ajmer-2026/ 301
 
+# Sensitive paths return a real 404 instead of the SPA homepage fallback
+# (2026-12-21 pentest fix: soft-404 polluted index/log signals). Specific
+# paths only, so prerendered + client routes are unaffected.
+/.env /404.html 404
+/.env.local /404.html 404
+/.git/config /404.html 404
+/.git/HEAD /404.html 404
+/backup.zip /404.html 404
+/backup.sql /404.html 404
+/phpinfo.php /404.html 404
+/config.php /404.html 404
+/wp-config.php /404.html 404
+/.DS_Store /404.html 404
+
 # SPA fallback below.
 /* /index.html 200

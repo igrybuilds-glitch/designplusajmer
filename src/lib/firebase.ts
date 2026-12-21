@@ -28,6 +28,10 @@ import {
 } from "firebase/firestore";
 import firebaseConfig from "../../firebase-applet-config.json";
 
+// Re-exported for lazy consumers (AuthContext) so they never need a static
+// firebase/* import in the public bundle (2026-12-21 perf fix).
+export { onAuthStateChanged, collection, query, where, onSnapshot };
+
 // Initialize Firebase App
 let app: FirebaseApp;
 if (!getApps().length) {

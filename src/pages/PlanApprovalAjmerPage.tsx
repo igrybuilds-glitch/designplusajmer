@@ -35,12 +35,12 @@ export function PlanApprovalAjmerPage({ onOpenConsultation }: PlanApprovalAjmerP
     },
     {
       document: 'Ownership Proof (Registry / Patta / Allotment Letter)',
-      purpose: 'Establish the applicant\u2019s legal title to the plot.',
+      purpose: 'Establish the applicant’s legal title to the plot.',
       providedBy: 'Plot owner'
     },
     {
       document: 'Structural Stability Certificate',
-      purpose: 'Chartered engineer\u2019s certification that the proposed structure is safe.',
+      purpose: 'Chartered engineer’s certification that the proposed structure is safe.',
       providedBy: 'Er. Sudhir Soni, Design Plus'
     },
     {
@@ -64,7 +64,7 @@ export function PlanApprovalAjmerPage({ onOpenConsultation }: PlanApprovalAjmerP
     {
       n: '01',
       title: 'Byelaw & Title Check',
-      text: 'We verify your plot\u2019s jurisdiction (ADA vs Nagar Nigam), applicable setbacks, FAR and ground coverage, and flag any title or zoning issues before drawings begin.'
+      text: 'We verify your plot’s jurisdiction (ADA vs Nagar Nigam), applicable setbacks, FAR and ground coverage, and flag any title or zoning issues before drawings begin.'
     },
     {
       n: '02',
@@ -114,7 +114,7 @@ export function PlanApprovalAjmerPage({ onOpenConsultation }: PlanApprovalAjmerP
   const faqs = [
     {
       question: 'Which authority approves building plans in Ajmer?',
-      answer: 'It depends on your plot\u2019s location. Plots in ADA-notified areas — Vaishali Nagar, Panchsheel Nagar, Foy Sagar Road colonies and newer sectors — need Ajmer Development Authority sanction. Plots in the older city fall under Ajmer Nagar Nigam. We verify jurisdiction from your plot documents before preparing the drawing set.'
+      answer: 'It depends on your plot’s location. Plots in ADA-notified areas — Vaishali Nagar, Panchsheel Nagar, Foy Sagar Road colonies and newer sectors — need Ajmer Development Authority sanction. Plots in the older city fall under Ajmer Nagar Nigam. We verify jurisdiction from your plot documents before preparing the drawing set.'
     },
     {
       question: 'What documents are needed for building plan approval in Ajmer?',
@@ -122,7 +122,7 @@ export function PlanApprovalAjmerPage({ onOpenConsultation }: PlanApprovalAjmerP
     },
     {
       question: 'How long does ADA plan approval take in Ajmer?',
-      answer: 'A clean residential filing typically takes four to eight weeks from submission to sanction, depending on the authority\u2019s scrutiny queue and whether queries arise. Drawings that violate setbacks or FAR get stuck in objection cycles — which is why our sanction sets are byelaw-checked before filing, not corrected after objections.'
+      answer: 'A clean residential filing typically takes four to eight weeks from submission to sanction, depending on the authority’s scrutiny queue and whether queries arise. Drawings that violate setbacks or FAR get stuck in objection cycles — which is why our sanction sets are byelaw-checked before filing, not corrected after objections.'
     },
     {
       question: 'What happens if I build without approval in Ajmer?',
@@ -142,15 +142,15 @@ export function PlanApprovalAjmerPage({ onOpenConsultation }: PlanApprovalAjmerP
     },
     {
       question: 'What is the affidavit of architect / non-deviation affidavit for plan approval?',
-      answer: 'Rajasthan\u2019s building approval procedure requires statutory affidavits — including an affidavit from the architect and a non-deviation affidavit from the owner/builder — declaring the construction will follow the sanctioned drawings. They are part of the filing dossier we prepare; you sign, we draft them in the authority\u2019s prescribed format.'
+      answer: 'Rajasthan’s building approval procedure requires statutory affidavits — including an affidavit from the architect and a non-deviation affidavit from the owner/builder — declaring the construction will follow the sanctioned drawings. They are part of the filing dossier we prepare; you sign, we draft them in the authority’s prescribed format.'
     },
     {
       question: 'Is a Vastu-compliant plan required for ADA building plan approval?',
       answer: 'No. ADA and Nagar Nigam scrutiny checks setbacks, ground coverage, FAR, height and parking — Vastu is not on the statutory checklist. A Vastu-aligned plan is fully sanctionable as long as orientations and zoning respect the byelaws, which is how we design them: Vastu within the rules, never against them.'
     },
     {
-      question: 'How is \u201cnaksha pass\u201d different from a completion certificate?',
-      answer: '\u201cNaksha pass\u201d is the approval to build — sanctioned drawings issued by ADA or Nagar Nigam before construction starts. A completion certificate is issued after construction, confirming the building was built per the sanctioned drawings, and is certified by an architect or chartered engineer. We handle both ends: the sanction filing and the chartered engineer completion certification.'
+      question: 'How is “naksha pass” different from a completion certificate?',
+      answer: '“Naksha pass” is the approval to build — sanctioned drawings issued by ADA or Nagar Nigam before construction starts. A completion certificate is issued after construction, confirming the building was built per the sanctioned drawings, and is certified by an architect or chartered engineer. We handle both ends: the sanction filing and the chartered engineer completion certification.'
     }
   ];
 
@@ -246,7 +246,7 @@ export function PlanApprovalAjmerPage({ onOpenConsultation }: PlanApprovalAjmerP
             Building Plan Approval in Ajmer
           </h1>
           <p className="text-base sm:text-lg text-stone-700 leading-relaxed font-sans pt-1">
-            Design Plus Architects, Ajmer, prepare and file complete building plan approval dossiers for the Ajmer Development Authority and Ajmer Nagar Nigam — sanction drawings, setback and FAR calculations, structural stability certificates and all statutory forms. Our studio\u2019s sanction sets are drawn by the same team that designs your home, so approvals move without the drawing errors that stall Ajmer filings.
+            Design Plus Architects, Ajmer, prepare and file complete building plan approval dossiers for the Ajmer Development Authority and Ajmer Nagar Nigam — sanction drawings, setback and FAR calculations, structural stability certificates and all statutory forms. Our studio’s sanction sets are drawn by the same team that designs your home, so approvals move without the drawing errors that stall Ajmer filings.
           </p>
           <div className="flex flex-wrap gap-3 pt-3">
             <button
@@ -291,10 +291,10 @@ export function PlanApprovalAjmerPage({ onOpenConsultation }: PlanApprovalAjmerP
             Approval Coverage
           </div>
           <h2 className="font-editorial text-2xl sm:text-3xl text-stone-950 font-medium">
-            Sanction Filing Across Ajmer\u2019s Jurisdictions
+            Sanction Filing Across Ajmer’s Jurisdictions
           </h2>
           <p className="text-sm text-stone-700 leading-relaxed font-sans">
-            Ajmer\u2019s building permissions split between two authorities. We handle both — plus what comes after sanction.
+            Ajmer’s building permissions split between two authorities. We handle both — plus what comes after sanction.
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -320,7 +320,7 @@ export function PlanApprovalAjmerPage({ onOpenConsultation }: PlanApprovalAjmerP
                 Which authority approves building plans in Ajmer?
               </h2>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed font-sans">
-                It depends on your plot\u2019s location. Plots in ADA-notified areas — Vaishali Nagar, Panchsheel Nagar, colonies along Foy Sagar Road and newer sectors — require Ajmer Development Authority sanction. Plots in the older city need Ajmer Nagar Nigam permission. A plot\u2019s jurisdiction is confirmed from its allotment or registry documents, which we verify before drawing a single line.
+                It depends on your plot’s location. Plots in ADA-notified areas — Vaishali Nagar, Panchsheel Nagar, colonies along Foy Sagar Road and newer sectors — require Ajmer Development Authority sanction. Plots in the older city need Ajmer Nagar Nigam permission. A plot’s jurisdiction is confirmed from its allotment or registry documents, which we verify before drawing a single line.
               </p>
             </div>
 
@@ -338,7 +338,7 @@ export function PlanApprovalAjmerPage({ onOpenConsultation }: PlanApprovalAjmerP
                 How long does ADA plan approval take in Ajmer?
               </h2>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed font-sans">
-                A clean residential filing typically takes four to eight weeks from submission to sanction, depending on the authority\u2019s scrutiny queue and whether queries arise. Drawings with setback or FAR violations get trapped in objection cycles that stretch for months — which is why our sanction sets are byelaw-checked before filing rather than corrected after objections.
+                A clean residential filing typically takes four to eight weeks from submission to sanction, depending on the authority’s scrutiny queue and whether queries arise. Drawings with setback or FAR violations get trapped in objection cycles that stretch for months — which is why our sanction sets are byelaw-checked before filing rather than corrected after objections.
               </p>
             </div>
 
@@ -409,7 +409,7 @@ export function PlanApprovalAjmerPage({ onOpenConsultation }: PlanApprovalAjmerP
                 <span>Honest Warning</span>
               </div>
               <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
-                Agents who promise \u201Cguaranteed sanction in 7 days\u201D usually mean filing incomplete drawings that the ADA rejects — then charge you again for re-filing. Sanction timelines belong to the authority, not to any agent. What a competent studio guarantees is a byelaw-clean first filing, so the authority\u2019s clock starts on drawings that deserve approval.
+                Agents who promise “guaranteed sanction in 7 days” usually mean filing incomplete drawings that the ADA rejects — then charge you again for re-filing. Sanction timelines belong to the authority, not to any agent. What a competent studio guarantees is a byelaw-clean first filing, so the authority’s clock starts on drawings that deserve approval.
               </p>
             </div>
 

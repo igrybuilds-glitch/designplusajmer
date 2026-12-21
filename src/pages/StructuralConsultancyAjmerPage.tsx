@@ -45,7 +45,7 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
     },
     {
       service: 'Stability Certificates for ADA Filing',
-      includes: 'Chartered engineer\u2019s certification of structural safety for sanction, completion and regularisation dossiers.',
+      includes: 'Chartered engineer’s certification of structural safety for sanction, completion and regularisation dossiers.',
       whenNeeded: 'ADA/Nagar Nigam plan approval and completion-certificate applications.'
     },
     {
@@ -55,8 +55,8 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
     },
     {
       service: 'Third-Party Structural Vetting',
-      includes: 'Independent review of another engineer\u2019s drawings — steel quantities, detailing and code compliance checked line by line.',
-      whenNeeded: 'Before committing to a contractor\u2019s drawings or a high-value construction contract.'
+      includes: 'Independent review of another engineer’s drawings — steel quantities, detailing and code compliance checked line by line.',
+      whenNeeded: 'Before committing to a contractor’s drawings or a high-value construction contract.'
     }
   ];
 
@@ -64,7 +64,7 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
     {
       icon: Building2,
       title: 'Residential RCC Structures',
-      text: 'Houses, duplexes and apartment blocks engineered for Ajmer\u2019s soils — optimised steel placement that saves material without compromising safety.'
+      text: 'Houses, duplexes and apartment blocks engineered for Ajmer’s soils — optimised steel placement that saves material without compromising safety.'
     },
     {
       icon: Ruler,
@@ -98,7 +98,7 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
     },
     {
       question: 'When do I need a structural engineer for my house in Ajmer?',
-      answer: 'For any G+1 or taller construction, for houses on rocky or filled ground, when adding floors to an existing building, and whenever ADA sanction requires a stability certificate — which is standard. Even single-storey homes on Ajmer\u2019s variable soils benefit: proper footing design prevents the settlement cracks that plague under-engineered houses.'
+      answer: 'For any G+1 or taller construction, for houses on rocky or filled ground, when adding floors to an existing building, and whenever ADA sanction requires a stability certificate — which is standard. Even single-storey homes on Ajmer’s variable soils benefit: proper footing design prevents the settlement cracks that plague under-engineered houses.'
     },
     {
       question: 'How much does structural design cost per sq ft in Ajmer?',
@@ -106,11 +106,11 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
     },
     {
       question: 'What is a structural stability certificate for ADA approval?',
-      answer: 'It is a chartered engineer\u2019s written certification that the proposed (or existing) structure complies with safety codes and can bear its design loads. The ADA and Nagar Nigam require it with sanction and completion filings. Only a registered chartered engineer — like Er. Sudhir Soni at Design Plus — can legally issue it.'
+      answer: 'It is a chartered engineer’s written certification that the proposed (or existing) structure complies with safety codes and can bear its design loads. The ADA and Nagar Nigam require it with sanction and completion filings. Only a registered chartered engineer — like Er. Sudhir Soni at Design Plus — can legally issue it.'
     },
     {
       question: 'Can you audit a building I am planning to buy in Ajmer?',
-      answer: 'Yes. Pre-purchase structural audits are one of our most valuable services: we inspect foundations, framing, cracks, seepage and alterations, review any available drawings, and give you a written report on the building\u2019s condition and remaining life. It has saved several clients from buying structurally compromised properties.'
+      answer: 'Yes. Pre-purchase structural audits are one of our most valuable services: we inspect foundations, framing, cracks, seepage and alterations, review any available drawings, and give you a written report on the building’s condition and remaining life. It has saved several clients from buying structurally compromised properties.'
     },
     {
       question: 'My house has cracks. Do I need a structural audit?',
@@ -315,7 +315,7 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
                 When do I need a structural engineer for my house in Ajmer?
               </h2>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed font-sans">
-                You need one for any G+1 or taller construction, for houses on rocky or filled ground, when adding floors to an existing building, and whenever ADA sanction requires a stability certificate — which is standard practice. Even single-storey homes on Ajmer\u2019s variable soils benefit: proper footing design prevents the settlement cracks that plague under-engineered houses across the city.
+                You need one for any G+1 or taller construction, for houses on rocky or filled ground, when adding floors to an existing building, and whenever ADA sanction requires a stability certificate — which is standard practice. Even single-storey homes on Ajmer’s variable soils benefit: proper footing design prevents the settlement cracks that plague under-engineered houses across the city.
               </p>
             </div>
 
@@ -333,7 +333,7 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
                 What is a structural stability certificate for ADA approval?
               </h2>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed font-sans">
-                It is a chartered engineer\u2019s written certification that a proposed or existing structure complies with safety codes and can safely bear its design loads. The ADA and Nagar Nigam require it with sanction and completion filings. Only a registered chartered engineer — such as Er. Sudhir Soni at Design Plus — can legally issue it, which is why in-house chartered capability matters.
+                It is a chartered engineer’s written certification that a proposed or existing structure complies with safety codes and can safely bear its design loads. The ADA and Nagar Nigam require it with sanction and completion filings. Only a registered chartered engineer — such as Er. Sudhir Soni at Design Plus — can legally issue it, which is why in-house chartered capability matters.
               </p>
             </div>
 
@@ -373,7 +373,7 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
                 Ajmer Soil Reality
               </div>
               <p className="text-xs sm:text-sm text-stone-300 leading-relaxed">
-                Ajmer\u2019s ground is not one ground: hard metamorphic schist under Civil Lines and the Aravalli foothills, mixed rocky-sandy strata across newer sectors, and high water tables near Ana Sagar. Foundation design that ignores this — the standard contractor shortcut — is the root cause of most settlement cracks we are called to audit. Every Design Plus foundation starts from the soil test, never from habit.
+                Ajmer’s ground is not one ground: hard metamorphic schist under Civil Lines and the Aravalli foothills, mixed rocky-sandy strata across newer sectors, and high water tables near Ana Sagar. Foundation design that ignores this — the standard contractor shortcut — is the root cause of most settlement cracks we are called to audit. Every Design Plus foundation starts from the soil test, never from habit.
               </p>
             </div>
 
@@ -492,7 +492,7 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
             </h2>
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed">
               Rajeev Marg, Panchsheel Nagar studio · +91 79764 53090 · designplusajmer@gmail.com.
-              Bring your drawings, your soil report, or just your concern — we will give you an engineer\u2019s answer.
+              Bring your drawings, your soil report, or just your concern — we will give you an engineer’s answer.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">

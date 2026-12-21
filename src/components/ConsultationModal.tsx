@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { X, CheckCircle2, ArrowRight, Loader2, ShieldCheck, Phone } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/siteData';
-import { submitConsultationInquiry } from '../lib/firebase';
+import { loadFirebase } from '../lib/firebaseLazy';
 import { useAuth } from '../context/AuthContext';
 import { isValidIndianMobile, normalizeIndianMobile, PHONE_ERROR_MESSAGE } from '../lib/phone';
 
@@ -57,6 +57,7 @@ export function ConsultationModal({ isOpen, onClose, defaultService, itemId = 'h
 
     setSubmitting(true);
     try {
+      const { submitConsultationInquiry } = await loadFirebase();
       await submitConsultationInquiry({
         name: formData.name.trim(),
         email: formData.email.trim(),

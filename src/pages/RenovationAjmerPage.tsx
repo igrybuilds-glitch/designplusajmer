@@ -27,7 +27,7 @@ export function RenovationAjmerPage({ onOpenConsultation }: RenovationAjmerPageP
   const architectNeeded = [
     {
       title: 'Removing or shifting walls',
-      text: 'In Ajmer\u2019s older load-bearing homes (pre-2000), many \u201cwalls\u201d carry slabs. We verify with drawings or a site investigation before any demolition — a wrongly removed wall is a structural failure, not a design choice.'
+      text: 'In Ajmer’s older load-bearing homes (pre-2000), many “walls” carry slabs. We verify with drawings or a site investigation before any demolition — a wrongly removed wall is a structural failure, not a design choice.'
     },
     {
       title: 'Adding a floor or room',
@@ -70,14 +70,14 @@ export function RenovationAjmerPage({ onOpenConsultation }: RenovationAjmerPageP
     {
       icon: Wrench,
       title: 'MEP & Waterproofing Overhaul',
-      text: 'Rewiring, CPVC plumbing re-runs, bathroom waterproofing with flood testing, and terrace treatments built for Ajmer\u2019s monsoon bursts.'
+      text: 'Rewiring, CPVC plumbing re-runs, bathroom waterproofing with flood testing, and terrace treatments built for Ajmer’s monsoon bursts.'
     }
   ];
 
   const faqs = [
     {
       question: 'Do I really need an architect for a home renovation in Ajmer?',
-      answer: 'For cosmetic refreshes — paint, polish, soft furnishings — no. But the moment you touch walls, slabs, plumbing cores, facades or add a floor, you need one. Most renovation disasters we are called to fix began as \u201Cjust a contractor job\u201D where a load-bearing wall was cut or drainage was re-routed against slope. An architect\u2019s fee on a renovation is a fraction of the cost of fixing a structural mistake.'
+      answer: 'For cosmetic refreshes — paint, polish, soft furnishings — no. But the moment you touch walls, slabs, plumbing cores, facades or add a floor, you need one. Most renovation disasters we are called to fix began as “just a contractor job” where a load-bearing wall was cut or drainage was re-routed against slope. An architect’s fee on a renovation is a fraction of the cost of fixing a structural mistake.'
     },
     {
       question: 'What does home renovation cost per sq ft in Ajmer?',
@@ -179,8 +179,8 @@ export function RenovationAjmerPage({ onOpenConsultation }: RenovationAjmerPageP
           </h1>
           <p className="text-base sm:text-lg text-stone-700 leading-relaxed font-sans pt-1">
             Renovation done right starts with what you cannot see. We audit your structure first —
-            then re-plan, re-face and re-fit your home with an architect\u2019s drawings and an
-            engineer\u2019s sign-off, executed in dust-controlled phases while you live around the work.
+            then re-plan, re-face and re-fit your home with an architect’s drawings and an
+            engineer’s sign-off, executed in dust-controlled phases while you live around the work.
           </p>
           <div className="flex flex-wrap gap-3 pt-3">
             <button
@@ -391,7 +391,7 @@ export function RenovationAjmerPage({ onOpenConsultation }: RenovationAjmerPageP
               Test Before You Invest
             </span>
             <h2 className="font-editorial text-2xl sm:text-4xl text-white font-normal leading-tight">
-              Know Your Home\u2019s Health Before You Renovate
+              Know Your Home’s Health Before You Renovate
             </h2>
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed">
               Rajeev Marg, Panchsheel Nagar studio · +91 79764 53090 · designplusajmer@gmail.com.

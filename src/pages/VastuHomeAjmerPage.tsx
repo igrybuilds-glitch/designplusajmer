@@ -45,8 +45,8 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
     },
     {
       direction: 'North-West (Vayavya)',
-      idealUse: 'Guest bedroom, children\u2019s room',
-      notes: 'Air element zone — suited to guest rooms and daughters\u2019 bedrooms; good for attached toilets.'
+      idealUse: 'Guest bedroom, children’s room',
+      notes: 'Air element zone — suited to guest rooms and daughters’ bedrooms; good for attached toilets.'
     },
     {
       direction: 'Centre (Brahmasthan)',
@@ -59,7 +59,7 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
     {
       icon: DoorOpen,
       title: 'Plot-Facing & Entrance Analysis',
-      text: 'We study your plot\u2019s orientation — east, west, north or south facing — and place the entrance in the Vastu-appropriate pada of that face, balancing Shastra guidance with the street reality of Ajmer\u2019s colonies.'
+      text: 'We study your plot’s orientation — east, west, north or south facing — and place the entrance in the Vastu-appropriate pada of that face, balancing Shastra guidance with the street reality of Ajmer’s colonies.'
     },
     {
       icon: Compass,
@@ -79,7 +79,7 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
     {
       icon: Sun,
       title: 'Sun-Path Alignment',
-      text: 'Classical Vastu\u2019s directional wisdom overlaps remarkably with climate science — morning light in living spaces, heavy mass to the south-west. We design for both traditions at once.'
+      text: 'Classical Vastu’s directional wisdom overlaps remarkably with climate science — morning light in living spaces, heavy mass to the south-west. We design for both traditions at once.'
     },
     {
       icon: Home,
@@ -91,11 +91,11 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
   const faqs = [
     {
       question: 'Is Vastu really important when building a house in Ajmer?',
-      answer: 'For many Ajmer families it is non-negotiable — and practically, Vastu\u2019s directional logic (morning light in living areas, kitchens away from the prayer zone, heavy mass to the south-west) produces genuinely comfortable homes. We treat Vastu as a design input alongside structure, byelaws and climate, never as an afterthought.'
+      answer: 'For many Ajmer families it is non-negotiable — and practically, Vastu’s directional logic (morning light in living areas, kitchens away from the prayer zone, heavy mass to the south-west) produces genuinely comfortable homes. We treat Vastu as a design input alongside structure, byelaws and climate, never as an afterthought.'
     },
     {
       question: 'My plot faces west. Can it still be Vastu-compliant?',
-      answer: 'Yes. Every plot facing has Vastu-appropriate entrance padas and zoning solutions — west-facing plots are extremely common in Ajmer\u2019s grid colonies. We place the entrance in the correct pada of the west face and zone rooms around it. No plot facing is \u201Cbad\u201D; only poorly zoned plans are.'
+      answer: 'Yes. Every plot facing has Vastu-appropriate entrance padas and zoning solutions — west-facing plots are extremely common in Ajmer’s grid colonies. We place the entrance in the correct pada of the west face and zone rooms around it. No plot facing is “bad”; only poorly zoned plans are.'
     },
     {
       question: 'Do Vastu homes cost more to build in Ajmer?',
@@ -103,7 +103,7 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
     },
     {
       question: 'Can you fix Vastu defects in my existing Ajmer home?',
-      answer: 'In most cases, yes. We audit the home\u2019s directional layout, identify defects (kitchen in the north-east, entrance in an inauspicious pada, toilets in the Brahmasthan), and propose corrections ordered by impact — room re-zoning first, then entrance shifts, then non-structural remedies. Demolition is the last resort, not the first suggestion.'
+      answer: 'In most cases, yes. We audit the home’s directional layout, identify defects (kitchen in the north-east, entrance in an inauspicious pada, toilets in the Brahmasthan), and propose corrections ordered by impact — room re-zoning first, then entrance shifts, then non-structural remedies. Demolition is the last resort, not the first suggestion.'
     },
     {
       question: 'Does Vastu affect ADA building plan approval in Ajmer?',
@@ -295,7 +295,7 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
                 What is Vastu-compliant home design?
               </h2>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed font-sans">
-                Vastu-compliant home design plans a house according to Vastu Shastra\u2019s directional principles: the entrance in an auspicious pada of the plot face, rooms zoned by the five elements — kitchen south-east, master bedroom south-west, pooja north-east — and the central Brahmasthan kept open. At Design Plus, this zoning is drawn into the architectural plan from the first sketch, reconciled with ADA byelaws and structural logic.
+                Vastu-compliant home design plans a house according to Vastu Shastra’s directional principles: the entrance in an auspicious pada of the plot face, rooms zoned by the five elements — kitchen south-east, master bedroom south-west, pooja north-east — and the central Brahmasthan kept open. At Design Plus, this zoning is drawn into the architectural plan from the first sketch, reconciled with ADA byelaws and structural logic.
               </p>
             </div>
 
@@ -313,7 +313,7 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
                 Which direction should my house face in Ajmer for Vastu?
               </h2>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed font-sans">
-                East and north facings are traditionally preferred, but every facing — including the very common west and south facings in Ajmer\u2019s grid colonies — has Vastu-correct entrance padas and workable zoning. What matters is not the facing but the plan: entrance placement within the face, and room zoning around it. We analyse your specific plot rather than applying a generic rule.
+                East and north facings are traditionally preferred, but every facing — including the very common west and south facings in Ajmer’s grid colonies — has Vastu-correct entrance padas and workable zoning. What matters is not the facing but the plan: entrance placement within the face, and room zoning around it. We analyse your specific plot rather than applying a generic rule.
               </p>
             </div>
 
@@ -322,7 +322,7 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
                 Do you correct Vastu defects in existing Ajmer homes?
               </h2>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed font-sans">
-                Yes. We audit your home\u2019s directional layout against Vastu principles, identify defects — kitchen in the north-east, entrance in an inauspicious pada, toilets over the Brahmasthan — and propose corrections in order of impact: room re-zoning first, entrance adjustments next, then non-structural remedies like mirrors, colours and pyramids. Demolition is recommended only when nothing else resolves a major defect.
+                Yes. We audit your home’s directional layout against Vastu principles, identify defects — kitchen in the north-east, entrance in an inauspicious pada, toilets over the Brahmasthan — and propose corrections in order of impact: room re-zoning first, entrance adjustments next, then non-structural remedies like mirrors, colours and pyramids. Demolition is recommended only when nothing else resolves a major defect.
               </p>
             </div>
 
@@ -355,7 +355,7 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
                 </table>
               </div>
               <p className="text-[11px] text-stone-500 font-sans">
-                Reference zoning only — final placement depends on your plot\u2019s facing, dimensions and ADA setback envelope, resolved in your custom plan.
+                Reference zoning only — final placement depends on your plot’s facing, dimensions and ADA setback envelope, resolved in your custom plan.
               </p>
             </div>
 

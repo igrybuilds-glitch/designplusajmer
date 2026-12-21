@@ -141,7 +141,7 @@ export function ArchitectFeesAjmerPage({ onOpenConsultation }: ArchitectFeesAjme
     },
     {
       question: 'What is the Council of Architecture scale of charges for an individual house?',
-      answer: 'The Council of Architecture\u2019s published scale of charges sets 7.5% of the cost of works as the professional fee for an individual house, covering architectural design, structural drawings, working drawings and periodic supervision. In practice, most Indian architects quote between 5% and 15% of project cost, or a per-square-foot rate — our Ajmer residential work typically falls between ₹35 and ₹85 per sq ft of built-up area depending on scope.'
+      answer: 'The Council of Architecture’s published scale of charges sets 7.5% of the cost of works as the professional fee for an individual house, covering architectural design, structural drawings, working drawings and periodic supervision. In practice, most Indian architects quote between 5% and 15% of project cost, or a per-square-foot rate — our Ajmer residential work typically falls between ₹35 and ₹85 per sq ft of built-up area depending on scope.'
     },
     {
       question: 'घर का नक्शा बनवाने पर इंजीनियर या आर्किटेक्ट कितना रुपया लेता है?',

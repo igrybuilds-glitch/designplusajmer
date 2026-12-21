@@ -31,12 +31,12 @@ export function InteriorDesignerAjmerPage({ onOpenConsultation }: InteriorDesign
     {
       icon: Sofa,
       title: 'Living Rooms & Family Spaces',
-      text: 'TV walls, seating layouts tuned to your family\u2019s habits, false ceilings with layered 2700K lighting, and storage that disappears into the architecture of homes across Ajmer.'
+      text: 'TV walls, seating layouts tuned to your family’s habits, false ceilings with layered 2700K lighting, and storage that disappears into the architecture of homes across Ajmer.'
     },
     {
       icon: ChefHat,
       title: 'Modular Kitchens',
-      text: 'Work-triangle planning, tall units, chimney and hob coordination, granite or quartz counters, and utility balconies — kitchens designed for Indian cooking loads and Ajmer\u2019s hard water.'
+      text: 'Work-triangle planning, tall units, chimney and hob coordination, granite or quartz counters, and utility balconies — kitchens designed for Indian cooking loads and Ajmer’s hard water.'
     },
     {
       icon: BedDouble,
@@ -56,7 +56,7 @@ export function InteriorDesignerAjmerPage({ onOpenConsultation }: InteriorDesign
     {
       icon: Palette,
       title: 'Material & Colour Curation',
-      text: 'Marble, veneer, laminate, fabric and paint palettes selected for Ajmer\u2019s dust and heat — finishes that look rich on day one and still look rich in year five.'
+      text: 'Marble, veneer, laminate, fabric and paint palettes selected for Ajmer’s dust and heat — finishes that look rich on day one and still look rich in year five.'
     }
   ];
 
@@ -88,7 +88,7 @@ export function InteriorDesignerAjmerPage({ onOpenConsultation }: InteriorDesign
     },
     {
       item: 'Material & BOQ Schedules',
-      covers: 'Itemised material specifications with quantities, so vendor quotations in Ajmer\u2019s market can be compared like-for-like.',
+      covers: 'Itemised material specifications with quantities, so vendor quotations in Ajmer’s market can be compared like-for-like.',
       stage: 'Execution'
     }
   ];
@@ -111,8 +111,8 @@ export function InteriorDesignerAjmerPage({ onOpenConsultation }: InteriorDesign
       answer: 'Yes. For clients who follow Vastu, we align room functions, bed and stove orientations, mirror and water-element placements with Vastu principles during the layout stage — coordinated with the architectural Vastu zoning already set for the home.'
     },
     {
-      question: 'Which materials work best for Ajmer\u2019s climate?',
-      answer: 'Ajmer\u2019s heat and dust reward low-maintenance choices: quartz over marble in kitchens, matte laminates over high-gloss in dusty zones, and solid wood or quality plywood over MDF for joinery longevity. We specify materials with local availability and serviceability in mind — a beautiful material you cannot repair locally is a liability.'
+      question: 'Which materials work best for Ajmer’s climate?',
+      answer: 'Ajmer’s heat and dust reward low-maintenance choices: quartz over marble in kitchens, matte laminates over high-gloss in dusty zones, and solid wood or quality plywood over MDF for joinery longevity. We specify materials with local availability and serviceability in mind — a beautiful material you cannot repair locally is a liability.'
     },
     {
       question: 'How involved do I need to be during the interior project?',
@@ -120,7 +120,7 @@ export function InteriorDesignerAjmerPage({ onOpenConsultation }: InteriorDesign
     },
     {
       question: 'Who is the best interior designer in Ajmer for a home?',
-      answer: 'Judge on scope you can verify: 3D designs you approve before work begins, a room-by-room written quotation, and one team answerable for both design and execution. Design Plus has designed homes in Ajmer since 2004 and handles interiors the same way — designed in-house, executed under the studio\u2019s supervision, and quoted per room before a single panel is cut.'
+      answer: 'Judge on scope you can verify: 3D designs you approve before work begins, a room-by-room written quotation, and one team answerable for both design and execution. Design Plus has designed homes in Ajmer since 2004 and handles interiors the same way — designed in-house, executed under the studio’s supervision, and quoted per room before a single panel is cut.'
     },
     {
       question: 'Do you design interiors for flats and apartments in Ajmer?',
@@ -307,7 +307,7 @@ export function InteriorDesignerAjmerPage({ onOpenConsultation }: InteriorDesign
                 What does an interior designer in Ajmer do?
               </h2>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed font-sans">
-                An interior designer in Ajmer plans how your rooms look, feel and function: space layouts, furniture placement, 3D room views, false ceilings, lighting design, modular kitchens, wardrobes and material selection. At Design Plus, interiors are backed by joinery working drawings and coordinated with the building\u2019s structure — so designs are beautiful on the render and buildable on site.
+                An interior designer in Ajmer plans how your rooms look, feel and function: space layouts, furniture placement, 3D room views, false ceilings, lighting design, modular kitchens, wardrobes and material selection. At Design Plus, interiors are backed by joinery working drawings and coordinated with the building’s structure — so designs are beautiful on the render and buildable on site.
               </p>
             </div>
 

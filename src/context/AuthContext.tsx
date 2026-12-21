@@ -1,7 +1,10 @@
 import React, { createContext, useContext, useEffect, useState } from "react";
-import { User, onAuthStateChanged } from "firebase/auth";
-import { collection, query, where, onSnapshot } from "firebase/firestore";
-import { auth, db, signInWithGoogle, loginAsGuest, logOut, toggleSaveProject } from "../lib/firebase";
+import type { User } from "firebase/auth";
+import { loadFirebase } from "../lib/firebaseLazy";
+// PERF (2026-12-21): Firebase SDK loads lazily via loadFirebase() instead of
+// static imports. Static imports pulled the ~991KB admin-panel chunk (which
+// contained Firebase) into modulepreload on every public page. Behaviour is
+// unchanged; auth state resolves a tick later, `loading` covers the gap.
 
 export interface SavedProjectItem {
   id: string;
@@ -46,12 +49,32 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [userInquiries, setUserInquiries] = useState<InquiryItem[]>([]);
 
   useEffect(() => {
-    const unsubscribeAuth = onAuthStateChanged(auth, (currentUser) => {
-      setUser(currentUser);
-      setLoading(false);
-    });
-
-    return () => unsubscribeAuth();
+    let unsubscribeAuth: (() => void) | undefined;
+    let cancelled = false;
+    // Defer the Firebase download until the browser is idle so it never
+    // competes with first paint/LCP on public pages. Sign-in actions call
+    // loadFirebase() directly and are not delayed.
+    const start = () => loadFirebase()
+      .then((fb) => {
+        if (cancelled) return;
+        unsubscribeAuth = fb.onAuthStateChanged(fb.auth, (currentUser) => {
+          setUser(currentUser);
+          setLoading(false);
+        });
+      })
+      .catch((err) => {
+        console.warn("Firebase load notice:", err);
+        if (!cancelled) setLoading(false);
+      });
+    const idleId = typeof window.requestIdleCallback === "function"
+      ? window.requestIdleCallback(start, { timeout: 3000 })
+      : window.setTimeout(start, 1500);
+    return () => {
+      cancelled = true;
+      if (typeof window.cancelIdleCallback === "function") window.cancelIdleCallback(idleId as number);
+      else window.clearTimeout(idleId as number);
+      unsubscribeAuth?.();
+    };
   }, []);
 
   // Listen to user's saved projects
@@ -61,22 +84,29 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       return;
     }
 
-    const q = query(
-      collection(db, "saved_projects"),
-      where("userId", "==", user.uid)
-    );
-
-    const unsubscribe = onSnapshot(q, (snapshot) => {
+    let unsubscribe: (() => void) | undefined;
+    let cancelled = false;
+    loadFirebase().then((fb) => {
+      if (cancelled) return;
+      const q = fb.query(
+        fb.collection(fb.db, "saved_projects"),
+        fb.where("userId", "==", user.uid)
+      );
+      unsubscribe = fb.onSnapshot(q, (snapshot) => {
       const items: SavedProjectItem[] = [];
       snapshot.forEach((doc) => {
         items.push({ id: doc.id, ...doc.data() } as SavedProjectItem);
       });
-      setSavedProjects(items);
-    }, (error) => {
-      console.warn("Saved projects snapshot notice:", error);
-    });
+        setSavedProjects(items);
+      }, (error) => {
+        console.warn("Saved projects snapshot notice:", error);
+      });
+    }).catch((err) => console.warn("Firebase load notice:", err));
 
-    return () => unsubscribe();
+    return () => {
+      cancelled = true;
+      unsubscribe?.();
+    };
   }, [user]);
 
   // Listen to user's inquiries
@@ -86,36 +116,46 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       return;
     }
 
-    const q = query(
-      collection(db, "inquiries"),
-      where("userId", "==", user.uid)
-    );
-
-    const unsubscribe = onSnapshot(q, (snapshot) => {
+    let unsubscribe: (() => void) | undefined;
+    let cancelled = false;
+    loadFirebase().then((fb) => {
+      if (cancelled) return;
+      const q = fb.query(
+        fb.collection(fb.db, "inquiries"),
+        fb.where("userId", "==", user.uid)
+      );
+      unsubscribe = fb.onSnapshot(q, (snapshot) => {
       const items: InquiryItem[] = [];
       snapshot.forEach((doc) => {
         items.push({ id: doc.id, ...doc.data() } as InquiryItem);
       });
       // Sort newest first
       items.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
-      setUserInquiries(items);
-    }, (error) => {
-      console.warn("Inquiries snapshot notice:", error);
-    });
+        setUserInquiries(items);
+      }, (error) => {
+        console.warn("Inquiries snapshot notice:", error);
+      });
+    }).catch((err) => console.warn("Firebase load notice:", err));
 
-    return () => unsubscribe();
+    return () => {
+      cancelled = true;
+      unsubscribe?.();
+    };
   }, [user]);
 
   const signInGoogle = async () => {
-    return await signInWithGoogle();
+    const fb = await loadFirebase();
+    return await fb.signInWithGoogle();
   };
 
   const signInGuest = async () => {
-    return await loginAsGuest();
+    const fb = await loadFirebase();
+    return await fb.loginAsGuest();
   };
 
   const signOutUser = async () => {
-    await logOut();
+    const fb = await loadFirebase();
+    await fb.logOut();
   };
 
   const toggleBookmark = async (project: { id: string; title: string; category: string; imageUrl?: string }) => {
@@ -123,9 +163,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       // Prompt sign in
       const loggedUser = await signInGoogle();
       if (!loggedUser) return false;
-      return await toggleSaveProject(loggedUser.uid, project);
+      const fb = await loadFirebase();
+      return await fb.toggleSaveProject(loggedUser.uid, project);
     }
-    return await toggleSaveProject(user.uid, project);
+    const fb = await loadFirebase();
+    return await fb.toggleSaveProject(user.uid, project);
   };
 
   const isBookmarked = (projectId: string) => {

@@ -31,6 +31,10 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  # Restrict CORS to our own origin (2026-12-21 pentest fix; was ACAO: *).
+  # All site assets/forms are same-origin; Firebase APIs set their own CORS.
+  Access-Control-Allow-Origin: https://www.designplusajmer.co.in
+  Vary: Origin
 
 # Cache static assets aggressively (added 2026-10-08 performance fix).
 # Vite hashes asset filenames, so immutable caching is safe.

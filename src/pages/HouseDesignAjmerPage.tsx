@@ -62,7 +62,7 @@ export function HouseDesignAjmerPage({ onOpenConsultation }: HouseDesignAjmerPag
     {
       icon: Home,
       title: 'Independent Houses & Villas',
-      text: 'Single and multi-storey family homes for Ajmer plots — from compact 900 sq ft urban plots to large corner villas — planned around your family\u2019s daily routine, not a template.'
+      text: 'Single and multi-storey family homes for Ajmer plots — from compact 900 sq ft urban plots to large corner villas — planned around your family’s daily routine, not a template.'
     },
     {
       icon: Compass,
@@ -77,7 +77,7 @@ export function HouseDesignAjmerPage({ onOpenConsultation }: HouseDesignAjmerPag
     {
       icon: Layers,
       title: 'Farmhouses & Weekend Homes',
-      text: 'Designs for plots towards Pushkar Road and the Aravalli foothills — landscape-first layouts, verandas, and passive cooling for Ajmer\u2019s summers.'
+      text: 'Designs for plots towards Pushkar Road and the Aravalli foothills — landscape-first layouts, verandas, and passive cooling for Ajmer’s summers.'
     },
     {
       icon: PenTool,
@@ -110,7 +110,7 @@ export function HouseDesignAjmerPage({ onOpenConsultation }: HouseDesignAjmerPag
     },
     {
       question: 'Is soil testing part of house design in Ajmer?',
-      answer: 'Soil testing is strongly recommended and we arrange it through trusted labs in Ajmer. Ajmer\u2019s ground varies from hard Aravalli schist in Civil Lines to softer strata near Ana Sagar — the foundation design, and therefore the safety and cost of your structure, depends directly on the soil bearing capacity report.'
+      answer: 'Soil testing is strongly recommended and we arrange it through trusted labs in Ajmer. Ajmer’s ground varies from hard Aravalli schist in Civil Lines to softer strata near Ana Sagar — the foundation design, and therefore the safety and cost of your structure, depends directly on the soil bearing capacity report.'
     },
     {
       question: 'How many design revisions do I get?',
@@ -126,7 +126,7 @@ export function HouseDesignAjmerPage({ onOpenConsultation }: HouseDesignAjmerPag
     },
     {
       question: 'What drawings does an architect give for a house plan in Ajmer?',
-      answer: 'A complete house-plan set includes 2D floor plans for every level with furniture layouts, a photorealistic 3D front elevation, working drawings (sections, door-window schedules, electrical and plumbing layouts), chartered structural RCC drawings with bar bending schedules, and the ADA or Nagar Nigam sanction drawing dossier. If someone offers only a \u201cfloor plan\u201d, that is a sketch — not a design.'
+      answer: 'A complete house-plan set includes 2D floor plans for every level with furniture layouts, a photorealistic 3D front elevation, working drawings (sections, door-window schedules, electrical and plumbing layouts), chartered structural RCC drawings with bar bending schedules, and the ADA or Nagar Nigam sanction drawing dossier. If someone offers only a “floor plan”, that is a sketch — not a design.'
     },
     {
       question: 'Is a Vastu-compliant plan required for ADA building plan approval?',
@@ -138,7 +138,7 @@ export function HouseDesignAjmerPage({ onOpenConsultation }: HouseDesignAjmerPag
     },
     {
       question: 'Why does in-house structural design matter?',
-      answer: 'Because a design is only as good as the structure beneath it. Ajmer\u2019s ground changes from street to street, so foundations are sized from a soil test and the structure is engineered for earthquake resistance before building starts — not corrected on site afterwards. Having the structural engineer inside the same practice as the architect means the design you approved is the structure you get.'
+      answer: 'Because a design is only as good as the structure beneath it. Ajmer’s ground changes from street to street, so foundations are sized from a soil test and the structure is engineered for earthquake resistance before building starts — not corrected on site afterwards. Having the structural engineer inside the same practice as the architect means the design you approved is the structure you get.'
     },
     {
       question: 'How do I start with an architect in Ajmer?',
@@ -336,7 +336,7 @@ export function HouseDesignAjmerPage({ onOpenConsultation }: HouseDesignAjmerPag
             What Our House Design Service in Ajmer Covers
           </h2>
           <p className="text-sm text-stone-700 leading-relaxed font-sans">
-            From the first site visit to the final sanction drawing, one studio owns your home\u2019s design. Here is everything a Design Plus house design engagement includes for Ajmer plots.
+            From the first site visit to the final sanction drawing, one studio owns your home’s design. Here is everything a Design Plus house design engagement includes for Ajmer plots.
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

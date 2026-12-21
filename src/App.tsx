@@ -5,11 +5,8 @@ import { Navbar } from './components/Navbar';
 import { OfferBar, isDiwaliOfferActive, OFFER_BAR_PADDING_CLASS } from './components/OfferBar';
 import { Footer } from './components/Footer';
 import { ScrollToTop } from './components/ScrollToTop';
-import { ConsultationModal } from './components/ConsultationModal';
 import { CookieConsent } from './components/CookieConsent';
 import { AuthProvider } from './context/AuthContext';
-import { AdminAuthProvider } from './context/AdminAuthContext';
-import { ClientAuthDrawer } from './components/ClientAuthDrawer';
 
 // Direct First Paint Entry
 import { HomePage } from './pages/HomePage';
@@ -52,9 +49,16 @@ const ProductCategorySeoPage = lazy(() => import('./pages/ProductCategorySeoPage
 const ServiceGroupSeoPage = lazy(() => import('./pages/ServiceGroupSeoPage').then(m => ({ default: m.ServiceGroupSeoPage })));
 const PrivacyPolicyPage = lazy(() => import('./pages/PrivacyPolicyPage').then(m => ({ default: m.PrivacyPolicyPage })));
 
-// Admin CMS Components & Pages (Lazy loaded on demand to minimize homepage bundle weight)
-import { AdminProtectedRoute } from './components/admin/AdminProtectedRoute';
-import { AdminLayout } from './components/admin/AdminLayout';
+// Admin CMS shell + pages: ALL lazy (2026-12-21 perf fix). Static imports
+// here previously forced Vite to modulepreload the ~991KB admin-panel chunk
+// on every public page. AdminShell carries AdminAuthProvider +
+// AdminProtectedRoute + AdminLayout; it loads only on /admin routes.
+// Modals/drawers lazy + mount-on-first-open (2026-12-21 perf fix): their
+// code stays out of the public entry chunk until a visitor opens them.
+const ConsultationModal = lazy(() => import('./components/ConsultationModal').then(m => ({ default: m.ConsultationModal })));
+const ClientAuthDrawer = lazy(() => import('./components/ClientAuthDrawer').then(m => ({ default: m.ClientAuthDrawer })));
+const AdminShell = lazy(() => import('./components/admin/AdminShell').then(m => ({ default: m.AdminShell })));
+const AdminLoginShell = lazy(() => import('./components/admin/AdminShell').then(m => ({ default: m.AdminLoginShell })));
 import { usePageviewTracker } from './hooks/usePageviewTracker';
 const AdminLoginPage = lazy(() => import('./pages/admin/AdminLoginPage').then(m => ({ default: m.AdminLoginPage })));
 const AdminDashboardPage = lazy(() => import('./pages/admin/AdminDashboardPage').then(m => ({ default: m.AdminDashboardPage })));
@@ -118,13 +122,15 @@ function AppContent() {
     };
   }, []);
 
-  const openConsultation = () => setIsConsultationOpen(true);
+  const [consultationMounted, setConsultationMounted] = useState(false);
+  const [clientPortalMounted, setClientPortalMounted] = useState(false);
+  const openConsultation = () => { setConsultationMounted(true); setIsConsultationOpen(true); };
   const closeConsultation = () => setIsConsultationOpen(false);
 
   const openAiStudio = () => setIsAiStudioOpen(true);
   const closeAiStudio = () => setIsAiStudioOpen(false);
 
-  const openClientPortal = () => setIsClientPortalOpen(true);
+  const openClientPortal = () => { setClientPortalMounted(true); setIsClientPortalOpen(true); };
   const closeClientPortal = () => setIsClientPortalOpen(false);
 
   return (
@@ -226,16 +232,12 @@ function AppContent() {
           {/* PRIVATE ADMIN CMS PORTAL                                  */}
           {/* ========================================================= */}
           {/* Public Login Route */}
-          <Route path="/admin/login" element={<AdminLoginPage />} />
+          <Route path="/admin/login" element={<AdminLoginShell><AdminLoginPage /></AdminLoginShell>} />
 
           {/* Protected Admin CMS Shell with Basic Editorial Layout */}
           <Route 
             path="/admin" 
-            element={
-              <AdminProtectedRoute>
-                <AdminLayout />
-              </AdminProtectedRoute>
-            }
+            element={<AdminShell />}
           >
             <Route index element={<Navigate to="/admin/dashboard" replace />} />
             <Route path="dashboard" element={<AdminDashboardPage />} />
@@ -270,14 +272,18 @@ function AppContent() {
 
       {/* Global Drawers & Modals */}
       {!isAdminRoute && (
-        <>
-          <ConsultationModal isOpen={isConsultationOpen} onClose={closeConsultation} />
-          <ClientAuthDrawer 
-            isOpen={isClientPortalOpen} 
-            onClose={closeClientPortal} 
-            onOpenConsultation={openConsultation} 
-          />
-        </>
+        <Suspense fallback={null}>
+          {consultationMounted && (
+            <ConsultationModal isOpen={isConsultationOpen} onClose={closeConsultation} />
+          )}
+          {clientPortalMounted && (
+            <ClientAuthDrawer
+              isOpen={isClientPortalOpen}
+              onClose={closeClientPortal}
+              onOpenConsultation={openConsultation}
+            />
+          )}
+        </Suspense>
       )}
     </div>
   );
@@ -286,13 +292,11 @@ function AppContent() {
 export default function App() {
   return (
     <AuthProvider>
-      <AdminAuthProvider>
-        <BrowserRouter>
-          <ScrollToTop />
-          <OpeningReveal />
-          <AppContent />
-        </BrowserRouter>
-      </AdminAuthProvider>
+      <BrowserRouter>
+        <ScrollToTop />
+        <OpeningReveal />
+        <AppContent />
+      </BrowserRouter>
     </AuthProvider>
   );
 }

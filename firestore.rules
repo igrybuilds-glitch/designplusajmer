@@ -92,14 +92,18 @@ service cloud.firestore {
 
     // Messages / Leads (public can submit, only admins can view or edit)
     match /messages/{messageId} {
-      allow create: if request.resource.data.name is string 
-                    && request.resource.data.message is string;
+      allow create: if request.resource.data.name is string
+                    && request.resource.data.name.size() <= 200
+                    && request.resource.data.message is string
+                    && request.resource.data.message.size() <= 5000;
       allow read, update, delete: if hasAdminClaim() || isAllowlistedAdmin();
     }
 
     // User Profiles
     match /users/{userId} {
-      allow read: if isAuthenticated();
+      // Tightened 2026-12-21 (pentest audit): was readable by ANY
+      // authenticated user. App only reads/writes its own profile doc.
+      allow read: if isOwner(userId) || hasAdminClaim() || isAllowlistedAdmin();
       allow write: if isOwner(userId) || hasAdminClaim() || isAllowlistedAdmin();
     }
 
@@ -112,7 +116,12 @@ service cloud.firestore {
 
     // Public Inquiries
     match /inquiries/{inquiryId} {
-      allow create: if true;
+      // Tightened 2026-12-21: was create-if-true (unbounded spam). Public
+      // consultation form still works; payload must look like an inquiry.
+      allow create: if request.resource.data.name is string
+                    && request.resource.data.name.size() <= 200
+                    && request.resource.data.phone is string
+                    && request.resource.data.phone.size() <= 20;
       allow read: if hasAdminClaim() || isAllowlistedAdmin() || (isAuthenticated() && resource.data.userId == request.auth.uid);
       allow update, delete: if hasAdminClaim() || isAllowlistedAdmin();
     }

@@ -30,7 +30,7 @@ export function ElevationDesignAjmerPage({ onOpenConsultation }: ElevationDesign
     {
       icon: Building2,
       title: 'Contemporary Minimal',
-      text: 'Clean lines, flat planes, concealed rainwater spouts and restrained material pairing — suited to Ajmer\u2019s newer sectors when paired with orientation-aware shading for west-facing walls.'
+      text: 'Clean lines, flat planes, concealed rainwater spouts and restrained material pairing — suited to Ajmer’s newer sectors when paired with orientation-aware shading for west-facing walls.'
     },
     {
       icon: Landmark,
@@ -62,7 +62,7 @@ export function ElevationDesignAjmerPage({ onOpenConsultation }: ElevationDesign
     },
     {
       item: 'Material & Colour Palette',
-      covers: 'Sandstone, paint, cladding, tile and metal specifications with shade codes sourced for availability in Ajmer\u2019s market.',
+      covers: 'Sandstone, paint, cladding, tile and metal specifications with shade codes sourced for availability in Ajmer’s market.',
       format: 'Schedule sheet'
     },
     {
@@ -97,7 +97,7 @@ export function ElevationDesignAjmerPage({ onOpenConsultation }: ElevationDesign
     },
     {
       question: 'Does elevation design consider Vastu in Ajmer?',
-      answer: 'Yes, when your project carries Vastu requirements. Entrance direction, projection placements and the five-element material balance are coordinated with the Vastu zoning already set in your floor plans — the facade reinforces the plan\u2019s orientation logic rather than contradicting it.'
+      answer: 'Yes, when your project carries Vastu requirements. Entrance direction, projection placements and the five-element material balance are coordinated with the Vastu zoning already set in your floor plans — the facade reinforces the plan’s orientation logic rather than contradicting it.'
     },
     {
       question: 'Do you design elevations for commercial buildings in Ajmer?',
@@ -105,7 +105,7 @@ export function ElevationDesignAjmerPage({ onOpenConsultation }: ElevationDesign
     },
     {
       question: 'Will the final house look exactly like the 3D render?',
-      answer: 'The 3D is built on your exact floor-plan dimensions and uses materials available in Ajmer\u2019s market, with contractor working details issued for every feature. Material shade variation and site craftsmanship affect the final result — which is why we stay available for a site review when cladding and finishing begin.'
+      answer: 'The 3D is built on your exact floor-plan dimensions and uses materials available in Ajmer’s market, with contractor working details issued for every feature. Material shade variation and site craftsmanship affect the final result — which is why we stay available for a site review when cladding and finishing begin.'
     }
   ];
 
@@ -249,7 +249,7 @@ export function ElevationDesignAjmerPage({ onOpenConsultation }: ElevationDesign
             Elevation Styles We Design for Ajmer Homes
           </h2>
           <p className="text-sm text-stone-700 leading-relaxed font-sans">
-            Every style below is adapted to Ajmer\u2019s desert climate and Aravalli setting — thermal comfort first, aesthetics built on top of it.
+            Every style below is adapted to Ajmer’s desert climate and Aravalli setting — thermal comfort first, aesthetics built on top of it.
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -275,7 +275,7 @@ export function ElevationDesignAjmerPage({ onOpenConsultation }: ElevationDesign
                 What is 3D elevation design for a house?
               </h2>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed font-sans">
-                3D elevation design is a photorealistic visualisation of your home\u2019s exterior — the front facade with exact proportions, materials, colours, stone cladding, balcony screens and lighting, modelled on your approved floor plan. It lets you see the finished house before construction begins, so cladding, window sizes and facade details are decided on paper, not corrected expensively on site.
+                3D elevation design is a photorealistic visualisation of your home’s exterior — the front facade with exact proportions, materials, colours, stone cladding, balcony screens and lighting, modelled on your approved floor plan. It lets you see the finished house before construction begins, so cladding, window sizes and facade details are decided on paper, not corrected expensively on site.
               </p>
             </div>
 
@@ -290,7 +290,7 @@ export function ElevationDesignAjmerPage({ onOpenConsultation }: ElevationDesign
 
             <div className="space-y-3">
               <h2 className="font-editorial text-2xl sm:text-3xl text-stone-950 font-medium">
-                Which elevation styles suit Ajmer\u2019s climate and architecture?
+                Which elevation styles suit Ajmer’s climate and architecture?
               </h2>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed font-sans">
                 Ajmer homes suit facades that respect both Rajasthani heritage and the Aravalli desert climate: sandstone cladding for thermal mass, jharokha-style shaded balconies, deep sunshades over west-facing windows, and light-coloured finishes that reflect heat. Contemporary minimal facades work too, but they need orientation-aware shading — a west-facing glass box without shading overheats every summer afternoon.
@@ -302,7 +302,7 @@ export function ElevationDesignAjmerPage({ onOpenConsultation }: ElevationDesign
                 Can you redesign the elevation of my existing house in Ajmer?
               </h2>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed font-sans">
-                Yes. Facade-only redesigns are common in Ajmer\u2019s older colonies — we measure your existing structure, check which walls and projections can carry new cladding loads, and deliver a photorealistic 3D elevation with material and lighting schedules. Structural safety comes first: Er. Sudhir Soni reviews every added projection, stone panel and cantilever for load capacity before approval.
+                Yes. Facade-only redesigns are common in Ajmer’s older colonies — we measure your existing structure, check which walls and projections can carry new cladding loads, and deliver a photorealistic 3D elevation with material and lighting schedules. Structural safety comes first: Er. Sudhir Soni reviews every added projection, stone panel and cantilever for load capacity before approval.
               </p>
             </div>
 
@@ -343,7 +343,7 @@ export function ElevationDesignAjmerPage({ onOpenConsultation }: ElevationDesign
                 <span>Ajmer Climate Note</span>
               </div>
               <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
-                Ajmer\u2019s summer sun hits west and south-west facades hardest from March to June. We orient major glazing away from these faces or shade it with calculated overhangs and jaali screens, and specify light-coloured, high-thermal-mass finishes — so your elevation looks striking without turning the rooms behind it into ovens.
+                Ajmer’s summer sun hits west and south-west facades hardest from March to June. We orient major glazing away from these faces or shade it with calculated overhangs and jaali screens, and specify light-coloured, high-thermal-mass finishes — so your elevation looks striking without turning the rooms behind it into ovens.
               </p>
             </div>
 

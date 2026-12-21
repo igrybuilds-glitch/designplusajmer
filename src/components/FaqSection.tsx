@@ -57,7 +57,7 @@ export function FaqSection({
     >
       {/* FAQPage JSON-LD — mirrors the visible accordion 1:1.
           `<` is escaped so answer text can never break out of the script block. */}
-      <script type="application/ld+json">{JSON.stringify(faqSchema).replace(/</g, '\\u003c')}</script>
+      <script type="application/ld+json">{JSON.stringify(faqSchema).replace(/</g, '\<')}</script>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <p className={`text-[11px] font-mono uppercase tracking-[0.25em] font-semibold mb-3 ${dark ? 'text-[#C97B47]' : 'text-[#99522A]'}`}>
           {eyebrow}
