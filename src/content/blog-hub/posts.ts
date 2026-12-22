@@ -12419,6 +12419,96 @@ In 2026, budget roughly ₹300–500 per sq ft for grey-structure labour and ₹
 
 Design Plus designs and engineers houses across Ajmer and Rajasthan with architecture and structural engineering under one roof, so drawings, estimates and labour scopes are checked against each other before work starts. [Book a site consultation](/contact) with your plot size and floor plan, and we will help you read contractor quotes line by line — including what each rate quietly leaves out.`,
   },
+  {
+    slug: '3bhk-interior-design-cost-india',
+    seoTitle: "3BHK Interior Design Cost in India 2026",
+    title: "3BHK Interior Design Cost in India (2026): Budget, Mid-Range and Premium, Line by Line",
+    description: "3BHK interior design cost in India 2026: budget, mid-range and premium totals line by line, with GST, design fees, timelines and exclusions explained.",
+    date: '2026-12-22',
+    category: 'Guides',
+    image: '/images/blog/interior-design-cost-per-sqft-ajmer.jpg',
+    faqs: [
+      { question: "How much does 3BHK interior design cost in India in 2026?", answer: "For a 3BHK of about 1,450 sq ft carpet area, published 2026 line-by-line estimates put the works at ₹6.6–11.3 lakh budget, ₹11.8–19.2 lakh mid-range and ₹21–31 lakh or more premium, before GST. With design fee, contingency and 18% GST, expect roughly ₹8.5–16 lakh, ₹15–28 lakh and ₹27 lakh upwards." },
+      { question: "What is the 3BHK interior design cost per sq ft in India?", answer: "All-in, including design fee, contingency and GST, published 2026 estimates work out to about ₹590–1,120 per sq ft of carpet area at budget level, ₹1,060–1,910 mid-range and ₹1,890–3,120 premium. Always check whether a quoted rate uses carpet area or the larger saleable area, and whether GST sits inside it." },
+      { question: "Can I do a full 3BHK interior for ₹10 lakh?", answer: "Yes, for a focused scope: a laminate modular kitchen, three wardrobes and a TV unit is what published essentials packages cover at roughly ₹7–12 lakh in several cities. A finished home at that price — painting, electrical, ceilings, furniture and GST included — means something significant is excluded, so read the exclusions first." },
+      { question: "Which part of a 3BHK interior costs the most?", answer: "The modular kitchen is usually the single largest line, at ₹2.5–4 lakh in a mid-range 3BHK, followed by the three wardrobes together at ₹2.7–3.6 lakh. Kitchen, wardrobes and false ceiling together take roughly 60% of the budget in published breakdowns, so material and hardware choices there move the total most." },
+      { question: "How long does a 3BHK interior take to complete?", answer: "Factory-made modular work is typically quoted at 45–65 days after final design sign-off, longer for complex work, while on-site carpentry runs 75–120 days. Add design finalisation, civil work such as bathroom tiling, and society working-hour limits, and published guides put a full 3BHK at three to five months end to end." },
+      { question: "Is GST included in 3BHK interior design quotations?", answer: "Often not. A turnkey interior is a works contract taxed at 18% GST, and a separate design fee also attracts 18%. Many package prices are quoted before GST, so the payable amount can be lakhs higher than the headline figure. Insist GST appears as its own separate line in every quotation you compare." }
+    ],
+    content: `Ask five interior firms for the 3BHK interior design cost in India and you can easily hear ₹9 lakh, ₹16 lakh, ₹24 lakh and ₹35 lakh for what sounds like the same flat. None of those numbers is necessarily a lie. Each one is probably buying a different scope — woodwork only or a finished home, laminate or veneer, GST inside or outside, carpet area or saleable area. A 3BHK is where this gap hurts most, because three bedrooms mean three wardrobes, two or three bathrooms and a bigger kitchen, so every excluded line is a large one. This guide prices a 3BHK the way a good quotation does: room by room, tier by tier, with the extras named.
+
+**Short answer:** For a 3BHK of about 1,450 sq ft carpet area, published 2026 line-by-line estimates put the works at roughly ₹6.6–11.3 lakh at budget level, ₹11.8–19.2 lakh mid-range and ₹21–31 lakh or more premium, before GST. Add a design fee, a contingency and 18% GST and the amount you actually pay is closer to ₹8.5–16 lakh, ₹15–28 lakh and ₹27 lakh upwards.
+
+## 3BHK interior design cost in India 2026: the three tiers
+
+Two independent 2026 breakdowns, read for this guide, describe the same market from different ends. One builds a 1,450 sq ft carpet-area flat line by line from figures published by NoBroker, Design Cafe, HomeLane and Asian Paints during 2026. The other prices a 1,200–1,500 sq ft flat in tier-2 cities such as Indore, Bhopal, Jaipur and Lucknow, and puts most of its clients at ₹10–18 lakh for a mid-range finish, with metros running 15–25% higher, mostly on labour and transport. Ajmer families should read the tier-2 table as the closer bracket — but treat both as planning ranges, not quotes for your flat.
+
+| Finish level | Works, before GST (1,450 sq ft carpet) | With design fee, contingency and 18% GST | All-in per sq ft of carpet area |
+|---|---|---|---|
+| Budget | ₹6.6–11.3 lakh | About ₹8.5–16 lakh | About ₹590–1,120 |
+| Mid-range | ₹11.8–19.2 lakh | About ₹15–28 lakh | About ₹1,060–1,910 |
+| Premium | ₹21–31 lakh and up | About ₹27–45 lakh | About ₹1,890–3,120 |
+
+The all-in row assumes a design fee of 5–12% of the works and a contingency of 5–10%, with GST at 18% on the lot. That is the first lesson of 3BHK pricing: the works total and the payable total are different numbers, and a quotation that shows only the first is flattering itself by several lakh. The second lesson is area. Always work from carpet area — the floor you actually furnish — because carpet area is typically only about 65–75% of the super built-up figure in a builder's brochure, so the same project produces a very different per-sq-ft rate depending on which area the firm chooses to divide by.
+
+## Room by room: where a 3BHK budget actually goes
+
+A per-sq-ft rate is a sanity check, not a price, because a 3BHK adds a bedroom and floor area, not a second kitchen. The honest method is the bill of quantities: each line priced the way it is actually measured. A 2026 cost-breakdown walkthrough by InteriorMaata makes the same point from the designer's side — insist on a BOQ, and be suspicious of "free design", because that fee is usually hidden inside the execution cost instead.
+
+| Line | How it is priced | Budget (₹ lakh) | Mid-range (₹ lakh) | Premium (₹ lakh) |
+|---|---|---|---|---|
+| Modular kitchen | Per running foot of base and wall cabinets | 1.5–2.5 | 2.5–4 | 4–6 |
+| Wardrobes ×3, about 180 sq ft of shutter with lofts | Per sq ft of shutter face | 2.2–2.7 | 2.7–3.6 | 3.6–4.3 |
+| Living and dining: TV unit, crockery, foyer storage | Per unit | 0.8–1.5 | 1.5–3 | 3.5–6 |
+| Beds, study and dressers | Per unit | 0–1 | 1.5–3 | 3–5 |
+| False ceiling | Per sq ft of ceiling covered | 0.2–0.35 | 0.5–0.7 | 1–1.2 |
+| Electrical and lighting | Per point, plus fittings | 0.5–0.9 | 0.9–1.5 | 1.5–2.5 |
+| Painting, about 4,300 sq ft of wall and ceiling | Per sq ft painted | 0.6–0.95 | 0.8–1.2 | 1.2–1.9 |
+| Bathrooms (2 budget/mid, 3 premium) | Per bathroom | 0.8–1.4 | 1.4–2.2 | 3.3–4.5 |
+| **Total works, before GST** | | **6.6–11.3** | **11.8–19.2** | **21–31 and up** |
+
+The tier-2 room table tells a consistent story with slightly different scope: a mid-range modular kitchen at ₹2–3.5 lakh, master bedroom ₹1.5–2.5 lakh, second bedroom ₹1.2–1.9 lakh, third bedroom ₹1–1.7 lakh, living room ₹1.2–2.2 lakh, false ceiling across all rooms ₹1.2–1.8 lakh, and a woodwork-and-finishes total of ₹11.45–18.5 lakh. Where the two tables differ, scope is usually the reason — one counts beds and study units, the other may not. Our [2BHK interior design cost](/blog/2bhk-interior-design-cost-india) guide shows the same line-by-line method on a smaller flat, which is useful if you are choosing between the two sizes.
+
+## The big three: kitchen, wardrobes and false ceiling
+
+About 60% of a 3BHK interior budget goes to three items, so this is where you save or overspend. The **modular kitchen** is the single largest line: published Pune figures run from ₹1.5–2 lakh for a laminate kitchen to ₹3–4 lakh and more for glass or PU shutters with a quartz top, and the countertop, chimney and hob are often listed separately — ask, every time. Our [modular kitchen cost per sq ft](/blog/modular-kitchen-cost-per-sq-ft-india) guide breaks that line down by running foot and material.
+
+**Wardrobes** are priced per sq ft of shutter face, lofts included. Three bedrooms usually mean 20–26 running feet of wardrobe; one worked example assumes an 8 ft wardrobe in the master bedroom and 6 ft units in the other two, each 9 ft high with its loft, giving about 180 sq ft of shutter. Laminate wardrobes are published around ₹1,200–1,800 per sq ft of shutter, acrylic or veneer ₹2,000–3,000, and glass or PU ₹3,500 or more; lofts add 15–20%, and sliding shutters cost more than hinged ones while losing a little depth. See our [wardrobe design and cost](/blog/wardrobe-design-bedroom-india-cost) guide before you fix sizes.
+
+**False ceiling** is priced per sq ft of ceiling covered, not per sq ft of flat. Gypsum runs about ₹75–110 per sq ft for a plain peripheral design and ₹120–200 for layered designs with coves, and most 3BHK flats cover 700–1,000 sq ft of ceiling. Skipping the bedrooms and keeping the ceiling in the living and dining rooms alone saves ₹30,000–50,000 in published estimates, without most families noticing.
+
+## What moves the price up or down
+
+Two 3BHK flats of the same size can differ by ₹10 lakh. The levers, in order of impact: **carcass material** — MDF or particle board is cheapest, commercial plywood next, BWR plywood the sensible mid, BWP or marine ply the top, and plywood grade alone shifts a wardrobe price by 25–40%. **Shutter finish** — laminate is the base, acrylic adds 30–50%, veneer with polish 60–100%, and PU paint or back-painted glass sits in the premium band. **Hardware** — soft-close hinges, tandem drawers and corner units from known brands can add ₹40,000–1 lakh across a flat, and this is the one place cutting rarely pays. **Quantity of woodwork** — every extra running foot of storage costs money, so decide what you actually store before drawing. **Site condition** — a new builder flat with level walls is cheaper than an old flat needing plaster patching, rewiring and plumbing shifts. And **city** — one 2026 comparison puts the same 3BHK at ₹15–40 lakh in Mumbai and ₹8–20 lakh in Chennai, with design sources noting city alone moves the same design by 10–20%.
+
+## The extras most quotations leave out
+
+The quoted 3BHK interior design cost is rarely the final cost. Loose furniture — sofa, dining set, beds, mattresses, chairs — adds ₹1.5–6 lakh. Curtains, blinds and rods add ₹40,000–1.5 lakh. Kitchen appliances such as chimney, hob and built-in oven add ₹30,000–1.5 lakh. Countertops and backsplash add ₹25,000–90,000 if they are not inside the kitchen quote. Deep cleaning and debris removal run ₹8,000–20,000, society charges for lift use and material entry ₹5,000–25,000 in gated complexes, and a design fee hired separately from the contractor ₹30,000–1.5 lakh. Together, items outside a woodwork quote commonly add 20–40% — which is how a ₹12 lakh headline becomes a ₹16 lakh home. Package prices deserve the same scrutiny: published essentials packages — modular kitchen, standard wardrobes, a basic TV unit, minimal false ceiling — sit around ₹7–12 lakh, and painting, electrical, bathrooms and furniture often sit outside them. Compare a package with the first three lines of the table above, not with the total.
+
+## GST, design fees, timeline and payments
+
+A turnkey interior, where the firm supplies materials and fits them into your flat, is a works contract taxed at 18% GST, and a separate design fee also attracts 18%. On a mid-range example, GST alone can be about ₹3.2 lakh, so a pre-GST headline is not a small omission. A separate design fee is commonly 5–12% of the works. On timeline, factory-made modular work is typically quoted at 45–65 days from final design to handover, 75–90 days for complex work, while on-site carpentry runs 75–120 days; civil work such as bathroom tiling adds three to four weeks, and counting design finalisation and society limits, published guides put a full 3BHK at three to five months end to end. A sensible payment schedule is 10% on design, 40% on material order, 40% on installation start and 10% after the snag list is cleared — anyone asking for most of the money upfront is transferring their cash-flow problem to you.
+
+## How to cut cost without it showing
+
+If the budget is tight, cut in this order: false ceiling in the living and dining only, not the bedrooms; laminate shutters with one acrylic or veneer accent per room instead of acrylic everywhere, which published guides put at a 20–30% saving on woodwork; fewer, taller wardrobes with lofts rather than many small units, for the same storage with less hardware; paint with one wallpaper wall instead of panelling in bedrooms; and loose furniture bought over six months rather than all at handover. What not to cut: hinges and drawer channels, plywood grade in the kitchen and bathrooms, waterproofing under any wet area, and wiring quality — in a 3BHK there is simply more of each to fail expensively. Fix the kitchen and the master wardrobe at mid grade first; everything else can be upgraded later, and those two cannot be redone without tearing the room apart. If you are in Ajmer, our [interior designer in Ajmer](/blog/interior-designer-in-ajmer) guide explains how a local studio scopes this work.
+
+## Frequently asked questions
+
+**How much does 3BHK interior design cost in India in 2026?** For a 3BHK of about 1,450 sq ft carpet area, published 2026 line-by-line estimates put the works at ₹6.6–11.3 lakh budget, ₹11.8–19.2 lakh mid-range and ₹21–31 lakh or more premium, before GST. With design fee, contingency and 18% GST, expect roughly ₹8.5–16 lakh, ₹15–28 lakh and ₹27 lakh upwards.
+
+**What is the 3BHK interior design cost per sq ft in India?** All-in, including design fee, contingency and GST, published 2026 estimates work out to about ₹590–1,120 per sq ft of carpet area at budget level, ₹1,060–1,910 mid-range and ₹1,890–3,120 premium. Always check whether a quoted rate uses carpet area or the larger saleable area, and whether GST sits inside it.
+
+**Can I do a full 3BHK interior for ₹10 lakh?** Yes, for a focused scope: a laminate modular kitchen, three wardrobes and a TV unit is what published essentials packages cover at roughly ₹7–12 lakh in several cities. A finished home at that price — painting, electrical, ceilings, furniture and GST included — means something significant is excluded, so read the exclusions first.
+
+**Which part of a 3BHK interior costs the most?** The modular kitchen is usually the single largest line, at ₹2.5–4 lakh in a mid-range 3BHK, followed by the three wardrobes together at ₹2.7–3.6 lakh. Kitchen, wardrobes and false ceiling together take roughly 60% of the budget in published breakdowns, so material and hardware choices there move the total most.
+
+**How long does a 3BHK interior take to complete?** Factory-made modular work is typically quoted at 45–65 days after final design sign-off, longer for complex work, while on-site carpentry runs 75–120 days. Add design finalisation, civil work such as bathroom tiling, and society working-hour limits, and published guides put a full 3BHK at three to five months end to end.
+
+**Is GST included in 3BHK interior design quotations?** Often not. A turnkey interior is a works contract taxed at 18% GST, and a separate design fee also attracts 18%. Many package prices are quoted before GST, so the payable amount can be lakhs higher than the headline figure. Insist GST appears as its own separate line in every quotation you compare.
+
+Design Plus designs and executes home interiors across Ajmer and Rajasthan with architecture and structural engineering under one roof, so the kitchen, wardrobes, ceiling and electrical plan are checked against each other before a single board is cut. [Book a site consultation](/contact) and bring your floor plan and carpet area — we will price your 3BHK line by line, with GST and exclusions in writing, so you can compare it honestly with any other quote.`,
+  },
 ];
 
 export function getBlogHubPost(slug: string): BlogHubPost | undefined {
