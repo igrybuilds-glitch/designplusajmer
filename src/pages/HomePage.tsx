@@ -79,7 +79,7 @@ export function HomePage({ onOpenConsultation }: HomePageProps) {
     sameAs: [
       'https://www.facebook.com/share/19cizaeGBa/',
       'https://www.instagram.com/architectsdesignplus/',
-      'https://play.google.com/store/apps/details?id=com.justdial.search&hl=en_IN&gl=US'
+      'https://www.justdial.com/Ajmer/Design-Plus-Architects-and-Structural-Consultants-Near-Railway-Station-Ajmer-Ho/9999PX145-X145-130314120045-W3P4_BZDET'
     ],
     /*
      * LIVE RATING VALUES (JustDial / Client Audits):

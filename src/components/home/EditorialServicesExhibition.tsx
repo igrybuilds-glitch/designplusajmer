@@ -145,11 +145,15 @@ export function EditorialServicesExhibition({ onOpenConsultation }: EditorialSer
             House designs, building plans, structural safety checks, interiors and construction support — everything your project needs, in Ajmer and across Rajasthan.
           </p>
           <p className="text-sm sm:text-base text-[#F4F0E8] font-sans font-light max-w-2xl leading-relaxed">
-            Still comparing firms? Start with our guide to the{' '}
-            <Link to="/blog/top-10-architects-in-ajmer/" className="text-[#FBE3BC] underline decoration-[#B86B38]/50 underline-offset-4 hover:text-white hover:decoration-white transition-colors font-medium">
-              best architects in Ajmer — how to choose
+            Still comparing firms? See how the{' '}
+            <Link to="/best-architects-ajmer-comparison/" className="text-[#FBE3BC] underline decoration-[#B86B38]/50 underline-offset-4 hover:text-white hover:decoration-white transition-colors font-medium">
+              best architects in Ajmer
             </Link>{' '}
-            before you look at the disciplines below.
+            compare side by side, or start with our{' '}
+            <Link to="/blog/top-10-architects-in-ajmer/" className="text-[#FBE3BC] underline decoration-[#B86B38]/50 underline-offset-4 hover:text-white hover:decoration-white transition-colors font-medium">
+              top 10 architects in Ajmer
+            </Link>{' '}
+            guide before you look at the disciplines below.
           </p>
         </div>
 

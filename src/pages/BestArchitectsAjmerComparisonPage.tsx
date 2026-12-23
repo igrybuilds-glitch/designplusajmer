@@ -218,7 +218,7 @@ export function BestArchitectsAjmerComparisonPage({ onOpenConsultation }: BestAr
     sameAs: [
       'https://www.facebook.com/share/19cizaeGBa/',
       'https://www.instagram.com/architectsdesignplus/',
-      'https://play.google.com/store/apps/details?id=com.justdial.search&hl=en_IN&gl=US'
+      'https://www.justdial.com/Ajmer/Design-Plus-Architects-and-Structural-Consultants-Near-Railway-Station-Ajmer-Ho/9999PX145-X145-130314120045-W3P4_BZDET'
     ],
     // Matches the visible short-answer block below (Google Business Profile).
     aggregateRating: {
@@ -590,6 +590,16 @@ export function BestArchitectsAjmerComparisonPage({ onOpenConsultation }: BestAr
               <li>
                 <Link to="/architect-fees-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
                   Architect Fees in Ajmer
+                </Link>
+              </li>
+              <li>
+                <Link to="/blog/best-architect-in-ajmer-checklist/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                  Best architect in Ajmer — 7-point checklist
+                </Link>
+              </li>
+              <li>
+                <Link to="/hinglish-faq-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                  Ajmer me best architect kaun hai? (Hinglish guide)
                 </Link>
               </li>
               <li>

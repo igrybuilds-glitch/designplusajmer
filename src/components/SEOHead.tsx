@@ -70,7 +70,7 @@ export const HOMEPAGE_ARCHITECT_SCHEMA = {
   sameAs: [
     'https://www.facebook.com/share/19cizaeGBa/',
     'https://www.instagram.com/architectsdesignplus/',
-    'https://play.google.com/store/apps/details?id=com.justdial.search&hl=en_IN&gl=US'
+    'https://www.justdial.com/Ajmer/Design-Plus-Architects-and-Structural-Consultants-Near-Railway-Station-Ajmer-Ho/9999PX145-X145-130314120045-W3P4_BZDET'
   ],
   aggregateRating: {
     '@type': 'AggregateRating',
@@ -182,17 +182,20 @@ export function SEOHead({
     }
     canonicalEl.setAttribute('href', resolvedCanonical);
 
-    // Prevent duplicate schema blocks between index.html and dynamic pages
+    // Prevent duplicate schema blocks between index.html and dynamic pages:
+    // whenever this page emits its own JSON-LD (homepage included — HomePage
+    // passes its richer entity schema), the static index.html block is
+    // disabled so the #architect-business entity appears exactly once.
+    // Pages with no schema of their own keep the static block as fallback.
     const staticSchema = document.getElementById('static-schema');
     if (staticSchema) {
-      if (pathname !== '/') {
-        staticSchema.setAttribute('type', 'application/json-disabled');
-      } else {
-        staticSchema.setAttribute('type', 'application/ld+json');
-      }
+      staticSchema.setAttribute(
+        'type',
+        effectiveSchema ? 'application/json-disabled' : 'application/ld+json'
+      );
     }
 
-  }, [title, description, keywords, image, pathname, resolvedCanonical, type, noindex]);
+  }, [title, description, keywords, image, pathname, resolvedCanonical, type, noindex, Boolean(effectiveSchema)]);
 
   // NOTE: <title>/<meta>/<link> head tags are written ONLY by the useEffect
   // above (single imperative writer: updates index.html's tags in place).

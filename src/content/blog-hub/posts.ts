@@ -28,7 +28,7 @@ export const BLOG_HUB_POSTS: BlogHubPost[] = [
     category: 'Rankings',
     featured: true,
     image: '/images/blog/top-10-architects-in-ajmer.jpg',
-    content: `Finding the right architect in Ajmer isn't just about who has the glossiest brochure. It's about who shows up on site, who understands Rajasthan's climate and soil, and who delivers drawings your contractor can actually build from. We ranked Ajmer's best-known architecture studios on real signals \u2014 client ratings, years in business, and range of services \u2014 so you don't have to guess.
+    content: `Finding the right architect in Ajmer isn't just about who has the glossiest brochure. It's about who shows up on site, who understands Rajasthan's climate and soil, and who delivers drawings your contractor can actually build from. We ranked Ajmer's best-known architecture studios on real signals \u2014 client ratings, years in business, and range of services \u2014 so you don't have to guess. For a head-to-head view of the shortlist, see our [best architects in Ajmer](/best-architects-ajmer-comparison/) comparison of five firms side by side.
 
 ## 1. Design Plus \u2014 Architects & Structural Consultants, Ajmer
 
@@ -1022,7 +1022,7 @@ When you visit, look past the façade: damp patches (waterproofing), summer indo
 ## FAQ
 
 **Who is the best architect in Ajmer?**
-There is no official ranking. The best architect for your project clears all seven checks above. Evaluate 2–3 firms against this checklist rather than trusting directory rankings — and compare with our [2026 ranking of Ajmer firms](/blog/top-10-architects-in-ajmer) as a starting shortlist.
+There is no official ranking. The best architect for your project clears all seven checks above. Evaluate 2–3 firms against this checklist rather than trusting directory rankings — and compare with our [best architects in Ajmer](/best-architects-ajmer-comparison/) comparison and [2026 ranking of Ajmer firms](/blog/top-10-architects-in-ajmer/) as a starting shortlist.
 
 **How much does an architect charge in Ajmer in 2026?**
 Typically 4–7% of construction cost for custom homes, or a milestone-linked lump sum. Flat "full drawing set" quotes under ₹30,000 almost always exclude structural coordination and supervision — where the costly failures originate.

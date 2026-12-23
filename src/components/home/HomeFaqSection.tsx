@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Plus } from 'lucide-react';
 import { HOME_FAQS } from '../../data/homeFaq';
 
@@ -111,6 +112,16 @@ export function HomeFaqSection() {
               );
             })}
           </div>
+          <p className="mt-8 text-sm text-stone-600 leading-relaxed">
+            Choosing a firm? Use our{' '}
+            <Link to="/blog/best-architect-in-ajmer-checklist/" className="text-[#99522A] underline decoration-[#B86B38]/40 underline-offset-4 hover:decoration-[#B86B38] font-medium">
+              7-point checklist for the best architect in Ajmer
+            </Link>
+            , or read the same answers in simple Hinglish:{' '}
+            <Link to="/hinglish-faq-ajmer/" className="text-[#99522A] underline decoration-[#B86B38]/40 underline-offset-4 hover:decoration-[#B86B38] font-medium">
+              Ajmer me best architect kaun hai?
+            </Link>
+          </p>
         </div>
 
       </div>

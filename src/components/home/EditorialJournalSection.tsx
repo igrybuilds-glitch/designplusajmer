@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, BookOpen, Clock, Calendar } from 'lucide-react';
-import { BLOG_ARTICLES } from '../../data/blog';
+import { FEATURED_BLOG_GUIDES } from '../../data/featuredBlogGuides';
 
 export function EditorialJournalSection() {
-  const articles = BLOG_ARTICLES.slice(0, 3);
+  const articles = FEATURED_BLOG_GUIDES.slice(0, 3);
 
   return (
     <section 
@@ -48,13 +48,13 @@ export function EditorialJournalSection() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {articles.map((article) => (
             <Link
-              key={article.id}
-              to={`/blog/${article.slug}`}
+              key={article.slug}
+              to={`/blog/${article.slug}/`}
               className="group bg-black/70 backdrop-blur-md rounded-2xl overflow-hidden border border-white/20 shadow-xl hover:border-[#B86B38] transition-all duration-300 flex flex-col justify-between"
             >
               <div className="relative aspect-[16/10] w-full overflow-hidden bg-black">
                 <img
-                  src={article.featuredImage || article.image || 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80'}
+                  src={article.image}
                   alt={article.title}
                   loading="lazy"
                   className="w-full h-full object-cover filter grayscale-[15%] group-hover:scale-105 transition-transform duration-700"
@@ -70,18 +70,18 @@ export function EditorialJournalSection() {
                   <div className="flex items-center gap-4 text-[10px] font-mono text-[#F4F0E8]">
                     <span className="flex items-center gap-1">
                       <Calendar className="w-3 h-3 text-[#B86B38]" />
-                      {article.date || article.publishedAt}
+                      {article.date}
                     </span>
                     <span className="flex items-center gap-1">
                       <Clock className="w-3 h-3 text-[#B86B38]" />
-                      {article.readTime || '5 min read'}
+                      Guide
                     </span>
                   </div>
                   <h3 className="font-editorial text-xl sm:text-2xl text-white group-hover:text-[#B86B38] transition-colors leading-snug">
                     {article.title}
                   </h3>
                   <p className="text-xs sm:text-sm text-[#F4F0E8] font-sans line-clamp-2">
-                    {article.excerpt}
+                    {article.description}
                   </p>
                 </div>
 

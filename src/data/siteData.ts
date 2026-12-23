@@ -16,7 +16,7 @@ export const BUSINESS_INFO = {
   ],
   googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Designplus+Architects+and+Structural+Consultants+Panchsheel+Nagar+Ajmer+Rajasthan',
   socials: {
-    justdial: 'https://play.google.com/store/apps/details?id=com.justdial.search&hl=en_IN&gl=US',
+    justdial: 'https://www.justdial.com/Ajmer/Design-Plus-Architects-and-Structural-Consultants-Near-Railway-Station-Ajmer-Ho/9999PX145-X145-130314120045-W3P4_BZDET',
     facebook: 'https://www.facebook.com/share/19cizaeGBa/',
     instagram: 'https://www.instagram.com/architectsdesignplus/'
   }

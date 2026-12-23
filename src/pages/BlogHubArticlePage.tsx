@@ -47,6 +47,7 @@ export default function BlogHubArticlePage() {
     description: post.description,
     datePublished: post.date,
     dateModified: post.updated || post.date,
+    ...(post.image ? { image: `${SITE_URL}${post.image}` } : {}),
     author: { '@type': 'Organization', name: 'Design Plus', url: SITE_URL },
     publisher: { '@type': 'Organization', name: 'Design Plus', url: SITE_URL },
     mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
@@ -70,6 +71,7 @@ export default function BlogHubArticlePage() {
         title={`${post.seoTitle || post.title} | Design Plus`}
         description={post.description}
         canonical={canonical}
+        image={post.image ? `${SITE_URL}${post.image}` : undefined}
         type="article"
         schema={faqSchema ? [articleSchema, faqSchema] : articleSchema}
       />

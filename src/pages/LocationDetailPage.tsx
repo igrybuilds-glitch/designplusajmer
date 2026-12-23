@@ -14,7 +14,7 @@ import {
 import { SEOHead } from '../components/SEOHead';
 import { LOCATIONS_SERVED, SERVICES } from '../data/siteData';
 import { getAllProjects } from '../data/projectsData';
-import { getAllBlogArticles } from '../data/blogData';
+import { FEATURED_BLOG_GUIDES } from '../data/featuredBlogGuides';
 
 interface LocationDetailPageProps {
   onOpenConsultation?: () => void;
@@ -117,7 +117,6 @@ export function LocationDetailPage({ onOpenConsultation }: LocationDetailPagePro
   }
 
   const allProjects = getAllProjects();
-  const allArticles = getAllBlogArticles();
 
   // Filter projects by this city/slug
   const cityProjects = allProjects.filter((p) =>
@@ -126,12 +125,10 @@ export function LocationDetailPage({ onOpenConsultation }: LocationDetailPagePro
     p.slug.includes(location.slug)
   );
 
-  // Filter blog articles relevant to this location
-  const cityArticles = allArticles.filter((a) =>
-    a.relatedLocations?.includes(location.slug) ||
-    a.category === location.slug ||
-    a.title.toLowerCase().includes(location.city.toLowerCase())
-  );
+  // Real blog-hub guides (curated list). The old data/blog.ts cards linked
+  // to slugs that do not exist in the blog hub (live 404s, audit 2026-12-23).
+  // Guides are Ajmer-specific, so only the Ajmer page shows them.
+  const cityArticles = location.slug === 'ajmer' ? FEATURED_BLOG_GUIDES : [];
 
   // Relevant services available in this location
   const relevantServices = SERVICES.slice(0, 4);
@@ -435,12 +432,8 @@ export function LocationDetailPage({ onOpenConsultation }: LocationDetailPagePro
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {cityArticles.map((article) => {
-              const imgSrc = typeof article.featuredImage === 'object' && article.featuredImage !== null
-                ? (article.featuredImage as { src?: string }).src
-                : (typeof article.featuredImage === 'string' ? article.featuredImage : (article.image || 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'));
-              const imgAlt = typeof article.featuredImage === 'object' && article.featuredImage !== null
-                ? ((article.featuredImage as { alt?: string }).alt || article.title)
-                : article.title;
+              const imgSrc = article.image;
+              const imgAlt = article.title;
 
               return (
                 <article
@@ -449,7 +442,7 @@ export function LocationDetailPage({ onOpenConsultation }: LocationDetailPagePro
                 >
                   <div>
                     <Link
-                      to={`/blog/${article.category}/${article.slug}`}
+                      to={`/blog/${article.slug}/`}
                       className="block aspect-16/10 bg-stone-200 overflow-hidden"
                     >
                       <img
@@ -466,18 +459,18 @@ export function LocationDetailPage({ onOpenConsultation }: LocationDetailPagePro
                         {article.category}
                       </div>
                       <h4 className="font-editorial text-xl text-stone-950 group-hover:text-amber-800 transition-colors font-medium">
-                        <Link to={`/blog/${article.category}/${article.slug}`}>
+                        <Link to={`/blog/${article.slug}/`}>
                           {article.title}
                         </Link>
                       </h4>
                       <p className="text-xs text-stone-600 line-clamp-2">
-                        {article.excerpt}
+                        {article.description}
                       </p>
                     </div>
                   </div>
                   <div className="p-5 pt-0">
                     <Link
-                      to={`/blog/${article.category}/${article.slug}`}
+                      to={`/blog/${article.slug}/`}
                       className="inline-flex items-center gap-1 text-xs font-semibold uppercase tracking-wider text-stone-900 group-hover:text-amber-800 pt-3 border-t border-stone-100 transition-colors"
                     >
                       <span>Read Guide</span>
