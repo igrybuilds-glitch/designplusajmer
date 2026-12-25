@@ -12702,6 +12702,107 @@ No published Ajmer-only rate card for sliding versus hinged wardrobes was found 
 
 Design Plus designs bedroom interiors across Ajmer and Rajasthan with architecture and structural engineering under one roof, so wardrobe depth, bed placement, walkway clearance and shutter type are settled on one measured drawing before fabrication. [Book a site consultation](/contact) and bring your room size and bed position — we will tell you honestly whether your room needs sliding panels or whether hinged shutters will serve you better for less, and quote both with hardware brands and GST in writing.`,
   },
+  {
+    slug: 'granite-vs-quartz-kitchen-countertop-india',
+    seoTitle: "Granite vs Quartz Kitchen Countertop in India 2026",
+    title: "Granite vs Quartz Kitchen Countertop in India (2026): Cost, Heat and Haldi Test",
+    description: "Granite vs quartz kitchen countertop in India 2026: cost per sq ft, heat, haldi stains, sealing and joints compared, with a zone-by-zone verdict.",
+    date: '2026-12-25',
+    category: 'Guides',
+    image: '/images/blog/interior-design-cost-per-sqft-ajmer.jpg',
+    faqs: [
+      { question: "Which is better, granite or quartz for a kitchen countertop in India?", answer: "Granite is the better default for most Indian kitchens: published 2026 guides put it at roughly half the cost of quartz, and it takes a hot kadhai or tawa directly. Quartz suits open, modern kitchens where even colour, whites or a marble look matter and a trivet will always be used." },
+      { question: "How much does a granite vs quartz kitchen countertop cost in India?", answer: "Design IRL's November 2026 guide puts granite at ₹250 to ₹400 per sq ft and quartz at ₹450 to ₹800, before GST. Studio Matrx's 2026 installed metro rates run higher for quartz, ₹400 to ₹1,000 for Indian brands, so compare complete written quotes on the same drawing." },
+      { question: "Can you put a hot pan on a quartz countertop?", answer: "No. Engineered quartz is about 93 per cent crushed quartz bound in resin, and that resin can soften around 150°C and discolour above it, while a tawa off a high flame can exceed 280°C. Keep a trivet beside the hob and use it every time; granite takes hot cookware directly." },
+      { question: "Does granite stain from haldi and oil?", answer: "Yes, if it is not sealed. Granite is porous, so turmeric, masala and oil can leave marks, especially on light-coloured slabs near the hob. Seal it when fitted and reseal every one to two years. Quartz is non-porous, so haldi and oil wipe off and it never needs sealing." },
+      { question: "How much extra does quartz cost for a 10 by 10 ft kitchen?", answer: "For a 10 by 10 ft L-shaped kitchen with 18 running ft of counter, Design IRL puts generic quartz at about ₹600 per running ft over granite, roughly ₹10,800 extra before GST. Branded quartz is a different matter, at about ₹4,000 per running ft, or roughly ₹72,000 extra." },
+      { question: "How long does a granite or quartz countertop last?", answer: "Published sources vary. Housegyan, cited by Design IRL, gives granite 20 to 30-plus years with sealing and quartz 15 to 25-plus years, while NoBroker gives granite 50-plus years with regular sealing and quartz 25 to 30-plus years with little maintenance. Either outlasts most kitchen joinery." }
+    ],
+    content: `Every granite vs quartz kitchen countertop in India decision comes down to two moments. The first is the showroom moment: a flawless white quartz slab, even colour, no speckle, looking like the kitchens in photographs. The second is the Tuesday-evening moment: a kadhai of hot oil, a tawa straight off the flame, haldi on the prep side, and somebody putting the hot vessel down without looking. Granite and quartz each win one of those moments outright. This guide compares them on published 2026 Indian rates — cost, heat, stains, sealing, joints and lifespan — so the extra money for quartz is spent where it genuinely earns its keep, and not where granite was already the better answer.
+
+**Short answer:** Granite is the practical default for most Indian kitchens — roughly half the cost of quartz in published 2026 guides, and it takes a hot tawa or pressure cooker directly. Quartz earns its premium in open or modern kitchens where even colour, pure whites or a marble look matter, haldi and oil must wipe off without sealing, and a trivet beside the hob will actually be used every time.
+
+## Granite vs quartz kitchen countertop in India: what each material is
+
+The names mislead. Granite is a natural igneous rock, quarried in states including Rajasthan, Karnataka, Andhra Pradesh and Tamil Nadu, then cut and polished into slabs, commonly 20 mm or 30 mm thick. Every slab differs, which is both its charm and its complication: the pattern you approve must be the pattern that arrives.
+
+Quartz on a kitchen quote is almost never pure quartz. It is engineered quartz: roughly 93 per cent crushed quartz crystal bound in about 7 per cent polyester resin and pigment, compacted into slabs. That one fact explains nearly every difference that follows. The resin fills every gap, so the surface is effectively non-porous and never needs sealing. The same resin is also the weak point under heat. Indian makers named in 2026 guides include Kalinga Stone, Pokarna and Specta, with Asian Granito also listed; imported names include Caesarstone and Silestone. A 15-minute Houme Interior Design video, "Best Kitchen Countertop / Kitchen Platform in India", works through granite, quartz and tile platforms in that order, and the mechanism worth copying is its sequence: durability and daily use first, looks second — because a countertop is a work surface that happens to be visible, not a showpiece that happens to be used.
+
+| Property | Granite | Engineered quartz |
+|---|---|---|
+| Composition | 100 per cent natural rock | About 93 per cent quartz, about 7 per cent resin |
+| Porosity | Porous; light colours more so | Effectively non-porous |
+| Sealing | At fitting, then every 1–2 years | Never |
+| Hot tawa or kadhai | Takes it directly | Resin can discolour or crack; use a trivet |
+| Haldi, oil, tea stains | Can mark if unsealed | Wipe off |
+| Pattern | Unique per slab; earth tones, speckles, veins | Even, repeatable; whites and marble looks |
+| Typical slab size | About 2,400 × 1,200 mm | About 3,050 × 1,440 mm |
+| Sun and outdoors | Fine outdoors | Not for long sun exposure |
+
+## What each costs in 2026
+
+Published 2026 sources measure this differently — some quote material per sq ft, some quote installed rates, and modular-kitchen firms quote quartz as an upgrade per running foot over a granite counter already included in the kitchen price. Read each on its own basis and never average them:
+
+| Source (2026) | Granite | Quartz | Basis |
+|---|---|---|---|
+| Design IRL (Nov 2026), citing Houseyog | ₹250–400/sq ft | ₹450–800/sq ft; about ₹600 per running ft over granite, about ₹4,000 for branded | Material rates per sq ft; upgrades metro, before GST |
+| Studio Matrx (May 2026) | Entry ₹150–250, mid ₹250–350, rare imported ₹350–600 per sq ft | Indian entry ₹400–650, mid ₹700–1,000, imported ₹1,000–1,800 per sq ft | Installed metro rates including slab, polishing, cutting and edge finishing |
+| NoBroker, via Design IRL | Entry Indian granite ₹150–200/sq ft | Standard quartz ₹250–400/sq ft | Material, with fabrication and fitting another ₹150–400/sq ft |
+
+Two patterns survive every source. First, quartz costs roughly double granite at a comparable tier, and branded or imported quartz is a separate budget decision altogether. Second, the slab rate is never the finished rate: fabrication, sink and hob cut-outs, edge polishing and fitting sit on top, so a quote that names only a per-sq-ft slab price is not yet a countertop price. Our [modular kitchen cost per sq ft in India](/blog/modular-kitchen-cost-per-sq-ft-india) guide shows where the counter sits inside the full kitchen budget.
+
+For a typical 10 × 10 ft L-shaped kitchen — two 10 ft walls, 18 running ft of counter at 2 ft deep, about 36 sq ft of top — Design IRL works the granite top at ₹9,000–14,400 and generic quartz at ₹16,200–28,800 on material rates, with the modular-kitchen upgrade route putting generic quartz about ₹10,800 over granite and branded quartz about ₹72,000 over. Studio Matrx's smaller example, a 24 sq ft L-counter at installed rates, puts mid-range Indian granite at about ₹6,600, Indian quartz at about ₹20,400 and imported quartz at about ₹36,000. Either way, the step to ordinary Indian quartz is a five-figure decision inside a kitchen that costs lakhs; the step to imported branded quartz is the one to sign off consciously.
+
+## Heat: the hob run decides
+
+This is where the Indian kitchen separates the two stones. Engineered quartz resin starts to soften at roughly 150°C and discolour above about 180°C, while a tawa pulled straight off a high flame can exceed 280°C on its underside. Plant that tawa on quartz and the mark can be permanent, because the discolouration sits inside the resin, not on the surface. Granite, formed as rock at far higher temperatures, takes the same tawa without fuss — published guidance is blunt that granite takes hot cookware directly and quartz needs a trivet every time.
+
+Be honest about your household. If hot vessels land wherever there is space, granite beside the hob is not a compromise, it is the correct specification. If the cook reliably uses a trivet or a steel stand, quartz's heat weakness may never be tested. What does not work is choosing quartz for the photograph and then discovering the household's real habits on the finished counter.
+
+## Stains, sealing and daily cleaning
+
+Here quartz wins cleanly. Being non-porous, it shrugs off haldi, masala, oil and tea, and cleaning is soap and water with no sealing calendar. Granite is porous: unsealed, it slowly absorbs oil and pigment, and light-coloured granite near the hob is the most vulnerable. The fix is known and cheap — a penetrating sealer at fitting, renewed every 12 to 18 months in one 2026 guide's schedule, or every one to two years in another's — but it is exactly the kind of small maintenance task that gets forgotten for five years, after which the prep zone shows it.
+
+Colour choice interacts with this. Dark granites — the Black Galaxy, Steel Grey and Tan Brown family named across 2026 Indian guides — hide daily marks far better than pale, speckled slabs, and several guides steer the sink and hob runs toward dark granite or quartz for that reason. If the design wants a white or marble-look counter in a kitchen that cooks daily, that is a genuine argument for quartz, because granite simply does not offer an even white.
+
+## Joints, edges and slab size
+
+No single slab covers an L-shaped kitchen, so a joint lands somewhere. Quartz slabs run larger, about 3,050 × 1,440 mm against granite's roughly 2,400 × 1,200 mm, and because quartz pattern repeats evenly, its joints are near-invisible. Granite joints show unless the two pieces are vein-matched from the same slab, which must be planned at the yard, not improvised on site. Wherever the joint goes, keep it beside the sink or under the hob run, never centred on the prep area where it collects crumbs and catches the eye.
+
+Edge profile is a smaller but real line item: one 2026 guide puts an ogee edge at about ₹250–400 per metre in granite and ₹350–500 in quartz, with a 20 mm eased square edge as the modern default and 30 mm bullnose the traditional one. Specify thickness and edge in writing; a counter quoted without them can be value-engineered after you have paid the advance. The counter also has to be chosen with the shutters, not after them — our [modular kitchen designer in Ajmer](/blog/modular-kitchen-designer-ajmer) guide covers that sequencing, and if the kitchen opens to the living room, the [open kitchen vs closed kitchen](/blog/open-kitchen-vs-closed-kitchen-vastu-india) comparison is where quartz's even colour earns most of its premium.
+
+## The verdict, zone by zone
+
+| Kitchen situation | Pick | Why |
+|---|---|---|
+| Main counter beside the hob, heavy daily cooking | Granite, dark and sealed | Hot vessels land safely; lowest cost |
+| Open kitchen facing the living room | Quartz | Even colour, whites, no sealing |
+| Island or breakfast counter | Quartz | Little heat, seen from all sides, fewer visible joints |
+| Sink run | Dark granite or quartz | Light granite takes stains more readily |
+| Utility or sunlit balcony kitchen | Granite | Quartz is not meant for long sun exposure |
+| Tight budget, one material only | Sealed granite | Most forgiving all-round surface |
+| White or marble look, daily cooking | Quartz, with a trivet habit | Granite cannot match the colour; resin needs heat care |
+
+A mixed specification is legitimate too: quartz on the prep and island runs where stains and looks dominate, granite around the hob where heat dominates. It costs a visible material change at the join, so it suits kitchens where the two runs are already visually separate.
+
+No published Ajmer-only rate card for granite versus quartz countertops was found for this guide, so treat the metro bands above as the upper part of the range and verify with two local quotes on the same drawing. Insist each quote names the granite variety or the quartz brand and product in writing, states thickness, edge profile, cut-outs, sealing for granite, and GST — generic and branded quartz differ by thousands per running foot, and an unnamed "quartz" line is where budgets quietly leak.
+
+## Frequently asked questions
+
+**Which is better, granite or quartz for a kitchen countertop in India?** Granite is the better default for most Indian kitchens: published 2026 guides put it at roughly half the cost of quartz, and it takes a hot kadhai or tawa directly. Quartz suits open, modern kitchens where even colour, whites or a marble look matter and a trivet will always be used.
+
+**How much does a granite vs quartz kitchen countertop cost in India?** Design IRL's November 2026 guide puts granite at ₹250 to ₹400 per sq ft and quartz at ₹450 to ₹800, before GST. Studio Matrx's 2026 installed metro rates run higher for quartz, ₹400 to ₹1,000 for Indian brands, so compare complete written quotes on the same drawing.
+
+**Can you put a hot pan on a quartz countertop?** No. Engineered quartz is about 93 per cent crushed quartz bound in resin, and that resin can soften around 150°C and discolour above it, while a tawa off a high flame can exceed 280°C. Keep a trivet beside the hob and use it every time; granite takes hot cookware directly.
+
+**Does granite stain from haldi and oil?** Yes, if it is not sealed. Granite is porous, so turmeric, masala and oil can leave marks, especially on light-coloured slabs near the hob. Seal it when fitted and reseal every one to two years. Quartz is non-porous, so haldi and oil wipe off and it never needs sealing.
+
+**How much extra does quartz cost for a 10 by 10 ft kitchen?** For a 10 by 10 ft L-shaped kitchen with 18 running ft of counter, Design IRL puts generic quartz at about ₹600 per running ft over granite, roughly ₹10,800 extra before GST. Branded quartz is a different matter, at about ₹4,000 per running ft, or roughly ₹72,000 extra.
+
+**How long does a granite or quartz countertop last?** Published sources vary. Housegyan, cited by Design IRL, gives granite 20 to 30-plus years with sealing and quartz 15 to 25-plus years, while NoBroker gives granite 50-plus years with regular sealing and quartz 25 to 30-plus years with little maintenance. Either outlasts most kitchen joinery.
+
+Design Plus designs kitchens across Ajmer and Rajasthan with architecture and structural engineering under one roof, so counter material, hob and sink positions, shutter finish and joint placement are settled on one measured drawing before a slab is cut. [Book a site consultation](/contact) and bring your kitchen size and how your household actually cooks — we will tell you honestly whether granite, quartz or one of each belongs on your counter, and quote it with brand, thickness and GST in writing.`,
+  },
 ];
 
 export function getBlogHubPost(slug: string): BlogHubPost | undefined {
