@@ -49,12 +49,12 @@ export const BLOG_AUTHORS: Record<string, BlogAuthor> = {
     id: 'author-shikha-soni',
     slug: 'shikha-soni',
     name: 'Er. Shikha Soni',
-    role: 'Building Services & Electrical Engineer',
-    qualifications: 'M.Tech (Electrical Power Systems)',
-    bio: 'Leading electrical reticulation, energy-efficient building services (MEP), and solar integration for residential and institutional projects.',
+    role: 'Electrical & Building Systems Engineer | IBBI Registered Valuer',
+    qualifications: 'M.Tech. (Electrical Power System) | IBBI Registered Valuer (IBBI/RV/05/2026/16407)',
+    bio: 'Electrical & Building Systems Engineer and IBBI Registered Valuer (IBBI/RV/05/2026/16407), leading electrical reticulation and energy-efficient building services. Areas of expertise: Real Estate Valuation, Plant & Machinery Valuation, Business Valuation & Other Assets Valuation.',
     avatar: '/images/team/shikha-soni.jpg',
     experienceYears: 8,
-    statutoryAffiliations: ['IEEE Power & Energy Society']
+    statutoryAffiliations: ['IBBI Registered Valuer — IBBI/RV/05/2026/16407']
   }
 };
 

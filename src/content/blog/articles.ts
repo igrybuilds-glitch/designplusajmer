@@ -1037,8 +1037,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     author: BLOG_AUTHORS['vipul-verma'],
     reviewedBy: {
       name: 'Er. Shikha Soni',
-      role: 'Building Services Engineer',
-      qualifications: 'M.Tech Electrical Power System'
+      role: 'Electrical & Building Systems Engineer | IBBI Registered Valuer',
+      qualifications: 'M.Tech. (Electrical Power System) | IBBI Registered Valuer (IBBI/RV/05/2026/16407)'
     },
     publishedAt: '2024-12-10',
     updatedAt: '2025-01-18',

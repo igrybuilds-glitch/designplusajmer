@@ -40,8 +40,9 @@ export function TeamPage({ onOpenConsultation }: TeamPageProps) {
         {
           '@type': 'Person',
           name: 'Er. Shikha Soni',
-          jobTitle: 'Electrical Power Systems Engineer',
-          honorificSuffix: 'M.Tech (Electrical Power System)'
+          jobTitle: 'Electrical & Building Systems Engineer | IBBI Registered Valuer',
+          honorificSuffix: 'M.Tech. (Electrical Power System) | IBBI Registered Valuer (IBBI/RV/05/2026/16407)',
+          description: 'Areas of expertise: Real Estate Valuation, Plant & Machinery Valuation, Business Valuation & Other Assets Valuation.'
         },
         {
           '@type': 'Person',

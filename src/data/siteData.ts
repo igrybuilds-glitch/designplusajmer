@@ -48,9 +48,9 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     name: 'Er. Shikha Soni',
     role: 'Electrical & Building Systems Engineer',
-    qualification: 'M.Tech. (Electrical Power System)',
-    bio: 'Oversees building service engineering, energy-efficient distribution layouts, load balance matrices, and integrated MEP coordination for high-end villas and commercial complexes.',
-    specialization: 'Electrical Power Networks, Sustainable Energy Routing & Smart Automation'
+    qualification: 'M.Tech. (Electrical Power System) | IBBI Registered Valuer (IBBI/RV/05/2026/16407)',
+    bio: 'Electrical & Building Systems Engineer and IBBI Registered Valuer (IBBI/RV/05/2026/16407). Oversees building service engineering, energy-efficient distribution layouts, load balance matrices, and integrated MEP coordination. Areas of expertise: Real Estate Valuation, Plant & Machinery Valuation, Business Valuation & Other Assets Valuation.',
+    specialization: 'Electrical Power Networks, Smart Automation, Real Estate Valuation, Plant & Machinery Valuation, Business Valuation & Other Assets Valuation'
   },
   {
     name: 'Er. Amit Soni',

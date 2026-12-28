@@ -46,7 +46,7 @@ export const PAGE_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: 'Who are the other engineers on the team?',
-      a: 'The senior team includes Er. Ankit Soni, Senior Structural Engineer with an M.Tech in Structure, specializing in RCC structures and seismic detailing; Er. Shikha Soni, Electrical and Building Systems Engineer with an M.Tech in Electrical Power Systems, handling power networks and smart automation; and Er. Amit Soni, Urban and Spatial Infrastructure Planner with an M.Plan, managing zoning byelaws.'
+      a: 'The senior team includes Er. Ankit Soni, Senior Structural Engineer with an M.Tech in Structure, specializing in RCC structures and seismic detailing; Er. Shikha Soni, Electrical & Building Systems Engineer with an M.Tech. (Electrical Power System) and IBBI Registered Valuer (IBBI/RV/05/2026/16407), handling power networks and smart automation, with areas of expertise in Real Estate Valuation, Plant & Machinery Valuation, Business Valuation & Other Assets Valuation; and Er. Amit Soni, Urban and Spatial Infrastructure Planner with an M.Plan, managing zoning byelaws.'
     },
     {
       q: 'Which structural codes does the Design Plus team follow?',
