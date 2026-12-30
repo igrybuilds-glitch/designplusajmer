@@ -65,8 +65,11 @@ export default function BlogHubArticlePage() {
     })),
   } : null;
 
+  const waLink = `https://wa.me/917976453090?text=${encodeURIComponent(`Hello Design Plus, I read your blog "${post.title}" and want a free architect consultation in Ajmer/Jaipur. Please share details.`)}`;
+  const callLink = 'tel:+917976453090';
+
   return (
-    <div className="blog-hub-page min-h-screen bg-white dark:bg-stone-950 text-stone-900 dark:text-stone-100">
+    <div className="blog-hub-page min-h-screen bg-white dark:bg-stone-950 text-stone-900 dark:text-stone-100 pb-24">
       <SEOHead
         title={`${post.seoTitle || post.title} | Design Plus`}
         description={post.description}
@@ -130,13 +133,34 @@ export default function BlogHubArticlePage() {
               <p className="text-stone-600 dark:text-stone-400 leading-relaxed mb-7 max-w-xl mx-auto">
                 Get a free site consultation with our architects — honest scope, transparent pricing, no obligation.
               </p>
-              <Link
-                to="/contact"
-                className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-8 py-3.5 rounded-full transition-colors shadow-lg shadow-amber-500/25"
-              >
-                Book Free Site Consultation
-                <span aria-hidden="true">→</span>
-              </Link>
+              <div className="flex flex-wrap items-center justify-center gap-3">
+                <a
+                  href={waLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Book free site consultation on WhatsApp"
+                  className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-8 py-3.5 rounded-full transition-colors shadow-lg shadow-amber-500/25"
+                >
+                  Book Free Site Consultation
+                  <span aria-hidden="true">→</span>
+                </a>
+                <a
+                  href={waLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Chat with Design Plus on WhatsApp"
+                  className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1fb857] text-white font-bold px-8 py-3.5 rounded-full transition-colors shadow-lg shadow-[#25D366]/25"
+                >
+                  WhatsApp Us
+                </a>
+                <a
+                  href={callLink}
+                  aria-label="Call Design Plus"
+                  className="inline-flex items-center gap-2 border-2 border-amber-500 text-amber-800 dark:text-amber-300 hover:bg-amber-500/10 font-bold px-8 py-3.5 rounded-full transition-colors"
+                >
+                  Call Now
+                </a>
+              </div>
             </div>
           </Reveal>
         </div>
@@ -167,6 +191,27 @@ export default function BlogHubArticlePage() {
           </div>
         </section>
       )}
+
+      <div className="fixed bottom-0 inset-x-0 z-40 bg-stone-950/95 backdrop-blur border-t border-amber-500/40" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
+        <div className="max-w-3xl mx-auto px-4 py-3 flex items-center gap-3">
+          <a
+            href={waLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Chat with Design Plus on WhatsApp"
+            className="flex-1 inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1fb857] text-white font-bold px-6 py-3.5 rounded-full transition-colors shadow-lg shadow-[#25D366]/25"
+          >
+            WhatsApp Us
+          </a>
+          <a
+            href={callLink}
+            aria-label="Call Design Plus"
+            className="flex-1 inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-6 py-3.5 rounded-full transition-colors shadow-lg shadow-amber-500/25"
+          >
+            Call Now
+          </a>
+        </div>
+      </div>
     </div>
   );
 }
