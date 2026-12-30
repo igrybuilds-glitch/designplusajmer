@@ -39,6 +39,19 @@ export function isPasswordLoginConfigured(env: Env): boolean {
   return !!env.ADMIN_BOOTSTRAP_PASSWORD;
 }
 
+/** Password login works when a D1 credential row exists (set via
+ * change-password / bootstrap seed) OR a bootstrap password is configured
+ * to seed one. Previously the bootstrap env alone gated login, so a
+ * stored credential could never be used once the secret was removed. */
+export async function isPasswordLoginAvailable(db: D1Database, env: Env): Promise<boolean> {
+  if (env.ADMIN_BOOTSTRAP_PASSWORD) return true;
+  try {
+    return !!(await getAdminCredential(db));
+  } catch {
+    return false;
+  }
+}
+
 function hashPassword(password: string, salt: string): string {
   return pbkdf2Sync(password, salt, 10000, 64, "sha512").toString("hex");
 }
@@ -203,8 +216,8 @@ export async function authenticateAdmin(
   token?: string;
   admin?: AdminUser;
 } | null> {
-  if (!isPasswordLoginConfigured(env)) {
-    console.warn(`[AUTH NOTICE] Password login attempted from IP ${clientIp}, but ADMIN_BOOTSTRAP_PASSWORD is not configured.`);
+  if (!(await isPasswordLoginAvailable(db, env))) {
+    console.warn(`[AUTH NOTICE] Password login attempted from IP ${clientIp}, but no D1 credential exists and ADMIN_BOOTSTRAP_PASSWORD is not configured.`);
     return null;
   }
 
