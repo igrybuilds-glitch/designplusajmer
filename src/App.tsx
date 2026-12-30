@@ -44,6 +44,8 @@ const FarmhousePage = lazy(() => import('./pages/FarmhousePage').then(m => ({ de
 const PropertyValuationPage = lazy(() => import('./pages/PropertyValuationPage').then(m => ({ default: m.PropertyValuationPage })));
 const CharteredEngineerCertificatesPage = lazy(() => import('./pages/CharteredEngineerCertificatesPage').then(m => ({ default: m.CharteredEngineerCertificatesPage })));
 const ArchitectInJaipurPage = lazy(() => import('./pages/ArchitectInJaipurPage').then(m => ({ default: m.ArchitectInJaipurPage })));
+const InteriorDesignerJaipurPage = lazy(() => import('./pages/InteriorDesignerJaipurPage').then(m => ({ default: m.InteriorDesignerJaipurPage })));
+const StructuralEngineerJaipurPage = lazy(() => import('./pages/StructuralEngineerJaipurPage').then(m => ({ default: m.StructuralEngineerJaipurPage })));
 const ProductsPage = lazy(() => import('./pages/ProductsPage').then(m => ({ default: m.ProductsPage })));
 const ProductCategorySeoPage = lazy(() => import('./pages/ProductCategorySeoPage').then(m => ({ default: m.ProductCategorySeoPage })));
 const ServiceGroupSeoPage = lazy(() => import('./pages/ServiceGroupSeoPage').then(m => ({ default: m.ServiceGroupSeoPage })));
@@ -194,6 +196,8 @@ function AppContent() {
           <Route path="/property-valuation" element={<PropertyValuationPage onOpenConsultation={openConsultation} />} />
           <Route path="/chartered-engineer-certificates" element={<CharteredEngineerCertificatesPage onOpenConsultation={openConsultation} />} />
           <Route path="/architect-in-jaipur" element={<ArchitectInJaipurPage onOpenConsultation={openConsultation} />} />
+          <Route path="/interior-designer-jaipur" element={<InteriorDesignerJaipurPage onOpenConsultation={openConsultation} />} />
+          <Route path="/structural-engineer-jaipur" element={<StructuralEngineerJaipurPage onOpenConsultation={openConsultation} />} />
           <Route path="/products" element={<ProductsPage onOpenConsultation={openConsultation} />} />
           <Route path="/products/:categorySlug" element={<ProductCategorySeoPage onOpenConsultation={openConsultation} />} />
           <Route path="/services/group/:groupSlug" element={<ServiceGroupSeoPage onOpenConsultation={openConsultation} />} />

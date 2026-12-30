@@ -167,7 +167,7 @@ export function ManifestoSection() {
           <div className="hidden md:flex items-center gap-6 text-[11px] uppercase tracking-wider text-[#F4F0E8]">
             <span className="flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-[#B86B38]" />
-              EST. 2006 · AJMER, RAJASTHAN
+              EST. 2004 · AJMER, RAJASTHAN
             </span>
             <span className="text-white">|</span>
             <span>DESIGN + ENGINEERING, TOGETHER</span>

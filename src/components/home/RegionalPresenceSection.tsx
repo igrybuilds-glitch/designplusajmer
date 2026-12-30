@@ -59,6 +59,9 @@ export function RegionalPresenceSection() {
           <p className="text-base sm:text-lg text-[#F4F0E8] font-sans max-w-2xl font-normal leading-relaxed">
             Architecture cannot be imported wholesale. Our practices are forged specifically for Rajasthan&apos;s Aravalli topography, municipal zoning codes, and intense summer thermal conditions.
           </p>
+          <p className="text-sm sm:text-base text-[#F4F0E8] font-sans max-w-2xl leading-relaxed">
+            In Jaipur, visit our branch at B-225, Vaishali Nagar, Jaipur 302021 — <Link to="/architect-in-jaipur" className="underline text-[#FBE3BC]">architect in Jaipur</Link>, <Link to="/interior-designer-jaipur" className="underline text-[#FBE3BC]">interior designer in Jaipur</Link> and <Link to="/structural-engineer-jaipur" className="underline text-[#FBE3BC]">structural engineer in Jaipur</Link>, practising since 2004.
+          </p>
         </div>
 
         {/* 4 Regional Nodes Grid */}

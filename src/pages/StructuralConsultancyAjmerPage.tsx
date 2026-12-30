@@ -469,6 +469,10 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
                     <span>Building Plan Approval in Ajmer</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </Link>
+                  <Link to="/structural-engineer-jaipur" className="flex items-center justify-between text-sm text-stone-700 hover:text-amber-800 transition-colors">
+                    <span>Structural Engineer in Jaipur</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </Link>
                   <Link to="/best-architects-ajmer-comparison" className="flex items-center justify-between text-sm text-stone-700 hover:text-amber-800 transition-colors">
                     <span>Best Architects in Ajmer — Compared</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />

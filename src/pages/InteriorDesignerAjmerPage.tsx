@@ -456,6 +456,10 @@ export function InteriorDesignerAjmerPage({ onOpenConsultation }: InteriorDesign
                     <span>Building Plan Approval in Ajmer</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </Link>
+                  <Link to="/interior-designer-jaipur" className="flex items-center justify-between text-sm text-stone-700 hover:text-amber-800 transition-colors">
+                    <span>Interior Designer in Jaipur</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </Link>
                   <Link to="/structural-consultancy-ajmer" className="flex items-center justify-between text-sm text-stone-700 hover:text-amber-800 transition-colors">
                     <span>Structural Consultancy in Ajmer</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />

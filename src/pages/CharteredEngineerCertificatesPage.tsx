@@ -297,7 +297,7 @@ export function CharteredEngineerCertificatesPage({ onOpenConsultation }: Charte
               Three Decades of Structural Practice Behind Every Signature
             </h2>
             <p className="text-sm text-stone-300 leading-relaxed font-sans">
-              Er. Sudhir Soni — Chartered Engineer (India), M.E. in Structural Engineering, Member of the Institution of Engineers (M.I.E.) and Fellow of the Institution of Valuers (FIV) — has designed, audited and certified structures across Rajasthan since 2006. Authorities and banks accept his certification because the practice behind it is a working structural consultancy, not a rubber stamp: RCC design per IS codes, seismic detailing, foundation engineering and site-verified inspections.
+              Er. Sudhir Soni — Chartered Engineer (India), M.E. in Structural Engineering, Member of the Institution of Engineers (M.I.E.) and Fellow of the Institution of Valuers (FIV) — has designed, audited and certified structures across Rajasthan since 2004. Authorities and banks accept his certification because the practice behind it is a working structural consultancy, not a rubber stamp: RCC design per IS codes, seismic detailing, foundation engineering and site-verified inspections.
             </p>
             <p className="text-sm text-stone-300 leading-relaxed font-sans">
               If you need a chartered engineer in Jaipur, the same certification is issued through our Vaishali Nagar branch at B-225, Opposite Karnataka Bank, Jaipur 302021.

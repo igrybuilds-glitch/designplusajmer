@@ -67,7 +67,7 @@ export function LocationsPage() {
                   </div>
 
                   <h2 className="font-editorial text-3xl text-stone-950 font-medium group-hover:text-amber-800 transition-colors">
-                    <Link to={`/locations/${loc.slug}`}>
+                    <Link to={loc.slug === 'jaipur' ? '/architect-in-jaipur' : `/locations/${loc.slug}`}>
                       {loc.city} Studio Practice
                     </Link>
                   </h2>
@@ -94,7 +94,7 @@ export function LocationsPage() {
 
               <div className="p-8 pt-0">
                 <Link
-                  to={`/locations/${loc.slug}`}
+                  to={loc.slug === 'jaipur' ? '/architect-in-jaipur' : `/locations/${loc.slug}`}
                   className="inline-flex items-center justify-between w-full text-xs font-semibold uppercase tracking-wider text-stone-900 group-hover:text-amber-800 pt-4 border-t border-stone-100 transition-colors"
                 >
                   <span>Explore {loc.city} Regulations & Projects</span>

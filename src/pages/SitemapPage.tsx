@@ -68,7 +68,9 @@ const GROUPS: { heading: string; links: { to: string; label: string }[] }[] = [
     links: [
       { to: '/locations', label: 'All Locations' },
       { to: '/locations/ajmer', label: 'Architect in Ajmer' },
-      { to: '/locations/jaipur', label: 'Architect in Jaipur' },
+      { to: '/architect-in-jaipur', label: 'Architect in Jaipur' },
+      { to: '/interior-designer-jaipur', label: 'Interior Designer in Jaipur' },
+      { to: '/structural-engineer-jaipur', label: 'Structural Engineer in Jaipur' },
       { to: '/locations/pushkar', label: 'Architect in Pushkar' },
       { to: '/locations/kishangarh', label: 'Architect in Kishangarh' },
       { to: '/locations/udaipur', label: 'Architect in Udaipur' },

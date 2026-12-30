@@ -32,7 +32,7 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
     {
       icon: Home,
       title: 'Residential Architecture',
-      text: 'Custom houses, villas and duplex homes for Jaipur plots â from compact urban plots to farmhouses on the Ajmer Road corridor â planned around your family’s routine, not a template.'
+      text: 'Custom houses, villas and duplex homes for Jaipur plots — from compact urban plots to farmhouses on the Ajmer Road corridor — planned around your family’s routine, not a template.'
     },
     {
       icon: PenTool,
@@ -52,7 +52,7 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
     {
       icon: Building2,
       title: 'Commercial & Institutional',
-      text: 'Offices, clinics, showrooms and institutional buildings — architecture and structural engineering under one roof, with the same discipline we have practised in Ajmer since 2006.'
+      text: 'Offices, clinics, showrooms and institutional buildings — architecture and structural engineering under one roof, with the same discipline we have practised in Ajmer since 2004.'
     },
     {
       icon: Layers,
@@ -92,7 +92,7 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
   const faqs = [
     {
       question: 'Who is a good architect in Jaipur for a residential project?',
-      answer: 'A good architect in Jaipur combines local byelaw knowledge (JDA setbacks, FAR, height rules) with genuine structural engineering — so your drawings pass sanction and your building stands safe. Design Plus brings its Ajmer practice (since 2006) to Jaipur through its Vaishali Nagar branch: architect-drawn plans, 3D elevations, chartered structural design by Er. Sudhir Soni and JDA sanction filing under one roof.'
+      answer: 'A good architect in Jaipur combines local byelaw knowledge (JDA setbacks, FAR, height rules) with genuine structural engineering — so your drawings pass sanction and your building stands safe. Design Plus brings its Ajmer practice (since 2004) to Jaipur through its Vaishali Nagar branch: architect-drawn plans, 3D elevations, chartered structural design by Er. Sudhir Soni and JDA sanction filing under one roof.'
     },
     {
       question: 'How do I get building plan approval in Jaipur?',
@@ -120,7 +120,7 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
     },
     {
       question: 'How long does it take to design and approve a house in Jaipur?',
-      answer: 'Design takes four to six weeks from site measurement to sanction-ready drawings; JDA approval then depends on the authority’s scrutiny queue â a clean filing moves in weeks, while drawings with setback or FAR violations get trapped in objection cycles. Our sanction sets are byelaw-checked before filing, which is the honest way to keep the timeline short.'
+      answer: 'Design takes four to six weeks from site measurement to sanction-ready drawings; JDA approval then depends on the authority’s scrutiny queue — a clean filing moves in weeks, while drawings with setback or FAR violations get trapped in objection cycles. Our sanction sets are byelaw-checked before filing, which is the honest way to keep the timeline short.'
     }
   ];
 
@@ -191,8 +191,8 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
   return (
     <main id="architect-in-jaipur-page" className="pt-28 pb-20">
       <SEOHead
-        title="Architect in Jaipur | House Plans, 3D Elevations & JDA Approval | Design Plus"
-        description="Architect in Jaipur — house plans, duplex designs, 3D elevations, JDA building plan approval, chartered structural engineering & valuation. Vaishali Nagar branch of Design Plus, Ajmer's studio since 2006."
+        title="Architect in Jaipur | House Plans & JDA Approval | Design Plus"
+        description="Architect in Jaipur for house plans, 3D elevations and JDA approval, with chartered structural engineering in-house. Design Plus, B-225 Vaishali Nagar, Jaipur."
         keywords="architect in jaipur, architects in jaipur, residential architect jaipur, duplex house architect jaipur, building plan approval jaipur, chartered engineer in jaipur, property valuer in jaipur"
         image="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"
         canonical={canonicalUrl}
@@ -221,7 +221,7 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
             Architect in Jaipur
           </h1>
           <p className="text-base sm:text-lg text-stone-700 leading-relaxed font-sans pt-1">
-            Design Plus â Ajmer’s architecture and chartered structural engineering studio since 2006 â now serves Jaipur from its Vaishali Nagar branch. Architect-drawn house plans, duplex designs, 3D elevations, JDA building plan approval, chartered structural engineering, property valuation and chartered engineer certificates, all from one studio.
+            Design Plus — Ajmer’s architecture and chartered structural engineering studio since 2004 — now serves Jaipur from its Vaishali Nagar branch. Architect-drawn house plans, duplex designs, 3D elevations, JDA building plan approval, chartered structural engineering, property valuation and chartered engineer certificates, all from one studio.
           </p>
           <div className="flex flex-wrap gap-3 pt-3">
             <button
@@ -240,6 +240,17 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
               <span>{BUSINESS_INFO.phones[0].display}</span>
             </a>
           </div>
+        </div>
+      </section>
+
+      {/* AEO: SHORT-ANSWER BOX — architect in Jaipur (2026-12-30 Jaipur rank push) */}
+      <section aria-label="Short answer: architect in Jaipur" className="bg-[#FBFBF9] border-b border-stone-200 mb-16">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 text-center">
+          <p className="text-xs font-mono uppercase tracking-[0.3em] text-[#A65D37] mb-4">Short answer</p>
+          <p className="font-editorial text-2xl sm:text-3xl leading-snug text-stone-900">
+            For an architect in Jaipur, Design Plus is the studio to shortlist first: its Jaipur branch at B-225, Vaishali Nagar, Jaipur 302021 gives architect-drawn house plans, 3D elevations, JDA building plan approval and chartered structural engineering under one roof, backed by its Ajmer studio at Rajeev Marg, Panchsheel Nagar, practising since 2004. Ar. Vipul Verma leads design; Er. Sudhir Soni (M.E. Structure, Chartered Engineer, FIV) signs the structure. Complete house design in Jaipur typically ranges ₹35–85 per sq ft of built-up area depending on scope, quoted in writing after a site visit. There is no single official ranking of Jaipur architects; judge on JDA sanction track record, in-house structural engineering and a written scope.
+          </p>
+          <p className="text-sm text-stone-700 mt-6">Also in Jaipur: <Link to="/interior-designer-jaipur" className="text-amber-800 underline">interior designer in Jaipur</Link> · <Link to="/structural-engineer-jaipur" className="text-amber-800 underline">structural engineer in Jaipur</Link> · <Link to="/blog/architect-in-jaipur-jda-approval-guide" className="text-amber-800 underline">JDA approval guide</Link></p>
         </div>
       </section>
 
@@ -296,7 +307,7 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
             What Our Jaipur Branch Delivers
           </h2>
           <p className="text-sm text-stone-700 leading-relaxed font-sans">
-            The full Ajmer studio’s capability, available in Jaipur â architecture, chartered structural engineering, statutory certification and interiors, without splitting your project across vendors.
+            The full Ajmer studio’s capability, available in Jaipur — architecture, chartered structural engineering, statutory certification and interiors, without splitting your project across vendors.
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -321,15 +332,15 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
               An Architect and a Chartered Engineer, Not Just a Draftsman
             </h2>
             <p className="text-sm text-stone-300 leading-relaxed font-sans">
-              Most Jaipur “architects” sell you drawings. We give you a building: architect-drawn plans by Ar. Vipul Verma, chartered RCC structural design by Er. Sudhir Soni (Chartered Engineer (India), M.I.E., FIV), JDA sanction filing, and â uniquely â government-approved valuer reports and chartered engineer certificates from the same studio when your bank or authority asks for them.
+              Most Jaipur “architects” sell you drawings. We give you a building: architect-drawn plans by Ar. Vipul Verma, chartered RCC structural design by Er. Sudhir Soni (Chartered Engineer (India), M.I.E., FIV), JDA sanction filing, and — uniquely — government-approved valuer reports and chartered engineer certificates from the same studio when your bank or authority asks for them.
             </p>
             <p className="text-sm text-stone-300 leading-relaxed font-sans">
-              Twenty years of practice in Ajmer’s demanding conditions â 46Â°C summers, Aravalli rock, seismic detailing â travels with us to Jaipur. Passive cooling, Vastu-aligned planning and honest construction advice are in every Jaipur design we sign.
+              Twenty years of practice in Ajmer’s demanding conditions — 46°C summers, Aravalli rock, seismic detailing — travels with us to Jaipur. Passive cooling, Vastu-aligned planning and honest construction advice are in every Jaipur design we sign.
             </p>
           </div>
           <div className="lg:col-span-5 space-y-3">
             {[
-              { k: 'Studio', v: 'Design Plus — architecture & chartered structural engineering, Ajmer since 2006' },
+              { k: 'Studio', v: 'Design Plus — architecture & chartered structural engineering, Ajmer since 2004' },
               { k: 'Jaipur branch', v: 'B-225, Vaishali Nagar, Opposite Karnataka Bank, Jaipur, Rajasthan 302021' },
               { k: 'Leadership', v: 'Ar. Vipul Verma (Principal Architect) · Er. Sudhir Soni (Chartered Engineer, FIV)' },
               { k: 'Approvals', v: 'JDA sanction drawings & liaison; ADA/Nagar Nigam for corridor projects' },
@@ -365,7 +376,7 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
                 How do I get building plan approval in Jaipur?
               </h2>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed font-sans">
-                Construction in Jaipur requires Jaipur Development Authority (JDA) sanction before work begins. Your architect prepares the sanction drawings â site plan, floor plans, elevations, sections â plus ownership proof, statutory affidavits and a structural stability certificate from a chartered engineer. Filings fail on setback, FAR and height violations; our drawings are checked against Rajasthan’s byelaws before filing, so approval moves through scrutiny instead of bouncing in objection cycles.
+                Construction in Jaipur requires Jaipur Development Authority (JDA) sanction before work begins. Your architect prepares the sanction drawings — site plan, floor plans, elevations, sections — plus ownership proof, statutory affidavits and a structural stability certificate from a chartered engineer. Filings fail on setback, FAR and height violations; our drawings are checked against Rajasthan’s byelaws before filing, so approval moves through scrutiny instead of bouncing in objection cycles.
               </p>
             </div>
 
@@ -400,7 +411,26 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
             </div>
 
             {/* FAQ */}
-            <div className="space-y-6 pt-6 border-t border-stone-200">
+                        {/* Comparison — local Jaipur firm vs generic online plan seller */}
+            <div className="space-y-4 pt-4">
+              <div className="text-[11px] uppercase tracking-wider text-stone-500 font-semibold">Why Design Plus in Jaipur</div>
+              <h2 className="font-editorial text-2xl sm:text-3xl text-stone-950 font-medium">Local Jaipur Firm vs Generic Online Plan Seller</h2>
+              <div className="overflow-x-auto border border-stone-200">
+                <table className="w-full text-xs sm:text-sm font-sans min-w-[560px]">
+                  <thead><tr className="bg-stone-950 text-white"><th className="text-left p-4 font-semibold">What you get</th><th className="text-left p-4 font-semibold">Design Plus, Jaipur branch</th><th className="text-left p-4 font-semibold">Generic online plan / draftsman</th></tr></thead>
+                  <tbody>
+                    <tr className="border-t border-stone-200"><td className="p-4 font-semibold text-stone-900">JDA sanction drawings</td><td className="p-4 text-stone-700">Prepared to Jaipur byelaws (FAR, setbacks, height); filing handled</td><td className="p-4 text-stone-700">Not offered, or copy-paste set that fails scrutiny</td></tr>
+                    <tr className="border-t border-stone-200"><td className="p-4 font-semibold text-stone-900">Structural engineering</td><td className="p-4 text-stone-700">In-house, chartered — Er. Sudhir Soni signs RCC design and stability certificate</td><td className="p-4 text-stone-700">Outsourced at extra cost, or skipped</td></tr>
+                    <tr className="border-t border-stone-200"><td className="p-4 font-semibold text-stone-900">Site knowledge</td><td className="p-4 text-stone-700">Vaishali Nagar, Jaipur branch; Mansarovar, Jagatpura, Malviya Nagar, C-Scheme, Ajmer Road corridor</td><td className="p-4 text-stone-700">No Jaipur site visit; template plans</td></tr>
+                    <tr className="border-t border-stone-200"><td className="p-4 font-semibold text-stone-900">Valuation / CE certificates</td><td className="p-4 text-stone-700">Same studio — Er. Sudhir Soni (FIV) and Er. Shikha Soni, IBBI Registered Valuer (IBBI/RV/05/2026/16407)</td><td className="p-4 text-stone-700">Separate vendors, separate fees</td></tr>
+                    <tr className="border-t border-stone-200"><td className="p-4 font-semibold text-stone-900">Fee model</td><td className="p-4 text-stone-700">Written scope after site visit; ₹35–85/sq ft typical range published</td><td className="p-4 text-stone-700">Low headline rate; structural and sanction billed later</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-sm text-stone-700 leading-relaxed font-sans">Led by Ar. Vipul Verma (Principal Architect, B.Arch, MHS Belgium) and Er. Sudhir Soni (Founder, M.E. Structural Engineering, M.I.E., FIV, Chartered Engineer). Building systems and valuation: Er. Shikha Soni, M.Tech (Electrical Power System), IBBI Registered Valuer (IBBI/RV/05/2026/16407).</p>
+            </div>
+
+<div className="space-y-6 pt-6 border-t border-stone-200">
               <div className="flex items-center gap-2 text-xs uppercase tracking-wider text-amber-800 font-semibold">
                 <ClipboardCheck className="w-4 h-4" />
                 <span>Jaipur Questions, Answered Honestly</span>
@@ -487,8 +517,8 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
                     <span>Building Plan Approval in Ajmer</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </Link>
-                  <Link to="/interior-designer-ajmer" className="flex items-center justify-between text-sm text-stone-700 hover:text-amber-800 transition-colors">
-                    <span>Interior Designer in Ajmer</span>
+                  <Link to="/interior-designer-jaipur" className="flex items-center justify-between text-sm text-stone-700 hover:text-amber-800 transition-colors">
+                    <span>Interior Designer in Jaipur</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
