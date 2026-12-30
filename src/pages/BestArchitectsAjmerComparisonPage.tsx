@@ -603,6 +603,21 @@ export function BestArchitectsAjmerComparisonPage({ onOpenConsultation }: BestAr
                 </Link>
               </li>
               <li>
+                <Link to="/ghar-ka-naksha-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                  Ghar ka naksha in Ajmer — Vastu floor plan &amp; approval guide
+                </Link>
+              </li>
+              <li>
+                <Link to="/valuation-engineer-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                  Valuation engineer in Ajmer — bank, court &amp; IBBI reports
+                </Link>
+              </li>
+              <li>
+                <Link to="/modular-kitchen-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                  Modular kitchen designer in Ajmer — costs &amp; materials
+                </Link>
+              </li>
+              <li>
                 <Link to="/contact/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
                   Book a Consultation
                 </Link>

@@ -475,6 +475,35 @@ export function InteriorDesignerAjmerPage({ onOpenConsultation }: InteriorDesign
         </div>
       </section>
 
+      {/* Related Ajmer guides — internal links to high-intent pages */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav aria-label="Related Ajmer guides" className="pt-6 border-t border-stone-800">
+          <p className="text-[10px] font-mono uppercase tracking-[0.25em] text-stone-500 mb-3">Related Ajmer Guides</p>
+          <ul className="flex flex-wrap gap-x-6 gap-y-2 text-xs font-sans">
+            <li>
+              <Link to="/modular-kitchen-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                Modular kitchen designer in Ajmer — costs, layouts &amp; materials
+              </Link>
+            </li>
+            <li>
+              <Link to="/architect-fees-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                Architect &amp; interior fees in Ajmer — per sq ft guide
+              </Link>
+            </li>
+            <li>
+              <Link to="/ghar-ka-naksha-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                Ghar ka naksha in Ajmer — plan before you design interiors
+              </Link>
+            </li>
+            <li>
+              <Link to="/valuation-engineer-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                Valuation engineer in Ajmer — property value reports
+              </Link>
+            </li>
+          </ul>
+        </nav>
+      </section>
+
       {/* Final CTA */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-[#1A1917] text-white p-8 sm:p-12 lg:p-16 border border-stone-800 flex flex-col md:flex-row md:items-center justify-between gap-8">

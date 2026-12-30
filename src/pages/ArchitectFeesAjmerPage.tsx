@@ -599,6 +599,21 @@ export function ArchitectFeesAjmerPage({ onOpenConsultation }: ArchitectFeesAjme
                 </Link>
               </li>
               <li>
+                <Link to="/ghar-ka-naksha-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                  Ghar ka naksha in Ajmer — what a floor plan should include
+                </Link>
+              </li>
+              <li>
+                <Link to="/valuation-engineer-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                  Valuation engineer in Ajmer — report fees &amp; process
+                </Link>
+              </li>
+              <li>
+                <Link to="/modular-kitchen-ajmer/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
+                  Modular kitchen cost in Ajmer — layout &amp; material bands
+                </Link>
+              </li>
+              <li>
                 <Link to="/architect-in-jaipur/" className="text-stone-400 hover:text-[#C86635] underline decoration-stone-700 underline-offset-4 transition-colors">
                   Architect in Jaipur — Vaishali Nagar branch
                 </Link>
