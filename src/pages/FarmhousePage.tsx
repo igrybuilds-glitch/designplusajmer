@@ -166,7 +166,7 @@ export function FarmhousePage({ onOpenConsultation }: FarmhousePageProps) {
       '@type': 'ProfessionalService',
       name: 'Design Plus',
       url: 'https://www.designplusajmer.co.in',
-      telephone: '+91-7976453090',
+      telephone: '+91-9461465610',
       address: {
         '@type': 'PostalAddress',
         streetAddress: 'Rajeev Marg, Panchsheel Nagar',

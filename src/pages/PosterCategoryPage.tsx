@@ -227,7 +227,7 @@ export function PosterCategoryPage() {
             </p>
           </div>
           <a
-            href="https://wa.me/917976453090?text=Hi%20Design%20Plus%2C%20please%20notify%20me%20when%20the%20new%20posters%20are%20live."
+            href="https://wa.me/919461465610?text=Hi%20Design%20Plus%2C%20please%20notify%20me%20when%20the%20new%20posters%20are%20live."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-[#B86B38] hover:bg-[#a65d37] text-white px-6 py-3 text-xs font-medium uppercase tracking-wider transition-colors rounded shrink-0"

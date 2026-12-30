@@ -11,8 +11,8 @@ export const BUSINESS_INFO = {
   address: 'Ajmer, Rajasthan, India',
   email: 'designplusajmer@gmail.com',
   phones: [
-    { display: '+91 79764 53090', raw: '7976453090' },
-    { display: '+91 94614 65610', raw: '9461465610' }
+    { display: '+91 94614 65610', raw: '9461465610' },
+    { display: '+91 79764 53090', raw: '7976453090' }
   ],
   googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Designplus+Architects+and+Structural+Consultants+Panchsheel+Nagar+Ajmer+Rajasthan',
   socials: {
@@ -282,7 +282,7 @@ export const FAQS: FAQItem[] = [
   {
     category: 'Consultation',
     question: 'How do I initiate a consultation with Design Plus?',
-    answer: 'You can call our studio directly at +91 79764 53090 or +91 94614 65610, email designplusajmer@gmail.com, or submit the consultation form on this website with your plot dimensions and project goals. We will schedule an initial review at our studio or on your site.'
+    answer: 'You can call our studio directly at +91 94614 65610 or +91 79764 53090, email designplusajmer@gmail.com, or submit the consultation form on this website with your plot dimensions and project goals. We will schedule an initial review at our studio or on your site.'
   }
 ];
 

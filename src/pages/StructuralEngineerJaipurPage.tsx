@@ -90,7 +90,7 @@ export function StructuralEngineerJaipurPage({ onOpenConsultation }: StructuralE
     },
     {
       question: 'Where is the Jaipur structural consultancy located?',
-      answer: 'Design Plus Jaipur branch is at B-225, Vaishali Nagar, Opposite Karnataka Bank, Jaipur, Rajasthan 302021. The studio is open Monday to Saturday, 09:30 to 19:30 IST, and can be reached on +91 79764 53090 or designplusajmer@gmail.com. Structural consultancy covers RCC design, foundation engineering, structural audits, retrofitting and chartered stability certificates for JDA filings.'
+      answer: 'Design Plus Jaipur branch is at B-225, Vaishali Nagar, Opposite Karnataka Bank, Jaipur, Rajasthan 302021. The studio is open Monday to Saturday, 09:30 to 19:30 IST, and can be reached on +91 94614 65610 or designplusajmer@gmail.com. Structural consultancy covers RCC design, foundation engineering, structural audits, retrofitting and chartered stability certificates for JDA filings.'
     },
     {
       question: 'What does a structural consultant do in Jaipur?',
@@ -124,7 +124,7 @@ export function StructuralEngineerJaipurPage({ onOpenConsultation }: StructuralE
     '@id': 'https://www.designplusajmer.co.in/#architect-business',
     name: 'Design Plus',
     url: 'https://www.designplusajmer.co.in',
-    telephone: '+91-7976453090',
+    telephone: '+91-9461465610',
     email: 'designplusajmer@gmail.com',
     address: {
       '@type': 'PostalAddress',
@@ -510,7 +510,7 @@ export function StructuralEngineerJaipurPage({ onOpenConsultation }: StructuralE
               Engineer Your Jaipur Project With a Chartered Hand
             </h2>
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed">
-              B-225, Vaishali Nagar, Opposite Karnataka Bank, Jaipur, Rajasthan 302021 · +91 79764 53090 · designplusajmer@gmail.com.
+              B-225, Vaishali Nagar, Opposite Karnataka Bank, Jaipur, Rajasthan 302021 · +91 94614 65610 · designplusajmer@gmail.com.
               Bring your drawings, your soil report, or just your concern — we will give you an engineer’s answer.
             </p>
           </div>

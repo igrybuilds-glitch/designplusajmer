@@ -107,7 +107,7 @@ export function RenovationAjmerPage({ onOpenConsultation }: RenovationAjmerPageP
       '@type': 'ProfessionalService',
       name: 'Design Plus',
       url: 'https://www.designplusajmer.co.in',
-      telephone: '+91-7976453090',
+      telephone: '+91-9461465610',
       email: 'designplusajmer@gmail.com',
       address: {
         '@type': 'PostalAddress',
@@ -394,7 +394,7 @@ export function RenovationAjmerPage({ onOpenConsultation }: RenovationAjmerPageP
               Know Your Home’s Health Before You Renovate
             </h2>
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed">
-              Rajeev Marg, Panchsheel Nagar studio · +91 79764 53090 · designplusajmer@gmail.com.
+              Rajeev Marg, Panchsheel Nagar studio · +91 94614 65610 · designplusajmer@gmail.com.
               One audit visit can save you lakhs in wrong-first spending.
             </p>
           </div>

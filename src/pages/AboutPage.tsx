@@ -159,7 +159,7 @@ export function AboutPage({ onOpenConsultation }: AboutPageProps) {
             <li><strong className="text-stone-800">Services:</strong> Architecture (homes, villas, commercial), interior design, chartered structural design including earthquake-resistant design, and building-plan approval</li>
             <li><strong className="text-stone-800">Published design fees:</strong> ₹35–85 per sq ft depending on scope; structural design ₹5–15 per sq ft — quoted in writing before work begins</li>
             <li><strong className="text-stone-800">Based at:</strong> Rajeev Marg, Panchsheel Nagar, Ajmer; working across Ajmer and Pushkar</li>
-            <li><strong className="text-stone-800">Contact:</strong> Call 7976453090 | designplusajmer.co.in</li>
+            <li><strong className="text-stone-800">Contact:</strong> Call 9461465610 | designplusajmer.co.in</li>
             <li><strong className="text-stone-800">Public reviews:</strong> Rated 5.0 stars from 13 reviews on Google (as listed on 3 November 2026)</li>
           </ul>
           <h3 className="font-editorial text-2xl text-stone-950 font-medium pt-4">

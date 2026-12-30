@@ -91,7 +91,7 @@ export function HinglishFaqAjmerPage({ onOpenConsultation }: HinglishFaqAjmerPag
     logo: 'https://www.designplusajmer.co.in/logo.png',
     image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
     description: 'Architecture and chartered structural engineering studio in Ajmer, Rajasthan — residential design, 3D elevations, Vastu planning and ADA sanction drawings.',
-    telephone: ['+91-7976453090', '+91-9461465610'],
+    telephone: ['+91-9461465610', '+91-7976453090'],
     email: 'designplusajmer@gmail.com',
     priceRange: '₹₹₹',
     address: {

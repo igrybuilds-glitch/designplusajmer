@@ -130,7 +130,7 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
     '@id': `${canonicalUrl}#business`,
     name: 'Design Plus',
     url: 'https://www.designplusajmer.co.in',
-    telephone: '+91-7976453090',
+    telephone: '+91-9461465610',
     email: 'designplusajmer@gmail.com',
     address: {
       '@type': 'PostalAddress',
@@ -267,7 +267,7 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
                 B-225, Vaishali Nagar, Opposite Karnataka Bank, Jaipur, Rajasthan 302021
               </p>
               <p className="text-xs text-stone-600 mt-2 leading-relaxed">
-                Ajmer HQ: Design Plus, Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004 · +91 79764 53090 / +91 94614 65610 · Mon–Sat 09:30–19:30
+                Ajmer HQ: Design Plus, Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004 · +91 94614 65610 / +91 79764 53090 · Mon–Sat 09:30–19:30
               </p>
             </div>
           </div>
@@ -344,7 +344,7 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
               { k: 'Jaipur branch', v: 'B-225, Vaishali Nagar, Opposite Karnataka Bank, Jaipur, Rajasthan 302021' },
               { k: 'Leadership', v: 'Ar. Vipul Verma (Principal Architect) · Er. Sudhir Soni (Chartered Engineer, FIV)' },
               { k: 'Approvals', v: 'JDA sanction drawings & liaison; ADA/Nagar Nigam for corridor projects' },
-              { k: 'Hours', v: 'Mon–Sat 09:30–19:30 · +91 79764 53090 · designplusajmer@gmail.com' }
+              { k: 'Hours', v: 'Mon–Sat 09:30–19:30 · +91 94614 65610 · designplusajmer@gmail.com' }
             ].map((row) => (
               <div key={row.k} className="flex gap-4 border-b border-stone-800 pb-3">
                 <span className="text-[11px] uppercase tracking-wider text-stone-500 font-semibold w-24 shrink-0 pt-0.5">{row.k}</span>
@@ -539,7 +539,7 @@ export function ArchitectInJaipurPage({ onOpenConsultation }: ArchitectInJaipurP
               Design Your Jaipur Home the Right Way
             </h2>
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed">
-              B-225, Vaishali Nagar, Opposite Karnataka Bank, Jaipur, Rajasthan 302021 · +91 79764 53090 · designplusajmer@gmail.com.
+              B-225, Vaishali Nagar, Opposite Karnataka Bank, Jaipur, Rajasthan 302021 · +91 94614 65610 · designplusajmer@gmail.com.
               Tell us your plot dimensions — we will tell you what is genuinely buildable on it.
             </p>
           </div>

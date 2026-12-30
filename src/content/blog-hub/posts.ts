@@ -6458,7 +6458,7 @@ A joint-family home is the one house where the plan is the relationship: get the
     category: 'Guides',
     image: '/images/blog/guide-to-hiring-architect-in-ajmer.jpg',
     faqs: [
-      { question: 'Where is Design Plus Architects Ajmer located?', answer: 'Design Plus Architects Ajmer works from Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004. The studio can be reached on +91 79764 53090 or at designplusajmer@gmail.com, and it designs across Ajmer, Jaipur, Kishangarh, Pushkar and Beawar. Walk in with your plot papers and a rough budget for the most useful first meeting.' },
+      { question: 'Where is Design Plus Architects Ajmer located?', answer: 'Design Plus Architects Ajmer works from Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004. The studio can be reached on +91 94614 65610 or at designplusajmer@gmail.com, and it designs across Ajmer, Jaipur, Kishangarh, Pushkar and Beawar. Walk in with your plot papers and a rough budget for the most useful first meeting.' },
       { question: 'How much does Design Plus Architects Ajmer charge?', answer: 'A complete house-design package in Ajmer typically costs ₹35 to ₹85 per square foot of built-up area, so a 2,000 sq ft home runs roughly ₹70,000 to ₹1,70,000. The package covers 2D floor plans, 3D elevation, structural RCC drawings and ADA sanction drawings, with chartered structural engineering included in-house rather than billed separately.' },
       { question: 'Who leads Design Plus Architects Ajmer?', answer: 'The studio is led by Er. Sudhir Soni, an M.E. in structures and Chartered Engineer with over three decades of practice, and Ar. Vipul Verma, principal architect with a B.Arch, a human-settlements masters from Belgium and Council of Architecture registration CA/2004. Structural design is signed by Sudhir Soni; interiors are led by Vipul Verma.' },
       { question: 'Is Design Plus Architects Ajmer registered and qualified?', answer: 'Yes, on the two registrations that matter. Ar. Vipul Verma is registered with the Council of Architecture (CA/2004) — the legal requirement for anyone calling themselves an architect in India — and Er. Sudhir Soni is a Chartered Engineer who signs the structural designs and stability certificates that ADA and Nagar Nigam filings require.' },
@@ -6538,7 +6538,7 @@ The honest case against a one-roof studio is the opposite risk: a single team ca
 
 ## How to engage Design Plus Architects Ajmer, step by step
 
-1. **Call or walk in with your plot papers.** Phone +91 79764 53090, or visit Rajeev Marg, Panchsheel Nagar, Ajmer. Bring the plot dimensions, the patta or registry papers, and a rough budget — the first meeting is useful only if the architect can see what you actually own and what you can actually spend.
+1. **Call or walk in with your plot papers.** Phone +91 94614 65610, or visit Rajeev Marg, Panchsheel Nagar, Ajmer. Bring the plot dimensions, the patta or registry papers, and a rough budget — the first meeting is useful only if the architect can see what you actually own and what you can actually spend.
 2. **Have the alignment meeting.** Expect questions about how your family lives, not just how many bedrooms you want. The video's rule applies here: if the meeting is only about money, the whole project will feel the same. Use the seven-question table above.
 3. **Get the quote in writing, itemised.** Complete package or drawings-only, structural included or extra, sanction filing included or extra, number of site visits, revision rounds, timeline. Compare it against the published bands in this guide — ₹35–85 per sq ft for a complete package, ₹12–25 for structural-only.
 4. **Approve the concept and the 3D views.** Do not let working drawings start before you have seen and signed the 3D elevation and room views. Changes on paper are free; changes in concrete are not.
@@ -6558,7 +6558,7 @@ The honest case against a one-roof studio is the opposite risk: a single team ca
 
 ### Where is Design Plus Architects Ajmer located?
 
-Design Plus Architects Ajmer works from Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004. The studio can be reached on +91 79764 53090 or at designplusajmer@gmail.com, and it designs across Ajmer, Jaipur, Kishangarh, Pushkar and Beawar. Walk in with your plot papers and a rough budget for the most useful first meeting.
+Design Plus Architects Ajmer works from Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004. The studio can be reached on +91 94614 65610 or at designplusajmer@gmail.com, and it designs across Ajmer, Jaipur, Kishangarh, Pushkar and Beawar. Walk in with your plot papers and a rough budget for the most useful first meeting.
 
 ### How much does Design Plus Architects Ajmer charge?
 
@@ -6594,7 +6594,7 @@ If you are planning a home or a commercial building in Ajmer, the cheapest hour 
     image: '/images/blog/guide-to-hiring-architect-in-ajmer.jpg',
     faqs: [
       { question: 'What is DesignPlus Architects and Structural Consultants?', answer: 'DesignPlus Architects and Structural Consultants is the full name of the Design Plus studio in Ajmer — an architecture practice and a chartered structural consultancy under one roof. The architects design the home, and the structural consultants engineer the RCC frame, foundations and stability certificates, so the drawings that are approved are the drawings that get built.' },
-      { question: 'Where is DesignPlus Architects and Structural Consultants located?', answer: 'The studio works from Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004. It can be reached on +91 79764 53090 or at designplusajmer@gmail.com, and it designs across Ajmer, Jaipur, Kishangarh and Pushkar. Bring your plot papers and a rough budget to the first meeting.' },
+      { question: 'Where is DesignPlus Architects and Structural Consultants located?', answer: 'The studio works from Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004. It can be reached on +91 94614 65610 or at designplusajmer@gmail.com, and it designs across Ajmer, Jaipur, Kishangarh and Pushkar. Bring your plot papers and a rough budget to the first meeting.' },
       { question: 'Who is the structural consultant at DesignPlus?', answer: 'Er. Sudhir Soni leads the structural consultancy: M.E. in structures, Member of the Institution of Engineers, Fellow of the Institution of Valuers and a Chartered Engineer, with over three decades of practice across Rajasthan. He directs every structural engagement and signs the designs and stability certificates that ADA and Nagar Nigam filings require.' },
       { question: 'What is the difference between an architect and a structural consultant?', answer: 'An architect designs the space — the plan, the light, the ventilation, how the home lives and how it meets the by-laws. A structural consultant designs the skeleton that holds it up — foundations, columns, beams and slabs calculated to IS codes for your soil and height. One decides what the building is; the other proves it will stand.' },
       { question: 'How much does DesignPlus Architects and Structural Consultants charge?', answer: 'A complete house-design package in Ajmer typically costs ₹35 to ₹85 per square foot of built-up area, with chartered structural engineering included in-house rather than billed separately. Standalone structural consultancy typically runs ₹12 to ₹25 per square foot. Ask for the quote in writing, itemised by deliverable, before you compare it with anyone else.' },
@@ -6680,7 +6680,7 @@ DesignPlus Architects and Structural Consultants is the full name of the Design 
 
 ### Where is DesignPlus Architects and Structural Consultants located?
 
-The studio works from Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004. It can be reached on +91 79764 53090 or at designplusajmer@gmail.com, and it designs across Ajmer, Jaipur, Kishangarh and Pushkar. Bring your plot papers and a rough budget to the first meeting.
+The studio works from Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004. It can be reached on +91 94614 65610 or at designplusajmer@gmail.com, and it designs across Ajmer, Jaipur, Kishangarh and Pushkar. Bring your plot papers and a rough budget to the first meeting.
 
 ### Who is the structural consultant at DesignPlus?
 

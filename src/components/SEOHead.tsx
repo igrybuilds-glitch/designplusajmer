@@ -34,7 +34,7 @@ export const HOMEPAGE_ARCHITECT_SCHEMA = {
   logo: 'https://www.designplusajmer.co.in/logo.png',
   image: 'https://www.designplusajmer.co.in/og-image.jpg',
   description: 'Premier architect in Ajmer for bespoke house planning Ajmer, refined interior designer Ajmer solutions, and turnkey project execution with structural rigor.',
-  telephone: ['+91-7976453090', '+91-9461465610'],
+  telephone: ['+91-9461465610', '+91-7976453090'],
   email: 'designplusajmer@gmail.com',
   priceRange: '₹₹₹',
   address: {

@@ -32,7 +32,7 @@ const comparisonRows = [
     reviews: '4.8 · 43 ratings',
     reviewsNote: 'As listed on JustDial, Oct 2026',
     specialisation: 'Chartered-led architecture + in-house structural engineering (Er. Sudhir Soni, M.E. Structure, FIV)',
-    contact: 'designplusajmer@gmail.com · +91 79764 53090',
+    contact: 'designplusajmer@gmail.com · +91 94614 65610',
     contactLink: 'https://www.designplusajmer.co.in/contact/'
   },
   {
@@ -111,7 +111,7 @@ const faqs = [
   },
   {
     question: 'Can I visit a completed project before hiring a firm?',
-    answer: 'You should insist on it. A reputable firm will arrange visits to completed or ongoing sites so you can assess construction quality, detailing and how the team behaves on site. Contact Design Plus on +91 79764 53090 to schedule a site visit in Ajmer.'
+    answer: 'You should insist on it. A reputable firm will arrange visits to completed or ongoing sites so you can assess construction quality, detailing and how the team behaves on site. Contact Design Plus on +91 94614 65610 to schedule a site visit in Ajmer.'
   },
   {
     question: 'Which architect in Ajmer also provides structural engineering?',
@@ -180,7 +180,7 @@ export function BestArchitectsAjmerComparisonPage({ onOpenConsultation }: BestAr
     url: 'https://www.designplusajmer.co.in',
     image: 'https://www.designplusajmer.co.in/og-image.jpg',
     description: 'Chartered-led architecture and structural engineering studio in Ajmer, Rajasthan, led by Er. Sudhir Soni (M.E. Structure, FIV).',
-    telephone: '+91-7976453090',
+    telephone: '+91-9461465610',
     email: 'designplusajmer@gmail.com',
     priceRange: '₹₹₹',
     founder: {

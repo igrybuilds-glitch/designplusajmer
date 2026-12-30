@@ -57,8 +57,8 @@ export function NotFoundPage() {
         </nav>
         <p className="text-sm text-stone-500 pt-4">
           Looking for something specific? Call the studio on{' '}
-          <a href="tel:+917976453090" className="underline underline-offset-4 hover:text-stone-800">
-            +91 79764 53090
+          <a href="tel:+919461465610" className="underline underline-offset-4 hover:text-stone-800">
+            +91 94614 65610
           </a>{' '}
           and we will point you to the right page.
         </p>

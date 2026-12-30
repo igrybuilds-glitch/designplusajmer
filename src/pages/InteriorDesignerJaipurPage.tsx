@@ -124,7 +124,7 @@ export function InteriorDesignerJaipurPage({ onOpenConsultation }: InteriorDesig
     },
     {
       question: 'Where is your Jaipur interior studio?',
-      answer: 'Our Jaipur branch is at B-225, Vaishali Nagar, Opposite Karnataka Bank, Jaipur, Rajasthan 302021, open Monday to Saturday, 09:30 to 19:30 IST. Call +91 79764 53090 or write to designplusajmer@gmail.com. We design interiors across Vaishali Nagar, Mansarovar, Jagatpura, Malviya Nagar, C-Scheme, Raja Park and the Ajmer Road corridor.'
+      answer: 'Our Jaipur branch is at B-225, Vaishali Nagar, Opposite Karnataka Bank, Jaipur, Rajasthan 302021, open Monday to Saturday, 09:30 to 19:30 IST. Call +91 94614 65610 or write to designplusajmer@gmail.com. We design interiors across Vaishali Nagar, Mansarovar, Jagatpura, Malviya Nagar, C-Scheme, Raja Park and the Ajmer Road corridor.'
     }
   ];
 
@@ -134,7 +134,7 @@ export function InteriorDesignerJaipurPage({ onOpenConsultation }: InteriorDesig
     '@id': `${canonicalUrl}#business`,
     name: 'Design Plus',
     url: 'https://www.designplusajmer.co.in',
-    telephone: '+91-7976453090',
+    telephone: '+91-9461465610',
     email: 'designplusajmer@gmail.com',
     address: {
       '@type': 'PostalAddress',
@@ -501,7 +501,7 @@ export function InteriorDesignerJaipurPage({ onOpenConsultation }: InteriorDesig
               Interiors That Feel Like They Were Always Meant to Be There
             </h2>
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed">
-              B-225, Vaishali Nagar, Opposite Karnataka Bank, Jaipur, Rajasthan 302021 · +91 79764 53090 · designplusajmer@gmail.com.
+              B-225, Vaishali Nagar, Opposite Karnataka Bank, Jaipur, Rajasthan 302021 · +91 94614 65610 · designplusajmer@gmail.com.
               Show us your space — we will show you what it can become.
             </p>
           </div>

@@ -68,7 +68,7 @@ export function ContactPage() {
     mainEntity: {
       '@type': 'ProfessionalService',
       name: 'Design Plus',
-      telephone: ['+91-7976453090', '+91-9461465610'],
+      telephone: ['+91-9461465610', '+91-7976453090'],
       email: 'designplusajmer@gmail.com',
       address: {
         '@type': 'PostalAddress',
@@ -83,7 +83,7 @@ export function ContactPage() {
     <main id="contact-page" className="pt-28 pb-20">
       <SEOHead
         title="Contact Design Plus | Architects in Ajmer"
-        description="Contact Design Plus studio, Ajmer. Call 7976453090 / 9461465610 or email designplusajmer@gmail.com. Consult Chartered Engineer Er. Sudhir Soni."
+        description="Contact Design Plus studio, Ajmer. Call 9461465610 / 7976453090 or email designplusajmer@gmail.com. Consult Chartered Engineer Er. Sudhir Soni."
         canonical="https://www.designplusajmer.co.in/contact"
         schema={contactSchema}
       />
@@ -357,7 +357,7 @@ export function ContactPage() {
                     <span>Data Protection Notice (DPDP Act, India)</span>
                   </div>
                   <p className="text-stone-600 leading-relaxed">
-                    <strong>Data Collected:</strong> Name, phone number, email, and enquiry message. <strong>Purpose:</strong> To call back and discuss your project enquiry. <strong>Consent Withdrawal &amp; Grievance Contact:</strong> Call or WhatsApp <a href="tel:+917976453090" className="text-amber-800 font-bold">+91-7976453090</a>. Read our <Link to="/privacy-policy" target="_blank" className="text-amber-800 underline font-medium">Privacy Policy</Link>.
+                    <strong>Data Collected:</strong> Name, phone number, email, and enquiry message. <strong>Purpose:</strong> To call back and discuss your project enquiry. <strong>Consent Withdrawal &amp; Grievance Contact:</strong> Call or WhatsApp <a href="tel:+919461465610" className="text-amber-800 font-bold">+91-9461465610</a>. Read our <Link to="/privacy-policy" target="_blank" className="text-amber-800 underline font-medium">Privacy Policy</Link>.
                   </p>
 
                   <div className="space-y-2 pt-1 border-t border-stone-200">
@@ -410,7 +410,7 @@ export function ContactPage() {
                 </div>
 
                 <p className="text-[11px] text-stone-500 text-center">
-                  Your details are protected under our DPDP Act compliance framework. Direct studio desk: <a href="tel:+917976453090" className="font-semibold text-stone-800">+91-7976453090</a>.
+                  Your details are protected under our DPDP Act compliance framework. Direct studio desk: <a href="tel:+919461465610" className="font-semibold text-stone-800">+91-9461465610</a>.
                 </p>
               </form>
             ) : (

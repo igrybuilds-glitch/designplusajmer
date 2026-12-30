@@ -19,7 +19,7 @@ export function ProductCheckoutModal({ isOpen, onClose, product }: ProductChecko
   const hasPrice = product.price && product.price.trim() !== '' && product.price.toLowerCase() !== 'request for price';
   const priceDisplay = hasPrice ? product.price : 'Price on request';
 
-  const whatsappUrl = `https://wa.me/917976453090?text=${encodeURIComponent(
+  const whatsappUrl = `https://wa.me/919461465610?text=${encodeURIComponent(
     `Hi, I would like to order "${product.name}" (${product.category}) priced at ${priceDisplay}. Please confirm delivery and payment details.`
   )}`;
 

@@ -125,7 +125,7 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
     '@id': `${canonicalUrl}#business`,
     name: 'Design Plus',
     url: 'https://www.designplusajmer.co.in',
-    telephone: '+91-7976453090',
+    telephone: '+91-9461465610',
     email: 'designplusajmer@gmail.com',
     address: {
       '@type': 'PostalAddress',
@@ -469,7 +469,7 @@ export function VastuHomeAjmerPage({ onOpenConsultation }: VastuHomeAjmerPagePro
               Build Your Vastu Home in Ajmer Without Compromise
             </h2>
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed">
-              Rajeev Marg, Panchsheel Nagar studio · +91 79764 53090 · designplusajmer@gmail.com.
+              Rajeev Marg, Panchsheel Nagar studio · +91 94614 65610 · designplusajmer@gmail.com.
               Tell us your plot facing — we will show you its Vastu-aligned potential.
             </p>
           </div>

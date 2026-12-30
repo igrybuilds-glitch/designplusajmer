@@ -97,7 +97,7 @@ export function Step7Confirmation({
         </span>
         <div className="flex flex-wrap items-center justify-center gap-3">
           <a
-            href={`https://wa.me/917976453090?text=${encodeURIComponent(
+            href={`https://wa.me/919461465610?text=${encodeURIComponent(
               `Hello Design Plus, I have submitted an order request for ${currentService.name} (Ref: ${orderReference}). Please connect regarding the next steps.`
             )}`}
             target="_blank"
@@ -109,11 +109,11 @@ export function Step7Confirmation({
           </a>
 
           <a
-            href="tel:+917976453090"
+            href="tel:+919461465610"
             className="inline-flex items-center gap-2 border border-stone-300 hover:bg-stone-100 text-stone-900 px-5 py-2.5 text-xs font-mono uppercase tracking-wider font-semibold transition-colors"
           >
             <Phone className="w-3.5 h-3.5 text-stone-500" />
-            <span>Call +91 79764 53090</span>
+            <span>Call +91 94614 65610</span>
           </a>
 
           <a

@@ -47,7 +47,7 @@ export function TermsAndConditionsPage() {
           </p>
           <div className="pt-2 border-t border-stone-200 text-xs font-mono text-stone-600 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <span>Last updated: September 2026</span>
-            <a href="tel:+917976453090" className="text-[#C86635] font-bold hover:underline">+91-7976453090</a>
+            <a href="tel:+919461465610" className="text-[#C86635] font-bold hover:underline">+91-9461465610</a>
           </div>
         </div>
 
@@ -118,7 +118,7 @@ export function TermsAndConditionsPage() {
         <div className="space-y-3 bg-white p-6 sm:p-8 rounded-3xl border border-stone-300 shadow-xs">
           <h2 className="font-editorial text-2xl text-stone-950 font-medium">8. Contact</h2>
           <p className="text-sm sm:text-base text-stone-700">
-            Questions about these terms: Design Plus, Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004 — <a href="tel:+917976453090" className="text-[#C86635] font-semibold hover:underline">+91-7976453090</a>, <a href="tel:+919461465610" className="text-[#C86635] font-semibold hover:underline">+91-9461465610</a>, <a href="mailto:designplusajmer@gmail.com" className="text-[#C86635] font-semibold hover:underline">designplusajmer@gmail.com</a>.
+            Questions about these terms: Design Plus, Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004 — <a href="tel:+919461465610" className="text-[#C86635] font-semibold hover:underline">+91-9461465610</a>, <a href="tel:+917976453090" className="text-[#C86635] font-semibold hover:underline">+91-7976453090</a>, <a href="mailto:designplusajmer@gmail.com" className="text-[#C86635] font-semibold hover:underline">designplusajmer@gmail.com</a>.
           </p>
           <p className="text-xs text-stone-500">
             Related: <Link to="/privacy-policy" className="text-[#C86635] hover:underline">Privacy Policy &amp; DPDP Act Compliance</Link>

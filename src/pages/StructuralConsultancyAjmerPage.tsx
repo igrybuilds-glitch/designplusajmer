@@ -90,7 +90,7 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
     },
     {
       question: 'Where is Design Plus structural consultancy located in Ajmer?',
-      answer: 'Design Plus is at Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004. The studio is open Monday to Saturday, 09:30 to 19:30 IST, and can be reached on +91 79764 53090 or designplusajmer@gmail.com. Structural consultancy covers RCC design, foundation engineering, structural audits, retrofitting and chartered stability certificates for ADA and Nagar Nigam filings.'
+      answer: 'Design Plus is at Rajeev Marg, Panchsheel Nagar, Ajmer, Rajasthan 305004. The studio is open Monday to Saturday, 09:30 to 19:30 IST, and can be reached on +91 94614 65610 or designplusajmer@gmail.com. Structural consultancy covers RCC design, foundation engineering, structural audits, retrofitting and chartered stability certificates for ADA and Nagar Nigam filings.'
     },
     {
       question: 'What does a structural consultant do in Ajmer?',
@@ -124,7 +124,7 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
     '@id': 'https://www.designplusajmer.co.in/#architect-business',
     name: 'Design Plus',
     url: 'https://www.designplusajmer.co.in',
-    telephone: '+91-7976453090',
+    telephone: '+91-9461465610',
     email: 'designplusajmer@gmail.com',
     address: {
       '@type': 'PostalAddress',
@@ -495,7 +495,7 @@ export function StructuralConsultancyAjmerPage({ onOpenConsultation }: Structura
               Engineer Your Ajmer Project With a Chartered Hand
             </h2>
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed">
-              Rajeev Marg, Panchsheel Nagar studio · +91 79764 53090 · designplusajmer@gmail.com.
+              Rajeev Marg, Panchsheel Nagar studio · +91 94614 65610 · designplusajmer@gmail.com.
               Bring your drawings, your soil report, or just your concern — we will give you an engineer’s answer.
             </p>
           </div>

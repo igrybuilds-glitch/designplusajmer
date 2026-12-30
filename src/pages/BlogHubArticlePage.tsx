@@ -65,8 +65,8 @@ export default function BlogHubArticlePage() {
     })),
   } : null;
 
-  const waLink = `https://wa.me/917976453090?text=${encodeURIComponent(`Hello Design Plus, I read your blog "${post.title}" and want a free architect consultation in Ajmer/Jaipur. Please share details.`)}`;
-  const callLink = 'tel:+917976453090';
+  const waLink = `https://wa.me/919461465610?text=${encodeURIComponent(`Hello Design Plus, I read your blog "${post.title}" and want a free architect consultation in Ajmer/Jaipur. Please share details.`)}`;
+  const callLink = 'tel:+919461465610';
 
   return (
     <div className="blog-hub-page min-h-screen bg-white dark:bg-stone-950 text-stone-900 dark:text-stone-100 pb-24">

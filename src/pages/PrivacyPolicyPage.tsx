@@ -49,7 +49,7 @@ export function PrivacyPolicyPage() {
           </p>
           <div className="pt-2 border-t border-stone-200 text-xs font-mono text-stone-600 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <span>Grievance Officer: Er. Sudhir Soni</span>
-            <a href="tel:+917976453090" className="text-[#C86635] font-bold hover:underline">+91-7976453090</a>
+            <a href="tel:+919461465610" className="text-[#C86635] font-bold hover:underline">+91-9461465610</a>
           </div>
         </div>
 
@@ -111,7 +111,7 @@ export function PrivacyPolicyPage() {
           <div className="p-4 bg-[#faf8f5] rounded-2xl border border-stone-200 space-y-2 text-sm">
             <div className="flex items-center gap-2">
               <Phone className="w-4 h-4 text-[#C86635]" />
-              <span><strong>Phone / WhatsApp:</strong> +91-7976453090 / +91-9461465610</span>
+              <span><strong>Phone / WhatsApp:</strong> +91-9461465610 / +91-7976453090</span>
             </div>
             <div className="flex items-center gap-2">
               <Mail className="w-4 h-4 text-[#C86635]" />

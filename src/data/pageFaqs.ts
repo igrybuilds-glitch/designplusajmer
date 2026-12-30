@@ -66,7 +66,7 @@ export const PAGE_FAQS: Record<string, Array<{ q: string; a: string }>> = {
   contact: [
     {
       q: 'What are the studio\'s phone numbers and email address?',
-      a: '+91 79764 53090 and +91 94614 65610 are the studio\'s verified direct lines, connecting to Er. Sudhir Soni and the studio reception. The official email is designplusajmer@gmail.com, and the studio is located in Ajmer, Rajasthan, India. Both lines are listed on the contact page alongside verified online profiles on Instagram, Facebook, and Justdial.'
+      a: '+91 94614 65610 and +91 79764 53090 are the studio\'s verified direct lines, connecting to Er. Sudhir Soni and the studio reception. The official email is designplusajmer@gmail.com, and the studio is located in Ajmer, Rajasthan, India. Both lines are listed on the contact page alongside verified online profiles on Instagram, Facebook, and Justdial.'
     },
     {
       q: 'How quickly will Design Plus respond to my inquiry?',
@@ -86,7 +86,7 @@ export const PAGE_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: 'How is my data handled when I submit the inquiry form?',
-      a: 'The form collects your name, phone number, email, and enquiry message under India\'s DPDP Act, solely to call you back about your enquiry. Explicit consent is required for the callback, while consent for follow-up and marketing messages is optional. To withdraw consent or raise a grievance, call or WhatsApp +91 79764 53090.'
+      a: 'The form collects your name, phone number, email, and enquiry message under India\'s DPDP Act, solely to call you back about your enquiry. Explicit consent is required for the callback, while consent for follow-up and marketing messages is optional. To withdraw consent or raise a grievance, call or WhatsApp +91 94614 65610.'
     }
   ],
 

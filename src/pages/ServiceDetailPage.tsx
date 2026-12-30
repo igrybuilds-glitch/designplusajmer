@@ -470,7 +470,7 @@ export function ServiceDetailPage({ onOpenConsultation }: ServiceDetailPageProps
               <address className="not-italic text-xs sm:text-sm text-stone-300 leading-relaxed space-y-1.5 font-sans">
                 <p>Rajeev Marg, Panchsheel Nagar, Ajmer</p>
                 <p>
-                  <a href="tel:+917976453090" className="hover:text-white transition-colors">+91-7976453090</a>
+                  <a href="tel:+919461465610" className="hover:text-white transition-colors">+91-9461465610</a>
                   {' · '}
                   <a href="tel:+919461465610" className="hover:text-white transition-colors">+91-9461465610</a>
                 </p>
@@ -484,7 +484,7 @@ export function ServiceDetailPage({ onOpenConsultation }: ServiceDetailPageProps
             </div>
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
               <a
-                href="tel:+917976453090"
+                href="tel:+919461465610"
                 className="inline-flex items-center justify-center gap-2 bg-[#A8542A] hover:bg-[#b5582a] text-white px-6 py-3.5 text-xs font-semibold uppercase tracking-wider transition-colors min-h-[44px]"
               >
                 <PhoneCall className="w-4 h-4" />

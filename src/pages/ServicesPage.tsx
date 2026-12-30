@@ -404,7 +404,7 @@ export function ServicesPage({ onOpenConsultation }: ServicesPageProps) {
             {filteredExtraServices.map((srv, idx) => {
               const hasPrice = srv.price && srv.price.trim() !== '' && srv.price.toLowerCase() !== 'request for price';
               const priceDisplay = hasPrice ? srv.price : 'Price on request';
-              const whatsappUrl = `https://wa.me/917976453090?text=${encodeURIComponent(
+              const whatsappUrl = `https://wa.me/919461465610?text=${encodeURIComponent(
                 `Hi, I am interested in inquiring about the service "${srv.name}" (${srv.category}). Please share availability and pricing details.`
               )}`;
 

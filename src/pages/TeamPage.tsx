@@ -256,7 +256,7 @@ export function TeamPage({ onOpenConsultation }: TeamPageProps) {
               <ArrowUpRight className="w-4 h-4" />
             </button>
             <a
-              href={`tel:${BUSINESS_INFO.phones[1].raw}`}
+              href={`tel:${BUSINESS_INFO.phones[0].raw}`}
               className="bg-stone-900 hover:bg-stone-800 text-white px-6 py-3 text-xs font-mono uppercase tracking-[0.18em] font-medium transition-colors inline-flex items-center gap-2"
             >
               <Phone className="w-4 h-4" />

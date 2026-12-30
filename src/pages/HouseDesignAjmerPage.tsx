@@ -142,7 +142,7 @@ export function HouseDesignAjmerPage({ onOpenConsultation }: HouseDesignAjmerPag
     },
     {
       question: 'How do I start with an architect in Ajmer?',
-      answer: 'Start with a site visit and a written scope: what the design fee covers, who signs the structural drawings, and who follows the approval file. Design Plus begins every engagement that way. To book, call 7976453090.'
+      answer: 'Start with a site visit and a written scope: what the design fee covers, who signs the structural drawings, and who follows the approval file. Design Plus begins every engagement that way. To book, call 9461465610.'
     }
   ];
 
@@ -169,7 +169,7 @@ export function HouseDesignAjmerPage({ onOpenConsultation }: HouseDesignAjmerPag
     '@id': `${canonicalUrl}#business`,
     name: 'Design Plus',
     url: 'https://www.designplusajmer.co.in',
-    telephone: '+91-7976453090',
+    telephone: '+91-9461465610',
     email: 'designplusajmer@gmail.com',
     address: {
       '@type': 'PostalAddress',
@@ -305,7 +305,7 @@ export function HouseDesignAjmerPage({ onOpenConsultation }: HouseDesignAjmerPag
             How do I start with an architect in Ajmer?
           </h3>
           <p className="text-sm sm:text-base text-stone-600 leading-relaxed font-sans">
-            Start with a site visit and a written scope: what the design fee covers, who signs the structural drawings, and who follows the approval file. Design Plus begins every engagement that way. To book, call 7976453090.
+            Start with a site visit and a written scope: what the design fee covers, who signs the structural drawings, and who follows the approval file. Design Plus begins every engagement that way. To book, call 9461465610.
           </p>
         </div>
       </section>
@@ -583,7 +583,7 @@ export function HouseDesignAjmerPage({ onOpenConsultation }: HouseDesignAjmerPag
               Design Your Ajmer Home the Right Way
             </h2>
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed">
-              Rajeev Marg, Panchsheel Nagar studio · +91 79764 53090 · designplusajmer@gmail.com.
+              Rajeev Marg, Panchsheel Nagar studio · +91 94614 65610 · designplusajmer@gmail.com.
               Tell us your plot dimensions and requirements — we will tell you what is genuinely buildable on it.
             </p>
           </div>
