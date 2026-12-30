@@ -46,6 +46,9 @@ const CharteredEngineerCertificatesPage = lazy(() => import('./pages/CharteredEn
 const ArchitectInJaipurPage = lazy(() => import('./pages/ArchitectInJaipurPage').then(m => ({ default: m.ArchitectInJaipurPage })));
 const InteriorDesignerJaipurPage = lazy(() => import('./pages/InteriorDesignerJaipurPage').then(m => ({ default: m.InteriorDesignerJaipurPage })));
 const StructuralEngineerJaipurPage = lazy(() => import('./pages/StructuralEngineerJaipurPage').then(m => ({ default: m.StructuralEngineerJaipurPage })));
+const ModularKitchenAjmerPage = lazy(() => import('./pages/ModularKitchenAjmerPage').then(m => ({ default: m.ModularKitchenAjmerPage })));
+const GharKaNakshaAjmerPage = lazy(() => import('./pages/GharKaNakshaAjmerPage').then(m => ({ default: m.GharKaNakshaAjmerPage })));
+const ValuationEngineerAjmerPage = lazy(() => import('./pages/ValuationEngineerAjmerPage').then(m => ({ default: m.ValuationEngineerAjmerPage })));
 const ProductsPage = lazy(() => import('./pages/ProductsPage').then(m => ({ default: m.ProductsPage })));
 const ProductCategorySeoPage = lazy(() => import('./pages/ProductCategorySeoPage').then(m => ({ default: m.ProductCategorySeoPage })));
 const ServiceGroupSeoPage = lazy(() => import('./pages/ServiceGroupSeoPage').then(m => ({ default: m.ServiceGroupSeoPage })));
@@ -198,6 +201,9 @@ function AppContent() {
           <Route path="/architect-in-jaipur" element={<ArchitectInJaipurPage onOpenConsultation={openConsultation} />} />
           <Route path="/interior-designer-jaipur" element={<InteriorDesignerJaipurPage onOpenConsultation={openConsultation} />} />
           <Route path="/structural-engineer-jaipur" element={<StructuralEngineerJaipurPage onOpenConsultation={openConsultation} />} />
+          <Route path="/modular-kitchen-ajmer" element={<ModularKitchenAjmerPage onOpenConsultation={openConsultation} />} />
+          <Route path="/ghar-ka-naksha-ajmer" element={<GharKaNakshaAjmerPage onOpenConsultation={openConsultation} />} />
+          <Route path="/valuation-engineer-ajmer" element={<ValuationEngineerAjmerPage onOpenConsultation={openConsultation} />} />
           <Route path="/products" element={<ProductsPage onOpenConsultation={openConsultation} />} />
           <Route path="/products/:categorySlug" element={<ProductCategorySeoPage onOpenConsultation={openConsultation} />} />
           <Route path="/services/group/:groupSlug" element={<ServiceGroupSeoPage onOpenConsultation={openConsultation} />} />
