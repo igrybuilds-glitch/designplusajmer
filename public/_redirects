@@ -30,5 +30,10 @@ http://designplusajmer.co.in/* https://www.designplusajmer.co.in/:splat 301
 /wp-config.php /404.html 404
 /.DS_Store /404.html 404
 
+# Admin SPA routes must load on direct navigation (2026-12-30 fix:
+# direct /admin/login returned 404, only in-site navigation worked).
+/admin /index.html 200
+/admin/* /index.html 200
+
 # SPA fallback below.
 /* /index.html 200
