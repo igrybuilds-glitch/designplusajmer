@@ -13354,6 +13354,101 @@ Two cautions before using these numbers in Ajmer. First, no published Ajmer-only
 
 Design Plus designs bedrooms and interiors across Ajmer and Rajasthan with architecture and structural engineering under one roof, so the wardrobe, study wall, sockets, fan point and anchoring are settled on one drawing before carpentry begins, and the room is planned to grow with your child instead of being rebuilt at every stage. [Book a site consultation](/contact) and bring the room measurements, your child's age and whether siblings will share; we will lay out the bed, wardrobe and study wall honestly and quote board, finish, hardware and GST in writing.`,
   },
+  {
+    slug: 'modular-wardrobe-ajmer-price',
+    seoTitle: "Modular Wardrobe Price in Ajmer (2026 Guide)",
+    title: "Modular Wardrobe Price in Ajmer (2026): Per Sq Ft Rates by Finish, Sliding vs Hinged and Loft Cost",
+    description: "Modular wardrobe price in Ajmer for 2026: per sq ft rates by finish, 6x7 ft costs, sliding vs hinged, loft and GST, from published Ajmer and India sources.",
+    date: '2026-12-31',
+    category: 'Guides',
+    image: '/images/blog/interior-design-cost-per-sqft-ajmer.jpg',
+    faqs: [
+      { question: "What is the modular wardrobe price in Ajmer for a 6 by 7 ft wardrobe?", answer: "GenuineRate's Ajmer page, built on Rajasthan benchmarks researched on 18 October 2026, puts a 6 by 7 ft laminate wardrobe at about ₹39,100 to ₹62,500 including GST where it applies, and the same size in acrylic at roughly ₹0.6 to ₹1.0 lakh. Board, hardware and internals move the final quote." },
+      { question: "How much does a modular wardrobe cost per sq ft in Ajmer?", answer: "GenuineRate's Ajmer rates are ₹930 to ₹1,488 per sq ft of shutter area in laminate and ₹1,488 to ₹2,418 in acrylic, for a built-in wardrobe with carcass, shutters, shelves and hardware. The page notes its research is Rajasthan-wide, not a separate survey of Ajmer shops." },
+      { question: "Is a sliding wardrobe costlier than a hinged wardrobe in Ajmer?", answer: "Yes, usually. Design IRL's November 2026 India guide puts sliding doors at about ₹200 per sq ft of front plus roughly ₹1,000 per ft of width for a soft-close track, about ₹13,000 to ₹16,500 extra on a 6 by 7 ft wardrobe. HomeLane and NoBroker report sliding at 20 to 30 per cent more." },
+      { question: "Does a wardrobe quotation include the loft and GST?", answer: "Often not, so ask in writing. Design IRL says the per sq ft rate normally covers boxes, shutters, shelves, a hanging rod, basic drawers, hinges and fitting, while a loft above 7 ft is priced separately at about ₹800 per sq ft, and its metro rates are before GST at 18 per cent." },
+      { question: "Which board is best for a modular wardrobe in Ajmer?", answer: "HDHMR is the usual base in Design IRL's rate table, particle board and MDF are cheaper, and BWP plywood costs about 15 per cent more. Choose BWP plywood where the wardrobe sits on an outside wall or beside a bathroom, because that is where damp reaches the carcass first." },
+      { question: "How can I compare two wardrobe quotations fairly in Ajmer?", answer: "Force both quotes onto the same basis: price per sq ft of shutter area, board grade named, shutter finish named, hinge and channel brand named, drawers and accessories counted, loft priced separately, and GST stated. Aaditya Interior warns a per running foot rate without height and depth is meaningless." }
+    ],
+    content: `Ask three shops for a modular wardrobe price in Ajmer and you will get three different numbers for what sounds like the same wardrobe. That is rarely dishonesty. It is usually three different measurements, three different boards and three different ideas of what the rate includes. One quote is per square foot of shutter, another is per running foot with no height stated, and the third quietly leaves out the loft, the drawers and GST. This guide puts the published Ajmer and India rates side by side, with their sources and dates, so you can test any quotation against them before you pay an advance.
+
+**Short answer:** A standard 6 by 7 ft modular wardrobe in Ajmer costs about ₹39,100 to ₹62,500 in laminate and roughly ₹0.6 to ₹1.0 lakh in acrylic, per GenuineRate's Ajmer page built on Rajasthan benchmarks researched on 18 October 2026. That works out to ₹930 to ₹1,488 per sq ft of shutter area in laminate and ₹1,488 to ₹2,418 in acrylic. Sliding doors, a loft, premium internals and GST are where quotes drift apart, so get each one named in writing.
+
+## Modular wardrobe price in Ajmer: the published rates
+
+The clearest Ajmer-specific rate card we found is GenuineRate's wardrobe cost page for Ajmer. Two honest caveats come with it, and the page states both itself: the underlying research is for Rajasthan and applied to Ajmer, not a separate survey of Ajmer shops, and the rate research is dated 18 October 2026. Its prices are described as typical charges including GST where it applies, for a built-in wardrobe — carcass, shutters, shelves and hardware, made and fitted — priced per square foot of shutter area.
+
+| Wardrobe size | Shutter area | Laminate finish | Acrylic finish |
+| --- | --- | --- | --- |
+| 4 by 7 ft | 28 sq ft | ₹26,000–₹41,700 | ₹41,700–₹67,700 |
+| 6 by 7 ft | 42 sq ft | ₹39,100–₹62,500 | ₹0.6–1.0 lakh |
+| 8 by 7 ft | 56 sq ft | ₹52,100–₹83,300 | ₹0.8–1.4 lakh |
+| 6 by 9 ft with loft | 54 sq ft | ₹50,200–₹80,400 | ₹0.8–1.3 lakh |
+
+Source: GenuineRate, wardrobe price in Ajmer 2026, Rajasthan benchmarks researched 18 October 2026.
+
+Read the table the way a carpenter reads a wall. Every extra running foot of width at 7 ft high adds 7 sq ft of shutter, so at laminate rates each extra foot of width adds roughly ₹6,500 to ₹10,400 before you change anything else. Height is just as powerful: taking a 6 ft wide wardrobe from 7 ft to 9 ft with a loft adds 12 sq ft of front, which is why the loft line in the table sits well above the plain 6 by 7 ft price. If a quote does not state width, height and shutter area, you cannot compare it with this table at all.
+
+## How the per sq ft rate actually works
+
+Wardrobes are priced on the front: width multiplied by height. A 6 ft wide, 7 ft tall wardrobe has a front of 42 sq ft, and the rate per sq ft of front usually pays for the whole box behind it — sides, back, shelves, shutters, a hanging rod, basic drawers, hinges and fitting, in Design IRL's November 2026 description of the practice. The same measurement logic is what wardrobe cost videos walk through step by step: fix the size first, multiply by a rate, then add the items the base rate does not carry. Guzel Concepts' video on modular wardrobe pricing makes the complementary point from the seller's side — square-foot pricing can mislead when specialised accessories, opening mechanisms, premium handles and integrated lighting sit outside the headline rate.
+
+Two traps follow from this. First, some per sq ft quotes cover only the doors. Design IRL warns that NoBroker lists laminate sliding doors, with a basic frame, tracks and fitting, at ₹350 to ₹650 per sq ft — that is not the price of a whole wardrobe, and comparing it with a full-wardrobe rate makes every honest quote look inflated. Second, the per running foot rate hides the height. Aaditya Interior's October 2026 Ajmer interior charges guide calls per running foot an old trade practice that still survives, and says it needs the height and depth stated or the rate is meaningless. The conversion is simple arithmetic: rate per running foot equals rate per sq ft multiplied by height, so a laminate rate of ₹1,200 per sq ft is ₹8,400 per running foot at 7 ft high and ₹10,800 at 9 ft high. If a shop quotes per running foot, ask for the height in the same sentence.
+
+## Ajmer rates against India rates: why they differ
+
+Set the Ajmer figures beside national guides and a pattern appears: Ajmer sits at the lower end, which is what you would expect from a tier-2 city, but the bands overlap enough that specification matters more than pin code.
+
+| Source | Basis | Laminate rate per sq ft of front |
+| --- | --- | --- |
+| GenuineRate, Ajmer (Oct 2026 research) | Rajasthan benchmarks applied to Ajmer, incl. GST where it applies | ₹930–₹1,488 |
+| Design IRL, India (Nov 2026) | Metro cities, HDHMR boxes, before GST, without loft | ₹1,000–₹1,800 |
+| Aaditya Interior, Ajmer (Oct 2026) | Mid-range Ajmer scope, whole-unit prices | 6 ft sliding wardrobe ₹60,000–₹1,20,000 by finish and hardware |
+
+Design IRL, whose figures were checked on 7 November 2026, notes that Mumbai runs about 15 per cent above its metro table and tier-2 cities about 15 per cent below it, and that WoodenStreet reports metros running 15 to 25 per cent higher than smaller cities. That tier-2 discount is visible in the Ajmer laminate band starting below ₹1,000. But notice the GST difference before you celebrate: GenuineRate's Ajmer prices include GST where it applies, while Design IRL's metro table is before GST. On a ₹60,000 wardrobe, GST at 18 per cent is ₹10,800 — larger than many finish upgrades. Always ask whether the number in front of you is with or without tax.
+
+Aaditya Interior's Ajmer guide gives the same story from the whole-home side. It prices a sliding wardrobe of 6 ft width at about ₹60,000 to ₹1,20,000 depending on finish and hardware, a master bedroom wardrobe — hinged, acrylic, soft-close, 7 ft high — at ₹80,000 to ₹1,50,000, and second and third bedroom wardrobes at ₹60,000 to ₹1,20,000 each, all as indicative October 2026 Ajmer ranges. Those whole-unit figures sit above GenuineRate's laminate band because they describe mid-range scopes with better hardware and finishes, not the cheapest laminate build. Neither source is wrong; they are pricing different wardrobes. Our [bedroom interior design cost guide for Ajmer](/blog/bedroom-interior-design-cost-in-ajmer/) shows where the wardrobe sits inside a full room budget.
+
+## What moves the price: finish, board, doors, internals
+
+**Finish is the biggest lever.** Design IRL's metro table, before GST and without a loft, runs laminate ₹1,000 to ₹1,800, membrane or PVC ₹1,200 to ₹1,900, acrylic ₹1,600 to ₹2,700, veneer ₹2,000 to ₹3,500, PU ₹2,500 to ₹4,500 and glass or lacquered glass ₹2,600 to ₹5,000 per sq ft of front. On a 6 by 7 ft wardrobe that is the difference between about ₹42,000 to ₹75,600 in laminate and ₹1,05,000 to ₹1,89,000 in PU in a metro. Ajmer's published laminate and acrylic bands sit below those metro figures, consistent with the tier-2 adjustment, but the ladder shape is the same: each finish step costs roughly as much as widening the wardrobe by a foot or two. Put the better finish in the master bedroom and laminate in the guest room, and use one finish across the flat where you can, because mixed finishes mean more offcuts.
+
+**Board is the durability lever.** In Design IRL's table the base is HDHMR boxes; particle board and MDF are cheaper, and BWP plywood costs about 15 per cent more. GenuineRate's Ajmer page lists raw board prices alongside its wardrobe rates — BWP plywood 18 mm at ₹115 to ₹180 per sq ft and MR plywood 18 mm at ₹55 to ₹100 per sq ft — which shows why two quotes in the same finish can still differ: the carcass behind the shutter is not the same material. For a wardrobe on an outside wall or beside a bathroom, BWP plywood is the safer spend; for an internal wall in a dry room, HDHMR or BWR-grade board is the usual value choice. Whatever you pick, the board grade and brand should be named in the quote, not described as "plywood" alone.
+
+**Doors: hinged versus sliding.** Sliding doors save the swing space in front of the wardrobe, which matters when the bed sits close, but they cost more and show only half the wardrobe at a time. Design IRL puts the sliding premium at about ₹200 per sq ft of front plus roughly ₹1,000 per ft of width for a soft-close track — about ₹13,000 to ₹16,500 extra on a 6 by 7 ft wardrobe — and notes HomeLane and NoBroker report sliding at about 20 to 30 per cent more than hinged. Track quality decides whether a sliding wardrobe still glides in year five: NoBroker figures quoted there put basic aluminium channels at ₹200 to ₹400 per running ft and soft-close tracks at ₹900 to ₹1,500, and cheap tracks are the usual reason sliding doors jam. Our [sliding vs hinged wardrobe comparison](/blog/sliding-vs-hinged-wardrobe-india/) works through the space test room by room.
+
+**Internals and loft: the quiet additions.** The base rate normally carries shelves, a hanging rod and basic drawers. Trouser racks, tie trays, shoe pull-outs, extra drawers, sensor lighting and a mirror are priced per piece — Design IRL estimates inside fittings at about ₹3,000 to ₹8,000 each and a mirror at about ₹400 per sq ft, labelling the fittings figure its own rough estimate. A loft above 7 ft is usually priced separately at about ₹800 per sq ft in the same guide, cheaper per sq ft than the wardrobe below it, which is why keeping a loft for suitcases and bedding is good value. GenuineRate flags the matching red flag from the buyer's side: lofts charged at the full wardrobe rate without asking. Before signing, ask for a drawing of the inside of the wardrobe with shelf, drawer and hanging heights, so the internals you are paying for are the internals you get.
+
+## A worked example for an Ajmer 3BHK
+
+Take a typical Ajmer 3BHK needing three wardrobes: a 6 by 7 ft laminate wardrobe in each of two bedrooms and a 6 by 7 ft acrylic wardrobe in the master. Using GenuineRate's Ajmer bands — ₹39,100 to ₹62,500 for each laminate unit and roughly ₹0.6 to ₹1.0 lakh for the acrylic master — the three wardrobes together come to about ₹1.38 lakh to ₹2.25 lakh. That is our arithmetic on the published bands, not a quotation: it excludes any loft beyond the sizes stated, premium internals, mirrors and lighting, and it inherits the source's Rajasthan-benchmark basis. Add a 2 ft loft over each wardrobe and the front area grows by 12 sq ft per room; at Design IRL's separate loft rate of about ₹800 per sq ft that is roughly ₹9,600 per room before GST treatment is settled. The point of the example is scale: in most Ajmer homes the wardrobes together are the second-largest interior head after the kitchen, which matches Aaditya Interior's room-wise Ajmer budgets. Our national [wardrobe design and bedroom cost guide](/blog/wardrobe-design-bedroom-india-cost/) covers internal layout in more depth.
+
+## Mistakes that make an Ajmer wardrobe quote look cheap
+
+- **Comparing a doors-only rate with a full-wardrobe rate.** A few hundred rupees per sq ft is a shutter or sliding-door price, not a wardrobe.
+- **Accepting a per running foot rate with no height.** At 7 ft and 9 ft the same rate describes two different wardrobes.
+- **Leaving GST unstated.** Eighteen per cent on a mid-range wardrobe is a five-figure surprise.
+- **Paying the full rate for the loft.** Loft storage is simpler joinery and is normally priced separately, lower.
+- **Unnamed board and hardware.** "Plywood" and "soft-close" without grades and brands let the specification shrink after the advance.
+- **Counting accessories after signing.** Drawers, pull-outs, lighting and mirrors priced per piece can add tens of thousands to a "fixed" quote.
+- **Choosing sliding doors with cheap tracks to save money.** The saving returns as jammed doors; spend on the track or stay hinged.
+
+## Frequently asked questions
+
+**What is the modular wardrobe price in Ajmer for a 6 by 7 ft wardrobe?** GenuineRate's Ajmer page, built on Rajasthan benchmarks researched on 18 October 2026, puts a 6 by 7 ft laminate wardrobe at about ₹39,100 to ₹62,500 including GST where it applies, and the same size in acrylic at roughly ₹0.6 to ₹1.0 lakh. Board, hardware and internals move the final quote.
+
+**How much does a modular wardrobe cost per sq ft in Ajmer?** GenuineRate's Ajmer rates are ₹930 to ₹1,488 per sq ft of shutter area in laminate and ₹1,488 to ₹2,418 in acrylic, for a built-in wardrobe with carcass, shutters, shelves and hardware. The page notes its research is Rajasthan-wide, not a separate survey of Ajmer shops.
+
+**Is a sliding wardrobe costlier than a hinged wardrobe in Ajmer?** Yes, usually. Design IRL's November 2026 India guide puts sliding doors at about ₹200 per sq ft of front plus roughly ₹1,000 per ft of width for a soft-close track, about ₹13,000 to ₹16,500 extra on a 6 by 7 ft wardrobe. HomeLane and NoBroker report sliding at 20 to 30 per cent more.
+
+**Does a wardrobe quotation include the loft and GST?** Often not, so ask in writing. Design IRL says the per sq ft rate normally covers boxes, shutters, shelves, a hanging rod, basic drawers, hinges and fitting, while a loft above 7 ft is priced separately at about ₹800 per sq ft, and its metro rates are before GST at 18 per cent.
+
+**Which board is best for a modular wardrobe in Ajmer?** HDHMR is the usual base in Design IRL's rate table, particle board and MDF are cheaper, and BWP plywood costs about 15 per cent more. Choose BWP plywood where the wardrobe sits on an outside wall or beside a bathroom, because that is where damp reaches the carcass first.
+
+**How can I compare two wardrobe quotations fairly in Ajmer?** Force both quotes onto the same basis: price per sq ft of shutter area, board grade named, shutter finish named, hinge and channel brand named, drawers and accessories counted, loft priced separately, and GST stated. Aaditya Interior warns a per running foot rate without height and depth is meaningless.
+
+Design Plus designs wardrobes and bedroom interiors across Ajmer and Rajasthan with architecture and structural engineering under one roof, so wardrobe width, loft height, socket points and damp-prone walls are settled on one drawing before carpentry begins. [Book a site consultation](/contact) and bring your room measurements and any quotation you have received; we will price the wardrobe on shutter area with board, finish, hardware, loft and GST each named in writing, so you can compare it line by line with any other quote.`,
+  },
 ];
 
 export function getBlogHubPost(slug: string): BlogHubPost | undefined {
