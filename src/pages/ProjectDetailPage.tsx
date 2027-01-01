@@ -234,7 +234,7 @@ export function ProjectDetailPage({ onOpenConsultation }: ProjectDetailPageProps
             ) : (
               <span className="inline-flex items-center gap-1 text-[10px] uppercase tracking-wider font-semibold text-emerald-800 bg-emerald-100/70 px-2 py-0.5 border border-emerald-300">
                 <ShieldCheck className="w-3 h-3" />
-                <span>Built Commission · Certified</span>
+                <span>{project.status === 'in-design' ? 'Design Proposal' : 'Built Commission · Certified'}</span>
               </span>
             )}
           </div>
@@ -304,7 +304,7 @@ export function ProjectDetailPage({ onOpenConsultation }: ProjectDetailPageProps
             <div className="text-stone-400 uppercase tracking-widest text-[10px] mb-1 font-semibold">Built-Up Area &amp; Floors</div>
             <div className="font-semibold text-stone-900 flex items-center gap-1.5">
               <Maximize2 className="w-3.5 h-3.5 text-stone-500 shrink-0" />
-              <span>{project.builtUpArea || project.area}</span>
+              <span>{project.builtUpArea || project.area || 'Design stage'}</span>
             </div>
             <div className="text-[11px] text-stone-500 mt-0.5">
               {project.floors ? project.floors : (project.siteArea ? `Plot: ${project.siteArea}` : `${project.city}, Rajasthan`)}
@@ -315,7 +315,7 @@ export function ProjectDetailPage({ onOpenConsultation }: ProjectDetailPageProps
             <div className="text-stone-400 uppercase tracking-widest text-[10px] mb-1 font-semibold">Timeline / Status</div>
             <div className="font-semibold text-stone-900 flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-stone-500 shrink-0" />
-              <span>{project.year}</span>
+              <span>{project.year || 'In design'}</span>
             </div>
             <div className="text-[11px] text-stone-500 mt-0.5 capitalize">
               {isConcept ? 'Design Study' : project.status.replace('-', ' ')}
