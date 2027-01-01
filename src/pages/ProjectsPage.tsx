@@ -350,6 +350,11 @@ export function ProjectsPage({ initialCategory }: ProjectsPageProps) {
                             <Lightbulb className="w-2.5 h-2.5" />
                             <span>Design Study</span>
                           </span>
+                        ) : project.status === 'in-design' ? (
+                          <span className="bg-stone-900/80 text-stone-200 text-[9px] uppercase tracking-wider px-2 py-1 font-semibold flex items-center gap-1">
+                            <ShieldCheck className="w-2.5 h-2.5 text-emerald-400" />
+                            <span>Design Proposal</span>
+                          </span>
                         ) : (
                           <span className="bg-stone-900/80 text-stone-200 text-[9px] uppercase tracking-wider px-2 py-1 font-semibold flex items-center gap-1">
                             <ShieldCheck className="w-2.5 h-2.5 text-emerald-400" />
@@ -365,9 +370,11 @@ export function ProjectsPage({ initialCategory }: ProjectsPageProps) {
                       </div>
 
                       {/* Status / Year Badge */}
-                      <div className="absolute bottom-3 right-3 bg-white/95 text-stone-900 text-[10px] px-2.5 py-1 font-mono tracking-wider shadow-xs">
-                        {project.year} · {project.area}
-                      </div>
+                      {(project.year || project.area) && (
+                        <div className="absolute bottom-3 right-3 bg-white/95 text-stone-900 text-[10px] px-2.5 py-1 font-mono tracking-wider shadow-xs">
+                          {[project.year, project.area].filter(Boolean).join(' · ')}
+                        </div>
+                      )}
                     </Link>
 
                     {/* Metadata & Title */}
